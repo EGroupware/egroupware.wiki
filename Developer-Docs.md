@@ -1,1 +1,1 @@
-[[Coding Standards|CodingStandards]]
+[[Coding Standards|Coding Standards]]
