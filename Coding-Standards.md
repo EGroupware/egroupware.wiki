@@ -1,4 +1,4 @@
-##Coding Standards
+<!-- Coding Standards -->
 * Format your code so that we can read it, please!
 
 * Use tabs for formatting, NOT SPACES.  Tabs create smaller files and editors allow developers to view a tab as however many spaces as they prefer.  Spaces do not allow this. There is one exception (see arrays below).
