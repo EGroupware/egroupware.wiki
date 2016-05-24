@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Release Notes 14.2**  
+
 <h1>Release Notes for EGroupware Version 14.2</h1>
 
 <div><strong><span style="font-size: 10pt; font-family: Arial;">What's new in EGroupware 14.2?</span></strong></div>
@@ -95,3 +97,4 @@ For community version you should follow the instructions about PHP version and i
 </ul>
 </div>
 </div>
+> [Wiki](Home) ▸ **Release Notes 14.2**
