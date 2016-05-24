@@ -1,7 +1,5 @@
 > [Wiki](Home) ▸ **Release Notes 14.2**  
 
-<h1>Release Notes for EGroupware Version 14.2</h1>
-
 <div><strong><span style="font-size: 10pt; font-family: Arial;">What's new in EGroupware 14.2?</span></strong></div>
 
 <div>
