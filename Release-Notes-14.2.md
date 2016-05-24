@@ -16,7 +16,7 @@
 <em>Linked document currenlty describes installation of EPL version which requires credentials to access EPL download server!</em><br />
 For community version you should follow the instructions about PHP version and installing a database, then go to <a href="http://software.opensuse.org/download.html?project=server%3AeGroupWare%3Atrunk&amp;package=egroupware-epl" target="_blank">open build server</a>&nbsp;to create the repository entry and install <strong>egroupware-epl</strong> package.&nbsp;</p>
 
-<p><strong>Recommended installation</strong>&nbsp;is via&nbsp;<strong>server:eGroupware repository</strong><em><strong>&nbsp;</strong></em>from&nbsp;<a href="http://software.opensuse.org/download/server:/eGroupWare/">open build service</a>, as its the only way allowing easy automatic updates:</p>
+<p><strong>Recommended installation</strong>&nbsp;is via&nbsp;<strong>server:eGroupware repository</strong><em><strong>&nbsp;</strong></em>from&nbsp;<a href="https://software.opensuse.org/download.html?project=server%3AeGroupWare&package=egroupware-epl">open build service</a>, as its the only way allowing easy automatic updates:</p>
 
 <ul>
 	<li><a href="http://software.opensuse.org/download.html?project=server%3AeGroupWare%3Atrunk&amp;package=egroupware-epl" style="color: rgb(12, 93, 165); line-height: 22.399999618530273px; margin: 0px; padding: 0px; border: 0px; outline: 0px; text-decoration: none; white-space: nowrap; background: transparent;" target="_blank">RPM and DEB packages from open build service</a><span style="line-height: 22.399999618530273px;">: openSUSE 12/13.*, SLES 11 SP2/3 or&nbsp;12, Fedora 17-19, RHEL 5-7, CentOS 5-7, Mandriva 2009/10, Debian, Ubuntu</span></li>
