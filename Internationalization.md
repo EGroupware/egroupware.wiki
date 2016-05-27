@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Internationalization**  
+
 ### How to create eGW applications for easy translation into other languages 
 
 The most important is to use variables for all labels, messages or any text which will appear on the user interface. When the programm finds such a variable it will pass it to the lang function which retrieves the correct translation according to the users lang settings:
@@ -65,4 +67,5 @@ echo $messages[$reason];
 </li>
 </ul>
 
-If you have more questions or additions to this page please add them here or mail them to RalfBecker
+If you have more questions or additions to this page please add them here or mail them to RalfBecker  
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Internationalization**  
