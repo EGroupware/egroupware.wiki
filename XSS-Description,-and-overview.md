@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting)  ▸ ** Editing XSS Description, and overview **
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **Editing XSS Description, and overview**
 
 ### Section 1 - Description, and overview  
 #### Introduction 
@@ -215,4 +215,4 @@ have to be reevaluated, new attack concepts and finally that there is nothing
 called a sure thing  (tm). In the end its always better to know your process
 capabilities and accept the reality of the unforeseeable. 
 
-> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting)  ▸ ** Editing XSS Description, and overview **  Go To: [[next Section|XSS Methods of Injection, and filtering]]
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **Editing XSS Description, and overview**  Go To: [[next Section|XSS Methods of Injection, and filtering]]
