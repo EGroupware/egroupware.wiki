@@ -1,4 +1,5 @@
 > [Wiki](Home) ▸ **Developer Docs**  
 
 [[Coding Standards|Coding Standards]]  
-[[VFS System|VFS System]]
+[[Internationalization|Internationalization]]  
+[[VFS System|VFS System]]  
