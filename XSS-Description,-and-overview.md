@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Cross Site Scripting**  
+
 ### Section 1 - Description, and overview  
 #### Introduction 
 So what is all the media fuss about XSS? 
@@ -213,4 +215,4 @@ have to be reevaluated, new attack concepts and finally that there is nothing
 called a sure thing  (tm). In the end its always better to know your process
 capabilities and accept the reality of the unforeseeable. 
 
-[[next Section|XSS Methods of Injection, and filtering]]
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Cross Site Scripting** Go To: [[next Section|XSS Methods of Injection, and filtering]]
