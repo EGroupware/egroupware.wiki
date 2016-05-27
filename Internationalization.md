@@ -67,5 +67,5 @@ echo $messages[$reason];
 </li>
 </ul>
 
-If you have more questions or additions to this page please add them here or mail them to RalfBecker  
+If you have more questions or additions to this page please add them here or mail them to <a href="https://github.com/ralfbecker" target="_blank">Ralf Becker</a>.    
 > [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Internationalization**  
