@@ -1,3 +1,4 @@
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **XSS Conclusion**
 
 #### Section 4 - Conclusion. 
 By now I hope you all understand that Cross sight scripting is not as trivial
@@ -25,4 +26,4 @@ You may not loose your server to XSS attacks, it may not DOS your network, but y
 may loose your users, and you may be the reason your clients lost their credit card
 numbers, fell victim to identity theft or had their accounts tampered with.
 
-back to DeveloperDocs / CrossSiteScripting or prev. Section ((XSS Inside the mind, mental walk along of a XSS hack))
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **XSS Conclusion**
