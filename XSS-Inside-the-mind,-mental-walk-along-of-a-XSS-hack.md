@@ -1,4 +1,4 @@
-
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **XSS Inside the mind, mental walk along of a XSS hack**
 
 ### Section 3 - Inside the mind, mental walk along of a XSS hack  
 In this section I am going to document some of actual scenarios I have found in
@@ -349,4 +349,4 @@ is executing from the same domain we do not have any problems with the cross dom
 security model and the prize is ours. 
 
 
-back to DeveloperDocs / CrossSiteScripting or prev. Section ((XSS Methods of Injection, and filtering)) or next Section ((XSS Conclusion))
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Cross Site Scripting](Cross Site Scripting) ▸ **XSS Inside the mind, mental walk along of a XSS hack** Go to next Section [[XSS Conclusion|XSS Conclusion]]
