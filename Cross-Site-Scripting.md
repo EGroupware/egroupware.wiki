@@ -17,6 +17,6 @@
 #### Section 4 - [[XSS Conclusion|XSS Conclusion]]  
 
 Less in dept Article on developerworks.ibm.com
-<a href="http://www-106.ibm.com/developerworks/library/wa-secxss/?ca=dgr-lnxw82PreventXSS" target="_blank">Prevent XSS</a>
+<a href="http://www-106.ibm.com/developerworks/library/wa-secxss/?ca=dgr-lnxw82PreventXSS" target="_blank">Prevent XSS</a> 
 
 > [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ **Cross Site Scripting**  
