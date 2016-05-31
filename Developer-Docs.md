@@ -3,6 +3,7 @@
 [[Coding Standards|Coding Standards]]  
 [[Internationalization|Internationalization]]  
 [[VFS System|VFS System]]  
+[[Code Corner|Code Corner]]  
 
 ***
 
