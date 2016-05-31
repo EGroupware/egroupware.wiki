@@ -155,7 +155,8 @@ Array
     [session_ip] => 10.44.33.94
     [session_lid] => me@default
     [userid] => me
-)```
+)
+```
 ***
 If you loose your sessionid you loose connection to eGroupware, or to put it straight: eGroupware throws you out.
 
