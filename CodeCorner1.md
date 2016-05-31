@@ -1,4 +1,5 @@
-((Code Corner|Up)) | ((CodeCorner2|the day after))
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Code Corner](Code Corner) ▸ **day one**  ▸ [day two](CodeCorner2) 
+
 ***
 On our first day, we had do do some of the stuff of day zero - the "how to get started" stuff - to be up to date. We went through the setup of the eGroupware Application, which is described ((AdminDocs|elsewhere)).
 
@@ -119,5 +120,4 @@ Unleash the ```_debug_array($GLOBALS['egw_info'])``` and you will get info throw
 ***
 If you loose your sessionid you loose connection to eGroupware, or to put it straight: eGroupware throws you out.
 
-
-Back to ((Code Corner)) Go on to ((CodeCorner2|the refining of the first days work))
+> [Wiki](Home) ▸ [Developer Docs](Developer Docs) ▸ [Code Corner](Code Corner) ▸ **day one**  ▸ [the refining of the first days work](CodeCorner2) 
