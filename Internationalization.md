@@ -2,27 +2,31 @@
 
 ### How to create eGW applications for easy translation into other languages 
 
-The most important is to use variables for all labels, messages or any text which will appear on the user interface. When the programm finds such a variable it will pass it to the lang function which retrieves the correct translation according to the users lang settings:
+The most important is to use variables for all labels, messages or any text which will appear on the user interface. When the program finds such a variable it will pass it to the lang function which retrieves the correct translation according to the users lang settings:
 
 ``` echo lang('Hello World !!!');```
 
 ### How does the translation-process works in eGW ? 
 
-The lang function is defined in ```api/src/Egw.php``` which is executet by header.inc.php:
+The lang function is defined in ```api/src/Egw.php``` which is executed by header.inc.php:
 ```php
-function lang($phrase,$p1='',$p2='',...,$p9='')
+function lang($phrase, $p1='', $p2='', ..., $p9='')
 {
-   return $GLOBALS['phpgw']->translation->translate($phrase,$p1,$p2,...,$p9);
+   return Api\Translation::translate($phrase, $p1, $p2, ..., $p9);
 }
 ```
 
-On every page-request, the user settings are loaded from the database into the array ```$GLOBALS['phpgw_info']['user']```. One of this preferences is the desired language. The translation class loads then the corresponding translated text into an (associative) array. On each lang-call the translation-class look if it has the label in the array and returns it, if it's there, else the original (hopefully complete and english) phrase is returned with an asterix '*' attached at the end. 
+On every page-request, the user settings are loaded from the database into the array ```$GLOBALS['phpgw_info']['user']```. One of this preferences is the desired language. The translation class loads then the corresponding translated text into an (associative) array. On each lang-call the translation-class look if it has the label in the array and returns it, if it's there, else the original (hopefully complete and english) phrase is returned with an asterisk '*' attached at the end. 
 
 The following definition of the lang-function shows that it can called with parameters. The syntax is: ```'%<n>'``` where ```<n>``` is a digit from 1 to 9 (in that order):
 
 ```lang('Hello %1 !!!',$user ? $user : lang('all'));```
 
 Each application provides the translations of its labels on a per-language basis in the file egw_<language-id>.lang in its lang-directory. The exact format of theses files (eg. fields, ordering and case of the labels) is described , but I would recommend to use the TranslationTools to work with the files instead of a simple text editor. setup loads the language-files into the database, whenever I install a new app or language. Since 0.9.14.002 the eGW checks for new translation (eg. updated lang-files via cvs) on each login. 
+
+Since 14.1 there is also a client-side API allowing to translate phrases:
+
+```egw('appname').lang('Hello %1 !!!',$user ? $user : egw.lang('all'));```
 
 ### There is a lot more to keep into your mind, here are some common pitfalls 
 <ul>
