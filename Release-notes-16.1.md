@@ -14,7 +14,7 @@ It contains many improvements AND lot's of bugfixes over the 14.3 release. To na
 
 ## Installation instructions
 * [Community version English](http://www.egroupware.org/fileadmin/files/installation-support/EN-CE-Installation.html), [Deutsch/German](http://www.egroupware.org/fileadmin/files/installation-support/DE-CE-Installation.html), [EPL Version English](http://www.egroupware.org/fileadmin/files/installation-support/EN-Stylite-EPL-Installation.html), [Deutsch/German](http://www.egroupware.org/fileadmin/files/installation-support/DE-Stylite-EPL-Installation.html)
-* prefered installation method is via package management of Linux distribution (because of easy permanent updates) from our repository at [Open Build Service](https://software.opensuse.org/download.html?project=server%3AeGroupWare&package=egroupware-epl)
+* [Open Build Service](https://software.opensuse.org/download.html?project=server%3AeGroupWare&package=egroupware-epl) repository via package management of your Linux distribution is our **prefered installation method**, because of easy of permanent updates
 * [Installation with Git](https://github.com/EGroupware/egroupware/blob/16.1/README.md) & myrepos via Github
 * [Archives](https://github.com/EGroupware/egroupware/releases) (not recommended, because difficult to update!) 
 
