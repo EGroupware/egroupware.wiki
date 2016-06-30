@@ -18,6 +18,7 @@ It contains many improvements AND lot's of bugfixes over the 14.3 release. To na
 * [Installation with Git](https://github.com/EGroupware/egroupware/blob/16.1/README.md) & myrepos via Github
 * [Archives](https://github.com/EGroupware/egroupware/releases) **not recommended**, because difficult to update!
 * for RHEL and CentOS 6 or 7 we recommend PHP 7.0 from [IUS Community repo](https://ius.io/Usage/), which need to be installed before EGroupware
+* [Stylite AG offers special prices assisting you with the update](http://www.egroupware.org/en/products/migration.html), [Deutsch](http://www.egroupware.org/de/produkte/migration.html)
 
 ## Please note / Erata
 * when updating from previous version **eSync (Active Sync) profiles have to be deleted on device** and recreated
