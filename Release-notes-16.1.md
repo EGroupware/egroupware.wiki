@@ -21,8 +21,10 @@ It contains many improvements AND lot's of bugfixes over the 14.3 release. To na
 * [Stylite AG offers special prices assisting you with the update](http://www.egroupware.org/en/products/migration.html), [Deutsch](http://www.egroupware.org/de/produkte/migration.html)
 
 ## Please note / Erata
-* when updating from previous version **eSync (Active Sync) profiles have to be deleted on device** and recreated
+* When updating from previous version **eSync (Active Sync) profiles have to be deleted on device** and recreated
 (CalDAV/CardDAV is NOT affected)!
-* to **speed up PHP** you should **install an opcode cache** like OpCache (or APC for PHP 5.4)
+* To **speed up PHP** you should **install an opcode cache** like OpCache (or APC for PHP 5.4)
 * EGroupware relies havily on caching: it does this by default in filesystem, to **improve speed** you should **install APC or APCu** PHP extension with at least 128MB memory (apc.shm_size * apc.shm_segments >= 128MB)
-* for updates from versions before 14.3 also refer to [release notes of version 14.2](https://github.com/EGroupware/egroupware/wiki/Release-notes-14.2)
+* Updating openSUSE or SLES using "zypper update egroupware-epl" fails to install egroupware-epl-compat package automatic. Either use "zypper update" to update everything, or "zypper install egroupware-epl-compat" to add package manually.
+* Printing in Calendar with Firefox under Windows does not work due to a bug in Firefox. Currently only workaround is either not using Firefox or Windows.
+* For updates from versions before 14.3 also refer to [release notes of version 14.2](https://github.com/EGroupware/egroupware/wiki/Release-notes-14.2)
