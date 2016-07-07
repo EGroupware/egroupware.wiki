@@ -1,7 +1,5 @@
 <h1><span style="font-family:arial, helvetica, sans-serif; font-size:10pt;">​</span>Group administration for 1.8 CE in 14.1+</h1>
 
-<div>&nbsp;</div>
-
 <div>To update you need to note down credentials (username/password) given when you submit your monthly usage-statistic. Replace USER and PASS in following instructions with them.<br />
 If you forgot to note your credentials, you have to wait for next submission to get them displayed again!</div>
 
@@ -15,7 +13,7 @@ If you forgot to note your credentials, you have to wait for next submission to 
 
 <div>&nbsp;</div>
 
-<div>For RHEL or !CentOS you need to create a repository file /etc/yum.repos.d/community.repo with following content:</div>
+<div>For RHEL or CentOS you need to create a repository file /etc/yum.repos.d/community.repo with following content:</div>
 
 <div>
 <pre style="margin: 0px 10px 0px 2em; padding: 4px; border: 1px dotted rgb(128, 128, 128); outline: 0px; font-size: 1.2em; overflow-x: auto; line-height: normal; background: rgba(128, 128, 128, 0.0980392);">
@@ -57,7 +55,7 @@ deb http://USER:PASS@download.stylite.de/repos/community/Debian_7.0/ ./</pre>
 
 <div>If you think you must not use packages, you can find an archive at following URL:</div>
 
-<div style="margin-left: 40px;">http://download.stylite.de/repos/community/Debian_7.0/egroupware-epl-groups_14.1.20140617.orig.tar.gz</div>
+<div style="margin-left: 40px;"><a href="https://download.stylite.de/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz">https://download.stylite.de/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz</a></div>
 
 <div>It will prompt for your credentials and you need to unpack it's content in your EGroupware install directory. For Windows you can use eg. 7-zip to unpack it.</div>
 
