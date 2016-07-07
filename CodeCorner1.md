@@ -57,7 +57,7 @@ But you need the (required) file ```setup.inc.php``` in folder ```$app/setup```.
 
 	/* Dependencies for this app to work */
 	// we intend to build up from the newest api
-	$setup_info['mail']['depends'][] = array(
+	$setup_info['test']['depends'][] = array(
 		'appname'  => 'api',
 		'versions' => Array('16.1')
 	);
