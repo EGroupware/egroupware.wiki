@@ -86,7 +86,7 @@ Assume that we wanted to name our first eTemplate <em>index</em>.<br />
 	<dd>
 	<dl>
 		<dt>Step 1</dt>
-		<dd>create a file <pre>index.xet</pre> in the <pre>templates/default</pre> directory of our app <pre>test</pre>. ... <pre>test/templates/default/index.xet</pre> .</dd>
+		<dd>create a file <code>index.xet</code> in the <code>templates/default</code> directory of our app <code>test</code>. ... <pre>test/templates/default/index.xet</pre> .</dd>
 	</dl>
 	</dd>
 </dl>
