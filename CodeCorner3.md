@@ -170,7 +170,7 @@ An h-rule and a grid with our inputboxes and two buttons. one to clear, one to s
 	<dl>
 		<dt>Step 4</dt>
 		<dd>
-thats a typical textbox with lable up front (description), placed in a grid (for alignment)
+thats a typical textbox with label up front (description), placed in a grid (for alignment)
 <pre>
 				&lt;row&gt;
 					&lt;description font_style="20" href="40" value="firstname" no_lang="1"/&gt;
