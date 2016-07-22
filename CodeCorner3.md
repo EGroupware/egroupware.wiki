@@ -139,8 +139,7 @@ Assume that we wanted to name our first eTemplate <em>index</em>.<br />
 		&lt;/grid&gt;
 	&lt;/template&gt;
 </pre>
-Its a template with two grids. one, the first, placed within a groupbox to hold some debug-info. output after submit.
-An h-rule and a grid with our inputboxes and two buttons. one to clear, one to submit
+Its a template with a grid with our inputboxes and two buttons. one to clear, one to submit
 </dd>
 	</dl>
 
