@@ -298,7 +298,7 @@ those are buttons in a row (of a grid)
 		</ul>
 		</dd>
 	</dl>
-![etemplate3](pics/etemplate4.png)
+<img src="pics/etemplate4.png" tile="our new template" alt"this is basically what you should get">
 	</dd>
 </dl>
 <br />
@@ -307,7 +307,7 @@ security issues, callbacks (e.g. for required field values, etc.
 <dl>
 	<dd>
 	<dl>
-		<dd>![etemplate3](pics/etemplate3.png)</dd>
+		<dd><img src="pics/etemplate3.png" title="how etemplate works" alt="scheme how etemplate works"></dd>
 	</dl>
 	</dd>
 </dl>
