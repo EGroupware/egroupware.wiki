@@ -298,6 +298,7 @@ those are buttons in a row (of a grid)
 		</ul>
 		</dd>
 	</dl>
+![etemplate3](pics/etemplate4.png)
 	</dd>
 </dl>
 <br />
@@ -306,7 +307,7 @@ security issues, callbacks (e.g. for required field values, etc.
 <dl>
 	<dd>
 	<dl>
-		<dd>[vfs:/home/Manual/etemplate3.png]</dd>
+		<dd>![etemplate3](pics/etemplate3.png)</dd>
 	</dl>
 	</dd>
 </dl>
