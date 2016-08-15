@@ -2,7 +2,7 @@
 It contains many improvements AND lot's of bugfixes over the 14.3 release. To name a few:
 * Calendar: complete rewrite of user interface for improved functionality, drag&drop, context menu
 * Mobile: new mobile phone and tablet user interface offering compact display on devices
-* Desktop: new brighter desktop template, lots of work on usebility and look & feel
+* Desktop: new brighter desktop template, lots of work on usability and look & feel
 * Mail/InfoLog: PGP end-to-end encryption using Mailvelope plugin (InfoLog EPL only)
 * eSync: update to Z-Push 2.3 fixing several Android problems and syncs Outlook 2013/6
 
