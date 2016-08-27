@@ -26,6 +26,16 @@ It contains many improvements AND lot's of bugfixes over the 14.3 release. To na
 * To **speed up PHP** you should **install an opcode cache** like OpCache (or APC for PHP 5.4)
 * EGroupware relies havily on caching: it does this by default in filesystem, to **improve speed** you should **install APC or APCu** PHP extension with at least 128MB memory (apc.shm_size * apc.shm_segments >= 128MB)
 * Updating openSUSE or SLES using "zypper update egroupware-epl" fails to install egroupware-epl-compat package automatic. Either use "zypper update" to update everything, or "zypper install egroupware-epl-compat" to add package manually.
+* New installs no longer contain the following (deprecated) modules by default, thought you can still install them separately via your package manager (or all together via egroupware-epl-compat archive). In-place-updates update them as expected.
+
+> - SiteMgr
+> - KnowledgeBase
+> - Wiki
+> - SambaAdmin (Samba 3 LDAP integration, use ActiveDirectory for Samba4)
+> - phpFreeChat (not available with PHP 7.0+)
+> - Stylite template (11.1 default template with iDots look and tabs)
+> - old eTemplate 1 app and old phpgwapi (new eTemplate2 and current API are in api directory) 
+
 * Printing in Calendar with Firefox under Windows does not work due to a bug in Firefox. Currently only workaround is either not using Firefox or Windows.
 * [Groups app for long time community users](https://github.com/EGroupware/egroupware/wiki/Group-administration-for-long-time-CE-users) is available in a 16.1 compatible version through the same repo.
 * Updating an existing installation, you want to generate a new header.inc.php via Setup / Headeradmin (lower login), specially if you plan to remove all old apps requiring egroupware-epl-compat package.
