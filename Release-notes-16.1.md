@@ -34,7 +34,7 @@ It contains many improvements AND lot's of bugfixes over the 14.3 release. To na
 > - SambaAdmin (Samba 3 LDAP integration, use ActiveDirectory for Samba4)
 > - phpFreeChat (not available with PHP 7.0+)
 > - Stylite template (11.1 default template with iDots look and tabs)
-> - old eTemplate 1 app and old phpgwapi (new eTemplate2 and current API are in api directory) 
+> - old eTemplate 1 app and phpgwapi (new eTemplate2 and current API are in api directory / egroupware-epl-core package) 
 
 * Printing in Calendar with Firefox under Windows does not work due to a bug in Firefox. Currently only workaround is either not using Firefox or Windows.
 * [Groups app for long time community users](https://github.com/EGroupware/egroupware/wiki/Group-administration-for-long-time-CE-users) is available in a 16.1 compatible version through the same repo.
