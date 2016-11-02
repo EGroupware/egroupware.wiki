@@ -11,7 +11,7 @@ Inhalt
   *   [Ubuntu](#ubuntu)
 
 *   [MySQL und PHP Anpassungen](#mysql-und-php-anpassungen)
-*   [SSL (https) Zugang zu Ihrer EGroupware einrichten](#ssl-(https)-zugang-zu-ihrer-egroupware-einrichten)
+*   [SSL (https) Zugang zu Ihrer EGroupware einrichten](#ssl-https-zugang-zu-ihrer-egroupware-einrichten)
 *   [Aktualisierung Ihrer Installation](#aktualisierung-ihrer-installation)
 
 * * *
