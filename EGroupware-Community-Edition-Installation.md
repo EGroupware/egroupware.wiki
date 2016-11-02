@@ -1,4 +1,4 @@
-
+> [wiki][installation-instructions] **EGroupware Community Edition Installation**
 
 Content
 =======
