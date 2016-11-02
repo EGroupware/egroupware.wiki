@@ -1,17 +1,4 @@
 
-<hr>
-
-<a href="http://www.egroupware.org" target="_blank">
-<img src="https://my.stylite.de/egw/api/templates/default/images/logo.svg" alt="Stylite AG"></a>
-
-<h1> 
-EGroupware Community Edition Installation<br>
-</h1>
-
-<h2>EGroupware Community Edition Installation<br>
-</h2>
-
-
 <a id="I"><h3>Content</h3></a>
 <ul>
   <li><a href="#K1">Short Overview</a></li>
