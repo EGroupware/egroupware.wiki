@@ -3,9 +3,8 @@
 * [checkout EGroupware stable release (16.1)](https://github.com/EGroupware/egroupware/blob/16.1/README.md) ([[release notes|Release Notes 16.1]]) 
 * [changelog and release history](https://github.com/EGroupware/egroupware/releases)
 <hr />
-<a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions" target="_blank">Installation and Update Instructions (English)</a>  
-<a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions"target="_blank">Installations- und Updateanleitung (Deutsch)</a>  
-<hr />
+<a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions" target="_blank">Installation and Update Instructions</a>  
+
 [[Developer Docs|Developer Docs]]  
 
 
