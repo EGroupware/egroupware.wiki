@@ -6,7 +6,7 @@ Inhalt
 *   [Installation](#installation)
 
   *   [RedHat und CentOS](#redhat-und-centos)
-  *   [SuSE (SLES und OpenSuSE)](#suse-(sles-und-opensuse))
+  *   [SuSE (SLES und OpenSuSE)](#suse-sles-und-opensuse)
   *   [Debian](#debian)
   *   [Ubuntu](#ubuntu)
 
