@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Editing Installation instructions**  
+> [Wiki](Home) ▸ **Installation instructions**  
 
 * EGroupware Community Edition Installation
 <br/>
