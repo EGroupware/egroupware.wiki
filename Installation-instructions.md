@@ -6,7 +6,7 @@
 
 * EPL Version
 <br/>
-[English] (https://github.com/EGroupware/egroupware/wiki/installation-epl-en)
+[English] (https://github.com/EGroupware/egroupware/wiki/EGroupware-EPL-Installation)
 <br/>
-[Deutsch] (https://github.com/EGroupware/egroupware/wiki/installation-epl-de)
+[Deutsch] (https://github.com/EGroupware/egroupware/wiki/EGroupware-EPL-Installation-(Deutsch))
 
