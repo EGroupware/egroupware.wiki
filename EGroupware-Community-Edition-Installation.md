@@ -4,7 +4,7 @@
 
 </a>
 
-*   [Short Overview](#Short-Overview)
+*   [Short Overview](#short-overview)
 *   [What do I need to backup, if I have a already running EGroupware Installation](#K2)
 *   [Installation](#K3)
 
