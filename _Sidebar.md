@@ -4,8 +4,8 @@
 * [[release notes 16.1|Release Notes 16.1]] 
 * [changelog ...](https://github.com/EGroupware/egroupware/releases)
 <hr />
-* <a href="http://www.egroupware.org/en/technical/technical-information/installation-instructions-and-requirements.html" target="_blank">Installation etc. (English)</a>  
-* <a href="http://www.egroupware.org/de/technik/technische-informationen/installationsanleitung.html"target="_blank">Installationsanleitung</a>  
+* <a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions" target="_blank">Installation etc. (English)</a>  
+* <a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions"target="_blank">Installationsanleitung</a>  
 <hr />
 * [[Developer Docs|Developer Docs]]  
 
