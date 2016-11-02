@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Editing Installation instructions**  
+
 * EGroupware Community Edition Installation
 <br/>
 [English] (https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation)
