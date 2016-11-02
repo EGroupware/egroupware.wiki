@@ -2,21 +2,21 @@ Inhalt
 ======
 
 *   [Kurzübersicht](#kurzübersicht)
-*   [Der Stylite AG Downloadserver](#K2)
-*   [Was muss ich bei einer bereits vorhandenen EGroupware Installation sichern](#K3)
-*   [Die EGroupware EPL Installation über die Pakete aus dem Stylite Repository](#K4)
+*   [Der Stylite AG Downloadserver](#der-stylite-ag-downloadserver)
+*   [Was muss ich bei einer bereits vorhandenen EGroupware Installation sichern](#was-muss-ich-bei-einer-bereits-vorhandenen-egroupware-installation-sichern)
+*   [Die EGroupware EPL Installation über die Pakete aus dem Stylite Repository](#die-egroupware-epl-installation-%C3%BCber-die-pakete-aus-dem-stylite-repository)
 
-*   [RedHat und CentOS](#K5)
-*   [SuSE (SLES und OpenSuSE)](#K6)
-*   [Debian](#K7)
-*   [Ubuntu](#K8)
+  *   [RedHat und CentOS](#redhat-und-centos)
+  *   [SuSE (SLES und OpenSuSE)](#suse-sles-und-opensuse)
+  *   [Debian](#debian)
+  *   [Ubuntu](#ubuntu)
 
-*   [Das Post-Install Script](#K9)
-*   [Einbinden von Samba/CIFS Verzeichnissen in den EGroupware Dateimanager](#K10)
-*   [MySQL und PHP Anpassungen](#K11)
-*   [SSL (https) Zugang zu Ihrer EGroupware einrichten](#K12)
-*   [Aktualisierung Ihrer Installation](#K13)
-*   [Lizenz aktivieren](#K14)
+*   [Das Post-Install Script](#das-post-install-script)
+*   [Einbinden von Samba/CIFS Verzeichnissen in den EGroupware Dateimanager](#einbinden-von-sambacifs-verzeichnissen-in-den-egroupware-dateimanager)
+*   [MySQL und PHP Anpassungen](#mysql-und-php-anpassungen)
+*   [SSL (https) Zugang zu Ihrer EGroupware einrichten](#ssl-https-zugang-zu-ihrer-egroupware-einrichten)
+*   [Aktualisierung Ihrer Installation](#aktualisierung-ihrer-installation)
+*   [Lizenz aktivieren](#lizenz-aktivieren)
 
 * * *
 
