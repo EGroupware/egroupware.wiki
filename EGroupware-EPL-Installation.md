@@ -6,10 +6,10 @@ Content
 *   [What do I need to backup, if I have a already running EGroupware Installation](#what-do-i-need-to-backup,-if-i-have-a-already-running-egroupware-installation)
 *   [The EGroupware EPL Installation using the Stylite Repository](#the-egroupware-epl-installation-using-the-stylite-repository)
 
-*   [RedHat and CentOS](#redhat-and-centos)
-*   [SuSE (SLES and OpenSuSE)](#suse-sles-and-opensuse)
-*   [Debian](#debian)
-*   [Ubuntu](#ubuntu)
+  *   [RedHat and CentOS](#redhat-and-centos)
+  *   [SuSE (SLES and OpenSuSE)](#suse-sles-and-opensuse)
+  *   [Debian](#debian)
+  *   [Ubuntu](#ubuntu)
 
 *   [The Post-Install Script](#the-post-install-script)
 *   [Embed Samba/CIFS Shares into EGroupware Filemanager](#embed-samba/cifs-shares-into-egroupware-filemanager)
