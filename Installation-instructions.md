@@ -1,8 +1,8 @@
 * Community Version
 <br/>
-[English] (https://github.com/EGroupware/egroupware/wiki/installation-community-en)
+[English] (https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation)
 <br/>
-[Deutsch] (https://github.com/EGroupware/egroupware/wiki/installation-community-de)
+[Deutsch] (https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation-(Deutsch))
 
 * EPL Version
 <br/>
