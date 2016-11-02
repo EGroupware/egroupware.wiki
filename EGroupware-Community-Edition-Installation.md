@@ -1,4 +1,4 @@
-> > [Wiki](Home) ▸ [Installation instructions](installation-instructions) ▸ **EGroupware Community Edition Installation**
+> [Wiki](Home) ▸ [Installation instructions](installation-instructions) ▸ **EGroupware Community Edition Installation**
 
 Content
 =======
