@@ -65,5 +65,5 @@ deb http://USER:PASS@download.stylite.de/repos/community/Debian_7.0/ ./</pre>
 
 <div>The <strong>group administration app is free of charge</strong> and published under same license as our commercial EPL subscription:</div>
 
-<div>Stylite AG grants you an <strong>unlimited right to use</strong> the code, but you are <strong>not allowed to redistribute</strong> it!</div>
+<div>EGroupware GmbH grants you an <strong>unlimited right to use</strong> the code, but you are <strong>not allowed to redistribute</strong> it!</div>
 </div>
