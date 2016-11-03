@@ -86,13 +86,13 @@ Nach der Installation müssen Sie in das EGroupware setup, um die vorhandenen Da
 
 <a id="K4">
 
-### Die EGroupware EPL Installation über die Pakete aus dem Stylite Repository
+### Die EGroupware EPL Installation über die Pakete aus unserem Repository
 
 </a>
 
 Bei allen Distributionen sind die Installationsschritte als Benutzer _root_ mit den dazugehörenden Rechten auszuführen.
 
-Bitte beachten Sie, dass Ihr Netzwerk für http/80, https/443 bzw. Ihre Firewall entspechend für diesen Server eingerichtet wird.
+Bitte beachten Sie, dass Ihr Netzwerk für http/80, https/443 bzw. Ihre Firewall entsprechend für diesen Server eingerichtet wird.
 
 Hilfe zu den benutzten Befehlen erhalten Sie auch auf Ihrem System über die sogenannten Manual-Pages mit dem Aufruf _man Befehlsname_ oder auch in dem Sie den Befehl mit der Option _-h_ bzw. _--help_ aufrufen. Meistens wird Ihnen auch eine sogenannte Gebrauchsangabe (usage) gegeben, wenn Sie den Befehl ohne Optionen und anderen Angaben eingeben.
 
@@ -156,22 +156,22 @@ _Bitte beachten:_ für CentOS 7 und RedHat 7 unterscheidet sich die Installation
 
 _Schritt 1 - alle Versionen:_
 
-Einrichten des Stylite EGroupware Repository.
+Einrichten des EGroupware EPL Repository.
 
 Wechseln Sie in das Verzeichnis /etc/yum.repos.d/
 
 <pre>cd /etc/yum.repos.d/
 </pre>
 
-und legen Sie die Datei stylite-epl.repo
+und legen Sie die Datei egroupware-epl.repo
 
-<pre>vi stylite-epl.repo
+<pre>vi egroupware-epl.repo
 </pre>
 
 mit folgendem Inhalt an:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (RHEL_VERSION)
+<pre>[egroupware-epl]
+name=EGroupware EPL (RHEL_VERSION)
 type=rpm-md
 baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
 gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
@@ -181,8 +181,8 @@ enabled=1
 
 Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer RedHat, CentOS Version, z.B:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (RHEL_7)
+<pre>[egroupware-epl]
+name=EGroupware EPL (RHEL_7)
 type=rpm-md
 baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/RHEL_7/
 gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/RHEL_7/repodata/repomd.xml.key
@@ -326,7 +326,7 @@ Editieren Sie die php.ini Datei und fügen Sie die Variable _date.timezone_ in d
 <pre>date.timezone = Europe/Berlin
 </pre>
 
-Weitere Timezone Defnitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
+Weitere Timezone Definitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
 
 Sollten Sie keine php Version installiert haben, setzten Sie die _date.timezone_ für php nach dem erfolgreichen Ausführen der Datenbank und EGroupware EPL Installation.
 
@@ -335,7 +335,7 @@ Damit die Zeitzone erkannt wird ist ein Webserver Restart erforderlich:
 <pre>systemctl restart httpd
 </pre>
 
-Installieren Sie jetz MySQL Server und EGroupware in der angegebenen Reihenfolge (PHP, Pear, Pecl und der Webserver werden mit der EGroupware automatisch per definierten Abhängigkeiten mit installiert):
+Installieren Sie jetzt MySQL Server und EGroupware in der angegebenen Reihenfolge (PHP, Pear, Pecl und der Webserver werden mit der EGroupware automatisch per definierten Abhängigkeiten mit installiert):
 
 <pre>yum install mariadb-server
 systemctl start mariadb
@@ -369,7 +369,7 @@ _Alle Versionen_
 
 In der Datei /root/egroupware-epl-install.log stehen jetzt am Ende nach erfolgreicher Installation die Logindaten Ihrer EGroupware.
 
-Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und in /var/log/yum.log. Bitte wenden Sie sich dann gegebenenfalls an unseren Stylite AG Support, um die Fehlerursache gemeinsam zu beheben.
+Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und in /var/log/yum.log. Bitte wenden Sie sich dann gegebenenfalls an den Support der EGroupware GmbH, um die Fehlerursache gemeinsam zu beheben.
 
 Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen an Ihrer MySQL Datenbank vorzunehmen. Details dazu finden Sie im Kapitel [MySQL und PHP Anpassungen](#K11).
 
@@ -435,22 +435,22 @@ Verfügbare Versionen:
 
 _Schritt 1:_
 
-Einrichten des benötigten Stylite Repository.
+Einrichten des benötigten EGroupware EPL Repository.
 
 Wechseln Sie in das Verzeichnis /etc/zypp/repos.d/
 
 <pre>cd /etc/zypp/repos.d/
 </pre>
 
-und legen Sie die Datei stylite-epl.repo
+und legen Sie die Datei egroupware-epl.repo
 
-<pre>vi stylite-epl.repo
+<pre>vi egroupware-epl.repo
 </pre>
 
 mit folgendem Inhalt an:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (openSUSE VERSION)
+<pre>[egroupware-epl]
+name=EGroupware EPL (openSUSE VERSION)
 type=rpm-md
 baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
 gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
@@ -461,8 +461,8 @@ autorefresh=1
 
 Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer openSUSE Version, z.B:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (openSUSE 13.2)
+<pre>[egroupware-epl]
+name=EGroupware EPL (openSUSE 13.2)
 type=rpm-md
 baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/openSUSE_13.2/
 gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/openSUSE_13.2/repodata/repomd.xml.key
@@ -499,7 +499,7 @@ Editieren Sie die php.ini Datei und fügen Sie die Variable _date.timezone_ in d
 <pre>date.timezone = Europe/Berlin
 </pre>
 
-Weitere Timezone Defnitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
+Weitere Timezone Definitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
 
 Sollten Sie keine php Version installiert haben, setzten Sie die _date.timezone_ für php nach dem erfolgreichen Ausführen der Datenbank und EGroupware EPL Installation.
 
@@ -512,7 +512,7 @@ _Alle Versionen_
 
 In der Datei /root/egroupware-epl-install.log stehen jetzt am Ende nach erfolgreicher Installation die Logindaten Ihrer EGroupware.
 
-Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an unseren Stylite AG Support, um die Fehlerursache gemeinsam zu beheben.
+Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an den Support der EGroupware GmbH, um die Fehlerursache gemeinsam zu beheben.
 
 Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen an Ihrer MySQL Datenbank vorzunehmen. Details dazu finden Sie im Kapitel [MySQL und PHP Anpassungen](#K11).
 
@@ -520,22 +520,22 @@ Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen 
 
 _Schritt 1:_
 
-Einrichten des benötigten Stylite Repository.
+Einrichten des benötigten EGroupware EPL Repository.
 
 Wechseln Sie in das Verzeichnis /etc/zypp/repos.d/
 
 <pre>cd /etc/zypp/repos.d/
 </pre>
 
-und legen Sie die Datei stylite-epl.repo
+und legen Sie die Datei egroupware-epl.repo
 
-<pre>vi stylite-epl.repo
+<pre>vi egroupware-epl.repo
 </pre>
 
 mit folgendem Inhalt an:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (SLE VERSION)
+<pre>[egroupware-epl]
+name=EGroupware EPL (SLE VERSION)
 type=rpm-md
 baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
 gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
@@ -546,8 +546,8 @@ autorefresh=1
 
 Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer SLES Version, z.B:
 
-<pre>[stylite-epl]
-name=Stylite EGroupware EPL (SLE 12)
+<pre>[egroupware-epl]
+name=EGroupware EPL (SLE 12)
 type=rpm-md
 baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/SLE_12/
 gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/SLE_12/repodata/repomd.xml.key
@@ -567,7 +567,7 @@ Setzten Sie die $LANG Variable für Ihre Sprache auf den entsprechenden Wert.
 <pre>export LANG=de
 </pre>
 
-Püfen Sie, ob auf Ihrem Server bereits eine php Version installiert ist mit:
+Prüfen Sie, ob auf Ihrem Server bereits eine php Version installiert ist mit:
 
 <pre>php -v
 </pre>
@@ -584,7 +584,7 @@ Editieren Sie die php.ini Datei und fügen Sie die Variable _date.timezone_ in d
 <pre>date.timezone = Europe/Berlin
 </pre>
 
-Weitere Timezone Defnitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
+Weitere Timezone Definitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
 
 Sollten Sie keine php Version installiert haben, setzten Sie die _date.timezone_ für php nach dem erfolgreichen Ausführen der Datenbank und EGroupware EPL Installation.
 
@@ -597,7 +597,7 @@ _Alle Versionen_
 
 In der Datei /root/egroupware-epl-install.log stehen jetzt am Ende nach erfolgreicher Installation die Logindaten Ihrer EGroupware.
 
-Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an unseren Stylite AG Support, um die Fehlerursache gemeinsam zu beheben.
+Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an den Support der EGroupware GmbH, um die Fehlerursache gemeinsam zu beheben.
 
 Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen an Ihrer MySQL Datenbank vorzunehmen. Details dazu finden Sie im Kapitel [MySQL und PHP Anpassungen](#K11).
 
@@ -653,27 +653,27 @@ Verfügbare Versionen:
 
 _Schritt 1:_
 
-Einrichten des benötigten Stylite Repository.
+Einrichten des benötigten EGroupware EPL Repository.
 
 Wechseln Sie in das Verzeichnis /etc/apt/sources.list.d
 
 <pre>cd /etc/apt/sources.list.d/
 </pre>
 
-und legen Sie die Datei stylite-epl.sources.list
+und legen Sie die Datei egroupware-epl.sources.list
 
-<pre>vi stylite-epl.sources.list
+<pre>vi egroupware-epl.sources.list
 </pre>
 
 mit folgendem Inhalt an:
 
-<pre># Stylite EPL repository
+<pre># EGroupware EPL repository
 deb http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/ ./
 </pre>
 
 Ersetzten Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer Debian Version, z.B:
 
-<pre># Stylite EPL repository
+<pre># EGroupware EPL repository
 deb http://peter:geheim@download.stylite.de/repos/stylite-epl/Debian_8.0/ ./
 </pre>
 
@@ -716,7 +716,7 @@ Editieren Sie die php.ini Datei und fügen Sie die Variable _date.timezone_ in d
 
 Weitere Timezone Defnitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
 
-Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an unseren Stylite AG Support, um die Fehlerursache gemeinsam zu beheben.
+Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an den Support der EGroupware GmbH, um die Fehlerursache gemeinsam zu beheben.
 
 Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen an Ihrer MySQL Datenbank vorzunehmen. Details dazu finden Sie im Kapitel [MySQL und PHP Anpassungen](#K11).
 
@@ -780,27 +780,27 @@ Verfügbare Versionen:
 
 _Schritt 1:_
 
-Einrichten des benötigten Stylite Repository.
+Einrichten des benötigten EGroupware EPL Repository.
 
 Wechseln Sie in das Verzeichnis /etc/apt/sources.list.d
 
 <pre>cd /etc/apt/sources.list.d/
 </pre>
 
-und legen Sie die Datei stylite-epl.sources.list
+und legen Sie die Datei egroupware-epl.sources.list
 
-<pre>vi stylite-epl.sources.list
+<pre>vi egroupware-epl.sources.list
 </pre>
 
 mit folgendem Inhalt an:
 
-<pre># Stylite EPL repository
+<pre># EGroupware EPL repository
 deb http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/ ./
 </pre>
 
 Ersetzten Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer Ubuntu Version, z.B:
 
-<pre># Stylite EPL repository
+<pre># EGroupware EPL repository
 deb http://peter:geheim@download.stylite.de/repos/stylite-epl/xUbuntu_16.04/ ./
 </pre>
 
@@ -847,7 +847,7 @@ Editieren Sie die php.ini Datei und fügen Sie die Variable _date.timezone_ in d
 
 Weitere Timezone Defnitionen finden Sie unter: [http://php.net/date.timezone](http://php.net/date.timezone) und [http://de2.php.net/manual/de/timezones.php](http://de2.php.net/manual/de/timezones.php)  
 
-Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an unseren Stylite AG Support, um die Fehlerursache gemeinsam zu beheben.
+Sollten Fehler während der Installation aufgetreten sein, finden Sie Hinweise in /root/egroupware-epl-install.log und unter in /var/log/ befindlichen Logdateien. Bitte wenden Sie sich dann gegebenenfalls an den Support der EGroupware GmbH, um die Fehlerursache gemeinsam zu beheben.
 
 Je nach geplanter Benutzeranzahl Ihrer Installation ist es sinnvoll Anpassungen an Ihrer MySQL Datenbank vorzunehmen. Details dazu finden Sie im Kapitel [MySQL und PHP Anpassungen](#K11).
 
@@ -859,7 +859,7 @@ _Zurück zum [Inhaltsverzeichnis](#inhalt)_
 
 </a>
 
-Bei der bisher beschriebenen Paketinstallation über das Stylite Repository werden zum Ende hin Konfigurationen der EGroupware mittels Programm vorgenommen, die bei einer manuellen Installation mit dem EGroupware-Setup gemacht werden.
+Bei der bisher beschriebenen Paketinstallation über das EGroupware EPL Repository werden zum Ende hin Konfigurationen der EGroupware mittels Programm vorgenommen, die bei einer manuellen Installation mit dem EGroupware-Setup gemacht werden.
 
 Das post_install.php Script übernimmt diese Funktionen. Es liegt in:
 
@@ -1164,9 +1164,9 @@ _Zurück zum [Inhaltsverzeichnis](#inhalt)_
 
 </a>
 
-Ab der Stylite EGroupware EPL Version 14 wurde ein Lizenzsystem eingeführt.
+Ab der EGroupware EPL Version 14 wurde ein Lizenzsystem eingeführt.
 
-Mit dem Kauf Ihrer Stylite EGroupware EPL haben Sie eine Lizenz für eine bestimmte Anzahl an Benutzern erworben.
+Mit dem Kauf Ihrer EGroupware EPL haben Sie eine Lizenz für eine bestimmte Anzahl an Benutzern erworben.
 
 Damit Sie in Ihrer EGroupware EPL Benutzer hinzufügen können, müssen Sie Ihre Lizenz aktivieren.
 
@@ -1177,7 +1177,7 @@ Sie aktivieren Ihre Lizenz wie folgt:
 *   im linken Feld unterhalb Admin mit Klicken auf das Pluszeichen die Liste Anwendungen öffnen
 *   ein weiterer Klick auf das Plus von EPL-Funktionen zeigt Ihnen den Listenpunkt Lizenzschlüssel; diesen durch Anklicken auswählen
 *   im rechten Fenster wird nun die Lizenzverwaltung angezeigt
-*   in den oberen Feldern bei Benutzername und Passwort, den Benutzer und das Passwort Ihres MyStylite Benutzers eintragen und speichern
+*   in den oberen Feldern bei Benutzername und Passwort, den Benutzer und das Passwort Ihres my.egroupware.org Benutzers eintragen und speichern
 *   damit ist Ihre Lizenz aktiv
 
 * * *
