@@ -4,9 +4,9 @@ Inhalt
 ======
 
 *   [Kurzübersicht](#kurzübersicht)
-*   [Der Stylite AG Downloadserver](#der-stylite-ag-downloadserver)
+*   [Der EGroupware EPL Downloadserver](#der-egroupware-epl-downloadserver)
 *   [Was muss ich bei einer bereits vorhandenen EGroupware Installation sichern](#was-muss-ich-bei-einer-bereits-vorhandenen-egroupware-installation-sichern)
-*   [Die EGroupware EPL Installation über die Pakete aus dem Stylite Repository](#die-egroupware-epl-installation-%C3%BCber-die-pakete-aus-dem-stylite-repository)
+*   [Die EGroupware EPL Installation über die Pakete aus unserem Repository](#die-egroupware-epl-installation-%C3%BCber-die-pakete-aus-unserem-repository)
 
   *   [RedHat und CentOS](#redhat-und-centos)
   *   [SuSE (SLES und OpenSuSE)](#suse-sles-und-opensuse)
@@ -43,24 +43,24 @@ Eine Installation der EGroupware besteht aus folgenden Arbeitsschritten:
 *   Installation der EGroupware Software
 *   Konfiguration des Webservers, der Scriptsprache „php” und des Datenbankservers
 *   erstellen der EGroupware Datenbank und deren Tabellen und das Ausführen der weiteren EGroupware „Setup” Schritte
-*   ab Stylite EGroupware EPL Version 14 aktivieren Ihrer Lizenz
+*   ab EGroupware EPL Version 14 aktivieren Ihrer Lizenz
 
-Mit dem Bereitstellen der EGroupware EPL Paket Distribution für Linux auf dem Stylite AG Downloadserver vereinfacht sich dieser Prozess auf folgende Schritte:
+Mit dem Bereitstellen der EGroupware EPL Paket Distribution für Linux auf unserem Downloadserver vereinfacht sich dieser Prozess auf folgende Schritte:
 
 *   Bereitstellen eines Linux Servers - hier genügt jetzt das von vielen Distributionen bereitgestellte minimal Installationsmedium
-*   Hinzufügen des Stylite AG Downloadserver Paketpfades der jeweiligen Linux Distribution in den Repository-Daten des jeweiligen Linux Distributionsinstallers
+*   Hinzufügen des EGroupware EPL Downloadserver Paketpfades der jeweiligen Linux Distribution in den Repository-Daten des jeweiligen Linux Distributionsinstallers
 *   ein Update/Install mit dem jeweiligen Distributionsinstaller; es werden mit der EGroupware Software auch alle benötigten Zusatzpakete installiert
 *   eventuell Anwenderwünschen folgend von der Standardinstallation abweichende Konfigurationsanpassungen
 
-Der Stylite AG Support steht Ihnen für Fragen zur Installation jederzeit zur Verfügung. Bitte wenden Sie sich an uns sollten Ihre Installationswünsche von dem hier beschriebenen Standard abweichen.
+Der Support der EGroupware GmbH steht Ihnen für Fragen zur Installation jederzeit zur Verfügung. Bitte wenden Sie sich an uns sollten Ihre Installationswünsche von dem hier beschriebenen Standard abweichen.
 
 <a id="K2">
 
-### Der Stylite AG Downloadserver
+### Der EGroupware EPL Downloadserver
 
 </a>
 
-Mit dem Erwerb der EGroupware EPL wurden Ihnen die Zugangsdaten zum Stylite Downloadserver unter „EPL Software Repository” mitgeteilt. Auf dem Downloadserver finden Sie die verfügbaren Repository Pakete unter: [http://download.stylite.de/repos/stylite-epl/](http://download.stylite.de/repos/stylite-epl/).
+Mit dem Erwerb der EGroupware EPL wurden Ihnen die Zugangsdaten zum EGroupware EPL Downloadserver unter „EPL Software Repository” mitgeteilt. Auf dem Downloadserver finden Sie die verfügbaren Repository Pakete unter: [http://download.stylite.de/repos/stylite-epl/](http://download.stylite.de/repos/stylite-epl/).
 
 Bitte prüfen Sie gegebenenfalls an dieser Stelle ob für Ihre Linux Version ein Paket verfügbar ist. Wir bemühen uns innerhalb 1-2 Wochen nach Neuerscheinen eines Linux Distributionsrelease ein entsprechendes Paket verfügbar zu machen.
 
