@@ -1,5 +1,7 @@
 [PHP extension smbclient](https://github.com/eduardok/libsmbclient-php) can be used to mount Samba/SMB shares into EGroupware's filemanager. Released version 0.8 form Ubuntu 16.04 or IUS is extrem slow, which is fixed in current development version 0.9-dev.
 
+EPL installation instructions contain [examples how to use Samba/SMB shared in EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-EPL-Installation#embed-sambacifs-shares-into-egroupware-filemanager).
+
 ### Ubuntu 16.04
 <pre>
     git clone https://github.com/eduardok/libsmbclient-php.git
