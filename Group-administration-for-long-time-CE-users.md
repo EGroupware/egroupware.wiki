@@ -20,9 +20,9 @@ If you forgot to note your credentials, you have to wait for next submission to 
 [community]
 name=EGroupware community group administration
 type=rpm-md
-baseurl=http://USER:PASS@download.stylite.de/repos/community/RHEL_6/
+baseurl=http://USER:PASS@download.egroupware.org/repos/community/RHEL_6/
 gpgcheck=1
-gpgkey=http://USER:PASS@download.stylite.de/build@stylite.de
+gpgkey=http://USER:PASS@download.egroupware.org/build@stylite.de
 enabled=1
 </pre>
 
@@ -41,7 +41,7 @@ enabled=1
 
 <div>
 <pre style="margin: 0px 10px 0px 2em; padding: 4px; border: 1px dotted rgb(128, 128, 128); outline: 0px; font-size: 1.2em; overflow-x: auto; line-height: normal; background: rgba(128, 128, 128, 0.0980392);">
-deb http://USER:PASS@download.stylite.de/repos/community/Debian_7.0/ ./</pre>
+deb http://USER:PASS@download.egroupware.org/repos/community/Debian_7.0/ ./</pre>
 
 <div>For Ubuntu replace "Debian_7.0" with "xUbuntu_14.04" incl. correct version number!</div>
 
@@ -55,7 +55,7 @@ deb http://USER:PASS@download.stylite.de/repos/community/Debian_7.0/ ./</pre>
 
 <div>If you think you must not use packages, you can find an archive at following URL:</div>
 
-<div style="margin-left: 40px;"><a href="https://download.stylite.de/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz">https://download.stylite.de/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz</a></div>
+<div style="margin-left: 40px;"><a href="https://download.egroupware.org/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz">https://download.egroupware.org/repos/community/Debian_8.0/egroupware-epl-groups_16.1.20160626.orig.tar.gz</a></div>
 
 <div>It will prompt for your credentials and you need to unpack it's content in your EGroupware install directory. For Windows you can use eg. 7-zip to unpack it.</div>
 
