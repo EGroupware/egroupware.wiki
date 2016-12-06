@@ -60,7 +60,7 @@ Der Support der EGroupware GmbH steht Ihnen für Fragen zur Installation jederze
 
 </a>
 
-Mit dem Erwerb der EGroupware EPL wurden Ihnen die Zugangsdaten zum EGroupware EPL Downloadserver unter „EPL Software Repository” mitgeteilt. Auf dem Downloadserver finden Sie die verfügbaren Repository Pakete unter: [http://download.stylite.de/repos/stylite-epl/](http://download.stylite.de/repos/stylite-epl/).
+Mit dem Erwerb der EGroupware EPL wurden Ihnen die Zugangsdaten zum EGroupware EPL Downloadserver unter „EPL Software Repository” mitgeteilt. Auf dem Downloadserver finden Sie die verfügbaren Repository Pakete unter: [http://download.egroupware.org/repos/stylite-epl/](http://download.egroupware.org/repos/stylite-epl/).
 
 Bitte prüfen Sie gegebenenfalls an dieser Stelle ob für Ihre Linux Version ein Paket verfügbar ist. Wir bemühen uns innerhalb 1-2 Wochen nach Neuerscheinen eines Linux Distributionsrelease ein entsprechendes Paket verfügbar zu machen.
 
@@ -173,8 +173,8 @@ mit folgendem Inhalt an:
 <pre>[egroupware-epl]
 name=EGroupware EPL (RHEL_VERSION)
 type=rpm-md
-baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
-gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
+baseurl=http://USER:PASWORT@download.egroupware.org/repos/stylite-epl/VERSION/
+gpgkey=http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 </pre>
@@ -184,8 +184,8 @@ Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit I
 <pre>[egroupware-epl]
 name=EGroupware EPL (RHEL_7)
 type=rpm-md
-baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/RHEL_7/
-gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/RHEL_7/repodata/repomd.xml.key
+baseurl=http://peter:geheim@download.egroupware.org/repos/stylite-epl/RHEL_7/
+gpgkey=http://peter:geheim@download.egroupware.org/repos/stylite-epl/RHEL_7/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 </pre>
@@ -452,8 +452,8 @@ mit folgendem Inhalt an:
 <pre>[egroupware-epl]
 name=EGroupware EPL (openSUSE VERSION)
 type=rpm-md
-baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
-gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
+baseurl=http://USER:PASWORT@download.egroupware.org/repos/stylite-epl/VERSION/
+gpgkey=http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 autorefresh=1
@@ -464,8 +464,8 @@ Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit I
 <pre>[egroupware-epl]
 name=EGroupware EPL (openSUSE 13.2)
 type=rpm-md
-baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/openSUSE_13.2/
-gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/openSUSE_13.2/repodata/repomd.xml.key
+baseurl=http://peter:geheim@download.egroupware.org/repos/stylite-epl/openSUSE_13.2/
+gpgkey=http://peter:geheim@download.egroupware.org/repos/stylite-epl/openSUSE_13.2/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 autorefresh=1
@@ -537,8 +537,8 @@ mit folgendem Inhalt an:
 <pre>[egroupware-epl]
 name=EGroupware EPL (SLE VERSION)
 type=rpm-md
-baseurl=http://USER:PASWORT@download.stylite.de/repos/stylite-epl/VERSION/
-gpgkey=http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/repodata/repomd.xml.key
+baseurl=http://USER:PASWORT@download.egroupware.org/repos/stylite-epl/VERSION/
+gpgkey=http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 autorefresh=1
@@ -549,8 +549,8 @@ Ersetzen Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit I
 <pre>[egroupware-epl]
 name=EGroupware EPL (SLE 12)
 type=rpm-md
-baseurl=http://peter:geheim@download.stylite.de/repos/stylite-epl/SLE_12/
-gpgkey=http://peter:geheim@download.stylite.de/repos/stylite-epl/SLE_12/repodata/repomd.xml.key
+baseurl=http://peter:geheim@download.egroupware.org/repos/stylite-epl/SLE_12/
+gpgkey=http://peter:geheim@download.egroupware.org/repos/stylite-epl/SLE_12/repodata/repomd.xml.key
 gpgcheck=1
 enabled=1
 autorefresh=1
@@ -668,13 +668,13 @@ und legen Sie die Datei egroupware-epl.sources.list
 mit folgendem Inhalt an:
 
 <pre># EGroupware EPL repository
-deb http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/ ./
+deb http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/ ./
 </pre>
 
 Ersetzten Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer Debian Version, z.B:
 
 <pre># EGroupware EPL repository
-deb http://peter:geheim@download.stylite.de/repos/stylite-epl/Debian_8.0/ ./
+deb http://peter:geheim@download.egroupware.org/repos/stylite-epl/Debian_8.0/ ./
 </pre>
 
 Die Datei speichern.
@@ -683,7 +683,7 @@ _Schritt 2:_
 
 Importieren der Download PGP Keys mit folgendem Befehl (bitte USER und PASSWORT mit Ihren Download Zugangsdaten ersetzen):
 
-<pre>wget -O - http://USER:PASSWORT@download.stylite.de/build%40stylite.de | apt-key add -
+<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40stylite.de | apt-key add -
 </pre>
 
 _Schritt 3:_
@@ -795,13 +795,13 @@ und legen Sie die Datei egroupware-epl.sources.list
 mit folgendem Inhalt an:
 
 <pre># EGroupware EPL repository
-deb http://USER:PASSWORT@download.stylite.de/repos/stylite-epl/VERSION/ ./
+deb http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/ ./
 </pre>
 
 Ersetzten Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer Ubuntu Version, z.B:
 
 <pre># EGroupware EPL repository
-deb http://peter:geheim@download.stylite.de/repos/stylite-epl/xUbuntu_16.04/ ./
+deb http://peter:geheim@download.egroupware.org/repos/stylite-epl/xUbuntu_16.04/ ./
 </pre>
 
 Die Datei speichern.
@@ -810,7 +810,7 @@ _Schritt 2:_
 
 Importieren der Download PGP Keys mit folgendem Befehl (bitte USER und PASSWORT mit Ihren Download Zugangsdaten ersetzen):
 
-<pre>wget -O - http://USER:PASSWORT@download.stylite.de/build%40stylite.de | apt-key add -
+<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40stylite.de | apt-key add -
 </pre>
 
 _Schritt 3:_
