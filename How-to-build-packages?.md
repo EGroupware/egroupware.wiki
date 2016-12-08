@@ -74,10 +74,10 @@ run the build script
 Testing packages
 
 **step 4:**
-Release
-
+- **Important**: Make sure all trees are updated before issuing release to avoid getting update notifications.
+```
 ./release [--packaging <other date>]
-
+```
 
 
 ***rebuild same version/changelog package:***
