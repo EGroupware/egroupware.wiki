@@ -78,3 +78,20 @@ svn remove -m 'delete tag to recreate it' svn+ssh://svn@dev.egroupware.org/egrou
 ```
 rerun checkout-build-archives, without doing changelog
 ```./checkout-build-archives.php --skip editsvnchangelog```
+
+
+**step 3:**
+Testing packages
+
+**step 4:**
+Release
+
+./release [--packaging <other date>]
+
+
+** trouble shooting **
+a single package fails (red on status page): click on it and at "trigger rebuild" at the end of the new page, should fix it
+nothing works:
+check https://build.opensuse.org/ is running, otherwise you have to wait
+if build.opensuse.org is running, restart our obs-service: ```sudo bash /root/restart_obs.sh```
+still fails reboot obs server
