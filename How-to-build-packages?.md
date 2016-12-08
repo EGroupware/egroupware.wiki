@@ -14,7 +14,8 @@ lrwxrwxrwx  1 stylite users     30 Jun 27 15:52 server:eGroupWare:trunk -> ../ob
 ```
 
 Checkout script: 
-  run checkout-build-script.php -h for usage
+ 
+  run checkout-build-script.php -h //for usage
 
 ```
 Usage: ./checkout-build-archives.php [-h|--help] [-v|--verbose] [options, ...]
@@ -63,5 +64,17 @@ options and their defaults:
 ```
 
 **step 2:**
+run the build script
 
+```
+```
 
+***rebuild same version/changelog package:***
+<br/>
+remove svn tags:
+```
+svn remove -m 'delete tag to recreate it' svn+ssh://stylite@dev.egroupware.org/stylite/tags/14.3.20151028
+svn remove -m 'delete tag to recreate it' svn+ssh://svn@dev.egroupware.org/egroupware/tags/14.3.20151028
+```
+rerun checkout-build-archives, without doing changelog
+```./checkout-build-archives.php --skip editsvnchangelog```
