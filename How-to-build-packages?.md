@@ -98,8 +98,12 @@ rerun checkout-build-archives, without doing changelog:
 
 **Trouble shooting:**
 <br/>
-a single package fails (red on status page): click on it and at "trigger rebuild" at the end of the new page, should fix it
-nothing works:
+- a single package fails (red on status page): click on it and at "trigger rebuild" at the end of the new page, should fix it
+<br/>
+- nothing works:
 check https://build.opensuse.org/ is running, otherwise you have to wait
-if build.opensuse.org is running, restart our obs-service: ```sudo bash /root/restart_obs.sh```
-still fails reboot obs server
+if build.opensuse.org is running
+<br/>
+- restart our obs-service: ```sudo bash /root/restart_obs.sh```
+<br/>
+- still fails reboot obs server
