@@ -2,6 +2,7 @@
 * [[What is EGroupware?]]
 * [[Features]]
 * [[History]]
+* [[License]]
 * [[FAQ]]
 
 **[[Installation]]**
