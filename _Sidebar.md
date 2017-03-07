@@ -19,6 +19,7 @@
 **[[Development]]**
 * [Prerequisites]()
 * [[Get Started]]
+* [[Code testing]]
 
 **[[Home|Home]]**  
 * [checkout EGW Master](https://github.com/EGroupware/egroupware/blob/master/README.md)
