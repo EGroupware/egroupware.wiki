@@ -2,7 +2,7 @@
 
 * EGroupware Community Edition Installation
 <br/>
-[English] (https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation)
+[English](https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation)
 <br/>
 [Deutsch] (https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation-(Deutsch))
 
