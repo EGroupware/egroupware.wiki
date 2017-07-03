@@ -655,6 +655,13 @@ Available versions:
 <td>Debian_8.0</td>
 
 </tr>
+<tr>
+
+<td>For Debian 9 (Stretch):</td>
+
+<td>Debian_9.0</td>
+
+</tr>
 
 </tbody>
 
@@ -684,6 +691,11 @@ Replace USER and PASSWORD with your download login credentials and VERSION with 
 
 <pre># EGroupware EPL repository
 deb http://peter:secret@download.egroupware.org/repos/stylite-epl/Debian_8.0/ ./
+</pre>
+
+For Debian 9.0 only:
+<pre># EGroupware EPL repository
+deb [trusted=yes] http://peter:secret@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./
 </pre>
 
 Save the file.
