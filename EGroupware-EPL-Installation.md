@@ -836,18 +836,18 @@ Import the download PGP keys with following command (replace USER and PASSWORD w
 
 _Step 3:_
 
-Update aptitude with:
+Update with:
 
-<pre>aptitude update
+<pre>apt-get update
 </pre>
 
 Install the database server, web server and the EGroupware software with:
 
-<pre>aptitude install mysql-server egroupware-epl apache2-mpm-prefork
+<pre>apt-get install mysql-server egroupware-epl apache2-mpm-prefork
 
 Off Version 15.04 and higher use:
 
-aptitude install egroupware-epl
+apt-get install egroupware-epl
 </pre>
 
 During the installation you will be prompted to enter user and passwords for the mysql server etc.; If you have already installed mysql-server with a given mysql root password, you need to enter the given password if you are prompted to enter the mysql root password.
