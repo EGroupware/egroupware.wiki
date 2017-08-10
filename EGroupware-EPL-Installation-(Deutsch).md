@@ -681,21 +681,16 @@ deb http://USER:PASSWORT@download.egroupware.org/repos/stylite-epl/VERSION/ ./
 Ersetzten Sie USER und PASSWORT mit Ihren Download Zugangsdaten und VERSION mit Ihrer Debian Version, z.B:
 
 <pre># EGroupware EPL repository
-deb http://peter:geheim@download.egroupware.org/repos/stylite-epl/Debian_8.0/ ./
+deb http://peter:geheim@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./
 </pre>
 
-Debian 9.0:
-
-<pre># EGroupware EPL repository
-deb [trusted=yes] http://peter:geheim@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./
-</pre>
 Die Datei speichern.
 
 _Schritt 2:_
 
 Importieren der Download PGP Keys mit folgendem Befehl (bitte USER und PASSWORT mit Ihren Download Zugangsdaten ersetzen):
 
-<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40stylite.de | apt-key add -
+<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40egroupware.org | apt-key add -
 </pre>
 
 _Schritt 3:_
