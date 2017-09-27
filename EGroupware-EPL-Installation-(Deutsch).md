@@ -817,7 +817,7 @@ _Schritt 2:_
 
 Importieren der Download PGP Keys mit folgendem Befehl (bitte USER und PASSWORT mit Ihren Download Zugangsdaten ersetzen):
 
-<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40stylite.de | apt-key add -
+<pre>wget -O - http://USER:PASSWORT@download.egroupware.org/build%40egroupware.org | apt-key add -
 </pre>
 
 _Schritt 3:_
