@@ -826,7 +826,7 @@ _Step 2:_
 
 Import the download PGP keys with following command (replace USER and PASSWORD with your EPL software repository credentials):
 
-<pre>wget -O - http://USER:PASSWORD@download.egroupware.org/build%40stylite.de | apt-key add -
+<pre>wget -O - http://USER:PASSWORD@download.egroupware.org/build%40egroupware.org | apt-key add -
 </pre>
 
 _Step 3:_
