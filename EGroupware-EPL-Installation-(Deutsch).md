@@ -405,17 +405,17 @@ Verfügbare Versionen:
 
 <tr>
 
-<td>für OpenSuSE 13.1 :</td>
+<td>für OpenSuSE 13.2 :</td>
 
-<td>openSUSE_13.1</td>
+<td>openSUSE_13.2</td>
 
 </tr>
 
 <tr>
 
-<td>für OpenSuSE 13.2 :</td>
+<td>für OpenSuSE Leap 42.3 :</td>
 
-<td>openSUSE_13.2</td>
+<td>openSUSE_Leap_42.3</td>
 
 </tr>
 
@@ -505,7 +505,9 @@ Sollten Sie keine php Version installiert haben, setzten Sie die _date.timezone_
 
 Folgenden Befehl zur Installation des Datenbankservers und der EGroupware EPL ausführen:
 
-<pre>zypper install mariadb egroupware-epl
+<pre>
+zypper install mariadb egroupware-epl
+a2enmod php7
 </pre>
 
 _Alle Versionen_
