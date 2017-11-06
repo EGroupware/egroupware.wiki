@@ -414,17 +414,17 @@ Available versions:
 
 <tr>
 
-<td>For OpenSuSE 13.1 :</td>
+<td>For OpenSuSE 13.2 :</td>
 
-<td>openSUSE_13.1</td>
+<td>openSUSE_13.2</td>
 
 </tr>
 
 <tr>
 
-<td>For OpenSuSE 13.2 :</td>
+<td>For OpenSuSE Leap 42.3 :</td>
 
-<td>openSUSE_13.2</td>
+<td>openSUSE_Leap_42.3</td>
 
 </tr>
 
@@ -514,7 +514,9 @@ If no php version is installed, set _date.timezone_ after the successful install
 
 Now install mariadb server and EGroupware with following command:
 
-<pre>zypper install mariadb egroupware-epl
+<pre>
+zypper install mariadb egroupware-epl
+a2enmod php7
 </pre>
 
 _All versions_
