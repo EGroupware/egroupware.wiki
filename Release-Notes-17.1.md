@@ -26,10 +26,8 @@ It contains many improvements and lot's of bugfixes over the 16.1 release. To na
 * [EGroupware GmbH offers special prices assisting you with the update](http://www.egroupware.org/en/migration-update-packages/), [Deutsch](http://www.egroupware.org/de/migration-update-packages/)
 
 ## Please note / Errata
-* When updating from previous version **eSync (Active Sync) profiles have to be deleted on device** and recreated (CalDAV/CardDAV is NOT affected)!
 * To **speed up PHP** you should **install an opcode cache** like OpCache
 * EGroupware relies heavily on caching: it does this by default in filesystem, to **improve speed** you should **install APCu** PHP extension with at least 128MB memory (apc.shm_size * apc.shm_segments >= 128MB)
-* Updating openSUSE or SLES using "zypper update egroupware-epl" fails to install egroupware-epl-compat package automatic. Either use "zypper update" to update everything, or "zypper install egroupware-epl-compat" to add package manually.
 * New installs no longer contain the following (deprecated) modules by default, thought you can still install them separately via your package manager (or all together via egroupware-epl-compat archive). In-place-updates update them as expected.
 
 > - SiteMgr
