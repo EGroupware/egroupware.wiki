@@ -11,7 +11,8 @@ It currently has translations for more than 25 languages, including right-to-lef
 ## Get Started
 
 * [checkout EGroupware development version (master)](https://github.com/EGroupware/egroupware/blob/master/README.md)
-* [checkout EGroupware stable release (16.1)](https://github.com/EGroupware/egroupware/blob/16.1/README.md) ([[release notes|Release Notes 16.1]]) 
+* [checkout EGroupware stable release (17.1)](https://github.com/EGroupware/egroupware/blob/17.1/README.md) ([[release notes|Release Notes 17.1]]) 
+* [checkout EGroupware old stable release (16.1)](https://github.com/EGroupware/egroupware/blob/16.1/README.md) ([[release notes|Release Notes 16.1]]) 
 * [changelog and release history](https://github.com/EGroupware/egroupware/releases)
 <hr />
 <a href="https://github.com/EGroupware/egroupware/wiki/Installation-instructions" target="_blank">Installation and Update Instructions</a>  
