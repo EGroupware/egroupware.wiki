@@ -30,6 +30,10 @@ It contains many improvements and lot's of bugfixes over the 16.1 release. To na
 * EGroupware relies heavily on caching: it does this by default in filesystem, to **improve speed** you should **install APCu** PHP extension with at least 128MB memory (apc.shm_size * apc.shm_segments >= 128MB)
 * Collabora trial (or any other external) Collabora Server requires access to you EGroupware installation!
 A local installation not accessible from the internet will NOT work with a public Collabora server.
+* Initial 17.1.20171115 package creates pictures migrate from addressbook with owner root and therefore inaccessible by webserver. To fix that run:
+```
+chown -R <webserver-user> /var/lib/egroupware # Debian/Ubuntu: www-data, RHEL/CentOS: apache, SUSE: wwwrun
+```
 * New installs no longer contain the following (deprecated) modules by default, thought you can still install them separately via your package manager (or all together via egroupware-epl-compat archive). In-place-updates update them as expected.
 
 > - SiteMgr
