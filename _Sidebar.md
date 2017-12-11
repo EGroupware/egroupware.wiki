@@ -19,6 +19,7 @@
 **[[Development]]**
 * [Prerequisites]()
 * [[Get Started]]
+* [[How to port an app to et2]]
 * [[Code testing]]
 
 **[[Home|Home]]**  
