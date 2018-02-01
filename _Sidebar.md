@@ -1,4 +1,4 @@
-**[[Intro]]**
+**[[Home]]**
 * [[What is EGroupware?]]
 * [[Features]]
 * [[History]]
