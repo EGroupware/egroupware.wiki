@@ -1,0 +1,6 @@
+EGroupware GmbH and EGroupware project take security very serious.
+
+If you found a security issue, please report it to security@egroupware.org.
+
+We will contact you quickly and ask for more information about the issue.
+
