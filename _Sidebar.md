@@ -3,7 +3,7 @@
 * [[Features]]
 * [[History]]
 * [[License]]
-* [[FAQ]]
+* [[Security]]
 
 **[[Installation]]**
 * [[Prerequisites]]
