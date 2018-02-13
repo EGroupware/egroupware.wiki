@@ -6,7 +6,7 @@
 * [[Security]]
 
 **[[Installation]]**
-* [[Ubuntu Installation]](https://github.com/EGroupware/egroupware/wiki/Installation)
+* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [[Debian Installation]]
 * [[Centos/redHat Installation]]
 * [[openSUSE/SLEs Installation]]
