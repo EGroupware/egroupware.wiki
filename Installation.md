@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Installation](installation) ▸ **EGroupware Installation**
+> [Wiki](Home) ▸ [Installation](installation) 
 
 Installation
 =======
