@@ -115,7 +115,7 @@ packages, by default Apache will be installed.
 
 e.g. for nginx installation:
 
-``` apt install nginx egroupware-epl```
+``` apt install nginx php-fpm egroupware-epl```
 
 follow the installation instruction as shown in following figures:
 
