@@ -68,10 +68,10 @@ deb  http://download.opensuse.org/repositories/server:/eGroupWare/xUbuntu_16.04/
 Replace the following variables used in above urls with your own values:</br>
 *USERNAME*:*PASSWORD* are your given credentials for EPL version.</br>
 
-*DISTRO_VERSION*: Means the version of distribution you're install EGroupware on it. You can find out the right version name from following list:</br>
+*DISTRO_NAME*: Means the version of distribution you're install EGroupware on it. You can find out the right version name from following list:</br>
 
 <table>
-	<tr ><td colspan="all">DISTRO_VERSION</td></tr>
+	<tr ><td colspan="all">DISTRO_NAME</td></tr>
 	<tr>
 		<td>xUbuntu_17.10</td>
 		<td>xUbuntu_16.04</td>
@@ -101,7 +101,7 @@ EGroupware Community Version:
 ```
 wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_16.04/Release.key -O Release.key | apt-key add -
 ```
-if you're not running xUbuntu_16 please see [DISTRO_VERSION](https://software.opensuse.org/download.html?project=server%3AeGroupWare&package=egroupware-epl) to find out your distro specific url.
+if you're not running xUbuntu_16 please see [DISTRO_NAME](https://software.opensuse.org/download.html?project=server%3AeGroupWare&package=egroupware-epl) to find out your distro specific url.
 
 ```
 apt update
