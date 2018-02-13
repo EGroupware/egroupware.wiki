@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Installation](installation) 
+> [Wiki](Home) ▸ [Installation](installation) ▸ **EGroupware Installation**
 
 Installation
 =======
@@ -7,9 +7,9 @@ EGroupware on other environments please select relevant instruction from the
 below list.
 <table>
 	<tr>
-		<td><a href="http://github.com/EGroupware/wiki/#1"><img src="https://software.opensuse.org/assets/download/centos-de865c285c8e1567761ee0feadbf4778.png"/>Centos/RedHat<img src="https://software.opensuse.org/assets/download/rhel-4f3565f8f0c66c2a555caf5c5fc3b287.png"/></a></td>
-		<td><a href="http://github.com/EGroupware/wiki/#1"><img src="https://software.opensuse.org/assets/download/opensuse-ea5fec454e9f4ca53ea7276f48905243.png"/>openSUSE/SLEs<img src="https://software.opensuse.org/assets/download/sle-a04c87206b6b247faebf37f846f8781d.png"/></a></td>
-		<td><a href="http://github.com/EGroupware/wiki/#1"><img src="https://software.opensuse.org/assets/download/debian-7c7747407454caca1c5ab01fed35581d.png"/>Debian</a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/Centos-redHat-Installation"><img src="https://software.opensuse.org/assets/download/centos-de865c285c8e1567761ee0feadbf4778.png"/>Centos/RedHat<img src="https://software.opensuse.org/assets/download/rhel-4f3565f8f0c66c2a555caf5c5fc3b287.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation"><img src="https://software.opensuse.org/assets/download/opensuse-ea5fec454e9f4ca53ea7276f48905243.png"/>openSUSE/SLEs<img src="https://software.opensuse.org/assets/download/sle-a04c87206b6b247faebf37f846f8781d.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/Debian-Installation"><img src="https://software.opensuse.org/assets/download/debian-7c7747407454caca1c5ab01fed35581d.png"/>Debian</a></td>
 	</tr>
 </table>
 
@@ -17,7 +17,7 @@ below list.
 * * *
 ## Ubuntu
 
-**IMPORTANT:** ``EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only difference of installing between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.``
+**IMPORTANT:** ``EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only installation difference between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.``
 
 Are you an expert admin? then follow the Express Instruction below, otherwise
 please follow [step-by-step](#step-by-step-installation) installation.
