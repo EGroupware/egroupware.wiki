@@ -6,8 +6,10 @@
 * [[Security]]
 
 **[[Installation]]**
-* [[Prerequisites]]
-* [[Install]]
+* [[Ubuntu Installation]]
+* [[Debian Installation]]
+* [[Centos/redHat Installation]]
+* [[openSUSE/SLEs Installation]]
 * [[Basic Configurations]]
 * [[Advanced configurations]]
 
