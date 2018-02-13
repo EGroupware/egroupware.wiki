@@ -10,7 +10,7 @@
 * [[Debian Installation]]
 * [[Centos/redHat Installation]]
 * [[openSUSE/SLEs Installation]]
-* [[Basic Configurations]]
+* [[Basic PHP & MySQL Adjustments]]
 * [[Advanced configurations]]
 
 **[[Troubleshooting]]**
