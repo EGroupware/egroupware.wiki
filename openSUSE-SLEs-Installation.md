@@ -2,7 +2,7 @@
 
 openSUSE/SLEs Installation
 =======
-This installation instruction is based on Centos 7. If you wish to install
+This installation instruction is based on openSUSE 42. If you wish to install
 EGroupware on other environments please select relevant instruction from the
 below list.
 
