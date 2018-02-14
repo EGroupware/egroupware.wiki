@@ -154,7 +154,7 @@ url in egroupware-epl.log. Although, before doing that we highly do recommend to
 #### Step 5:
 Congratulations!!!
 
-_back to [Content](#content)_
+_back to [Top](#installation)_
 
 * * *
 
