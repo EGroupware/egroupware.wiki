@@ -1,8 +1,8 @@
-> [Wiki](Home) ▸ [Installation](installation) ▸ **EGroupware Centos/RedHat Installation**
+> [Wiki](Home) ▸ [Installation](installation) ▸ **EGroupware CentOS/RedHat Installation**
 
-Centos/RedHat Installation
+CentOS/RedHat Installation
 =======
-This installation instruction is based on Centos 7. If you wish to install
+This installation instruction is based on CentOS 7. If you wish to install
 EGroupware on other environments please select relevant instruction from the
 below list.
 
