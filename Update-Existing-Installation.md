@@ -11,7 +11,7 @@ Please select the distribution from the below list and follow its update instruc
 <table>
 	<tr>
     <td><a href="https://github.com/EGroupware/egroupware/wiki/update-existing-installation#ubuntudebian"><img src="https://software.opensuse.org/assets/download/debian-7c7747407454caca1c5ab01fed35581d.png"/>Ubuntu/Debian<img src="https://software.opensuse.org/assets/download/ubuntu-1275234a5d802bea3ebcf789a50c9589.png"/></a></td>
-		<td><a href="https://github.com/EGroupware/egroupware/wiki/update-existing-installation#centosredhat"><img src="https://software.opensuse.org/assets/download/centos-de865c285c8e1567761ee0feadbf4778.png"/>Centos/RedHat<img src="https://software.opensuse.org/assets/download/rhel-4f3565f8f0c66c2a555caf5c5fc3b287.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/update-existing-installation#centosredhat"><img src="https://software.opensuse.org/assets/download/centos-de865c285c8e1567761ee0feadbf4778.png"/>CentOS/RedHat<img src="https://software.opensuse.org/assets/download/rhel-4f3565f8f0c66c2a555caf5c5fc3b287.png"/></a></td>
 		<td><a href="https://github.com/EGroupware/egroupware/wiki/update-existing-installation#opensusesles"><img src="https://software.opensuse.org/assets/download/opensuse-ea5fec454e9f4ca53ea7276f48905243.png"/>openSUSE/SLEs<img src="https://software.opensuse.org/assets/download/sle-a04c87206b6b247faebf37f846f8781d.png"/></a></td>
 	</tr>
 </table>
@@ -44,7 +44,7 @@ find the `Unattended-Upgrade::Allowed-Origins` and add the following line:<br>``
 
 ***
 
-## Centos/redHat
+## CentOS/RedHat
 
 ### Manual update
 ``` yum update```
