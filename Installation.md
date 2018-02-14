@@ -13,6 +13,7 @@ below list.
 	</tr>
 </table>
 
+`For any Linux distribution the installation steps has to be done as user root and with root rights in a terminal session.`
 
 * * *
 ## Ubuntu
