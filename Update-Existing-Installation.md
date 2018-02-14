@@ -4,6 +4,8 @@ Update An Existing Installation
 =======
 Despite which distribution you have your EGroupware instance installed on, it's always good idea to run update frequently in order to get the latest update patches and security fixes.
 
+**IMPORTANT:**`Before persuing update procedures we highly recommend you to make a backup from your EGroupware instance.`[Here is backup procedure](https://github.com/EGroupware/egroupware/wiki/backup-procedure).
+
 Please select the distribution from the below list and follow its update instruction.
 
 <table>
