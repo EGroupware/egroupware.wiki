@@ -8,7 +8,7 @@
 **[[Installation]]**
 * [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [[Debian Installation]]
-* [[Centos/redHat Installation]]
+* [[CentOS/RedHat Installation]]
 * [[openSUSE/SLEs Installation]]
 * [[Basic PHP & MySQL Adjustments]]
 * [[Advanced Configurations]]
