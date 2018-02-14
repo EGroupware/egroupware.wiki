@@ -11,7 +11,8 @@
 * [[Centos/redHat Installation]]
 * [[openSUSE/SLEs Installation]]
 * [[Basic PHP & MySQL Adjustments]]
-* [[Advanced configurations]]
+* [[Advanced Configurations]]
+* [[Update Existing Installation]]
 
 **[[Troubleshooting]]**
 * [[Git clone Installation]]
