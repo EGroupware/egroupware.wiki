@@ -13,6 +13,7 @@
 * [[Basic PHP & MySQL Adjustments]]
 * [[Advanced Configurations]]
 * [[Update Existing Installation]]
+* [[Backup Existing Installation]]
 
 **[[Troubleshooting]]**
 * [[Git clone Installation]]
