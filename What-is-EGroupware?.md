@@ -1,3 +1,5 @@
+![](http://www.egroupware.org/wp-content/themes/egroupware/images/logo.svg)
+
 **EGroupware** is free open source groupware software intended for businesses from small to enterprises. Its primary functions allow users to manage contacts, appointments, projects, to-do lists, Documents and Emails. EGroupware is based on PHP, JS and HTML.
 The projects spreads its software under the terms of GNU General Public License (GPL).
 
