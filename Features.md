@@ -25,6 +25,7 @@ Get email accounts automatically created while setting up EGroupware users. Use 
 
 # Application List
 * Calendar (including group calendars and resource management)
+* Collabora (Collaborative online document editor integrated with Filemanager)
 * Address books (with customer relationship management)
 * Filemanager
 * E-mail client
