@@ -13,12 +13,12 @@ below list.
 	</tr>
 </table>
 
-`For any Linux distribution the installation steps has to be done as user root and with root rights in a terminal session.`
+> *For any Linux distribution the installation steps has to be done as user root and with root rights in a terminal session.*
 
 * * *
 ## Ubuntu
 
-**IMPORTANT:** ``EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only installation difference between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.``
+> **IMPORTANT:** *EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only installation difference between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.*
 
 Are you an expert admin? then follow the Express Instruction below, otherwise
 please follow [step-by-step](#step-by-step-installation) installation.
@@ -122,9 +122,9 @@ e.g. for nginx installation:
 
 follow the installation instruction as shown in following figures:
 
-``In the following instructions whenever you leave a password field empty,
+> *In the following instructions whenever you leave a password field empty,
 a randomized password gets generated which you can get access to it via egroupware-epl.log
-file after installation is completed.``
+file after installation is completed.*
 
 <table>
 	<tr>
