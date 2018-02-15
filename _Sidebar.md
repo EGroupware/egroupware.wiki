@@ -33,5 +33,6 @@
 **[[Development]]**
 * [Prerequisites]()
 * [Get Started](https://github.com/EGroupware/egroupware/wiki/development-getstarted)
+* [[Useful Git Commands]]
 * [[How to port an app to et2]]
 * [[Code testing]]
