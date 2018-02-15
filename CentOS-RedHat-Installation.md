@@ -14,8 +14,8 @@ below list.
 	</tr>
 </table>
 
-`For any Linux distribution the installation steps has to be done as user root and with root rights in a terminal session.`
+> *For any Linux distribution the installation steps has to be done as user root and with root rights in a terminal session.*
 
 * * *
 
-**IMPORTANT:** ``EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only installation difference between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.``
+> **IMPORTANT:** *EGroupware installation consists of two versions; EPL Version and Community Version. Technically, the only installation difference between EPL and Community version is their repository URLs. Please make sure you will follow relevant difference parts of your desired version.*
