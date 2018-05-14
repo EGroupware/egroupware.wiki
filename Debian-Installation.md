@@ -8,9 +8,9 @@ below list.
 
 <table>
 	<tr>
-		<td><a href="https://github.com/EGroupware/egroupware/wiki/Centos-redHat-Installation"><img src="https://software.opensuse.org/assets/download/centos-de865c285c8e1567761ee0feadbf4778.png"/>CentOS/RedHat<img src="https://software.opensuse.org/assets/download/rhel-4f3565f8f0c66c2a555caf5c5fc3b287.png"/></a></td>
-		<td><a href="https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation"><img src="https://software.opensuse.org/assets/download/opensuse-ea5fec454e9f4ca53ea7276f48905243.png"/>openSUSE/SLEs<img src="https://software.opensuse.org/assets/download/sle-a04c87206b6b247faebf37f846f8781d.png"/></a></td>
-		<td><a href="https://github.com/EGroupware/egroupware/wiki/Installation"><img src="https://software.opensuse.org/assets/download/ubuntu-1275234a5d802bea3ebcf789a50c9589.png"/>Ubuntu</a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/Centos-redHat-Installation"><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/centos.png"/>CentOS/RedHat<img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/redhat.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation"><img src="opensuse.png"/>openSUSE/SLEs<img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/sle.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/Installation"><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/ubuntu.png"/>Ubuntu</a></td>
 	</tr>
 </table>
 
