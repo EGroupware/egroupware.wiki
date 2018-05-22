@@ -1,14 +1,3 @@
 > [Wiki](Home) ▸ **Installation instructions**  
 
-* EGroupware Community Edition Installation
-
-  [English](https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation)
-
-  [Deutsch](https://github.com/EGroupware/egroupware/wiki/EGroupware-Community-Edition-Installation-(Deutsch))
-  
-
-* EGroupware EPL Installation
-
-  [English](https://github.com/EGroupware/egroupware/wiki/EGroupware-EPL-Installation)
-
-  [Deutsch](https://github.com/EGroupware/egroupware/wiki/EGroupware-EPL-Installation-(Deutsch))
+* This is page is deprecated please click [here](https://github.com/EGroupware/egroupware/wiki/installation) to go to our new Installation Instructions.
