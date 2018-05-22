@@ -9,7 +9,7 @@ below list.
 <table>
 	<tr>
 		<td><a href="https://github.com/EGroupware/egroupware/wiki/Centos-redHat-Installation"><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/centos.png"/>CentOS/RedHat<img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/redhat.png"/></a></td>
-		<td><a href="https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation"><img src="opensuse.png"/>openSUSE/SLEs<img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/sle.png"/></a></td>
+		<td><a href="https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation"><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/opensuse.png"/>openSUSE/SLEs<img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/sle.png"/></a></td>
 		<td><a href="https://github.com/EGroupware/egroupware/wiki/Installation"><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/distro/ubuntu.png"/>Ubuntu</a></td>
 	</tr>
 </table>
