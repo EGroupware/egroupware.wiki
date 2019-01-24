@@ -59,7 +59,7 @@ OR
 For Community Version:
 ```
 #EGroupware Community repository
-deb http://download.egroupware.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
+deb http://download.opensuse.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
 ```
 Example:
 ```
