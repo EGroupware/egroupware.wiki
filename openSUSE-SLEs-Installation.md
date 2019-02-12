@@ -25,7 +25,7 @@ please follow [step-by-step](#step-by-step-installation) installation.
 
 | Express Instruction
 |---------------------------------
-| [1](#step-1)- ``` vi /etc/zypp/repos.d/egroupware-epl.repo``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```[egroupware-epl]```<br>```name=EGroupware EPL (openSUSE VERSION)```<br>```type=rpm-md```<br>```baseurl = http://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42.2/ ./```<br>```gpgkey = http://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42.2/repodata/repomd.xml.key```<br>```gpgcheck=1```<br>```enabled=1```<br>```autorefresh=1```
+| [1](#step-1)- ``` vi /etc/zypp/repos.d/egroupware-epl.repo``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```[egroupware-epl]```<br>```name=EGroupware EPL (openSUSE VERSION)```<br>```type=rpm-md```<br>```baseurl = https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42.2/ ./```<br>```gpgkey = https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42.2/repodata/repomd.xml.key```<br>```gpgcheck=1```<br>```enabled=1```<br>```autorefresh=1```
 | [2](#step-2)- ```zypper update```
 | [3](#step-3)- ```zypper install mariadb egroupware-epl```<br></br>follow the installation instruction
 | [4](#step-4)- ```less /root/egroupware-epl.log```
@@ -47,24 +47,24 @@ Add EGroupware repository into source lists in order to fetch EGroupware's packa
 For EPL Version:
 ```
 #EGroupware EPL repository
-deb http://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/DISTRO_NAME/ ./
+deb https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/DISTRO_NAME/ ./
 ```
 Example:
 ```
 #EGroupware EPL repository
-deb http://peter:secret@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42/ ./
+deb https://peter:secret@download.egroupware.org/repos/stylite-epl/openSUSE_Leap_42/ ./
 ```
 OR
 
 For Community Version:
 ```
 #EGroupware Community repository
-deb http://download.egroupware.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
+deb https://download.egroupware.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
 ```
 Example:
 ```
 #EGroupware Community repository
-deb  http://download.opensuse.org/repositories/server:/eGroupWare/openSUSE_Leap_42/ ./
+deb  https://download.opensuse.org/repositories/server:/eGroupWare/openSUSE_Leap_42/ ./
 ```
 Replace the following variables used in above urls with your own values:</br>
 *USERNAME*:*PASSWORD* are your given credentials for EPL version.</br>

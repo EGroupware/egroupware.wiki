@@ -25,7 +25,7 @@ please follow [step-by-step](#step-by-step-installation) installation.
 
 | Express Instruction
 |---------------------------------
-| [1](#step-1)- ``` vi /etc/apt/source.list.d/egroupware-epl.sources.list``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```deb http://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./```
+| [1](#step-1)- ``` vi /etc/apt/source.list.d/egroupware-epl.sources.list``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```deb https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./```
 | [2](#step-2)- ```apt update```<br></br> See [step 2](#step-2) to add repository key
 | [3](#step-3)- ```apt install egroupware-epl```<br></br>follow the installation instruction
 | [4](#step-4)- ```less /root/egroupware-epl.log```
@@ -47,24 +47,24 @@ Add EGroupware repository into source lists in order to fetch EGroupware's packa
 For EPL Version:
 ```
 #EGroupware EPL repository
-deb http://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/DISTRO_NAME/ ./
+deb https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/DISTRO_NAME/ ./
 ```
 Example:
 ```
 #EGroupware EPL repository
-deb http://peter:secret@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./
+deb https://peter:secret@download.egroupware.org/repos/stylite-epl/Debian_9.0/ ./
 ```
 OR
 
 For Community Version:
 ```
 #EGroupware Community repository
-deb http://download.egroupware.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
+deb https://download.egroupware.org/repositories/server:/eGroupWare/DISTRO_NAME/ ./
 ```
 Example:
 ```
 #EGroupware Community repository
-deb  http://download.opensuse.org/repositories/server:/eGroupWare/Debian_9.0/ ./
+deb  https://download.opensuse.org/repositories/server:/eGroupWare/Debian_9.0/ ./
 ```
 Replace the following variables used in above urls with your own values:</br>
 *USERNAME*:*PASSWORD* are your given credentials for EPL version.</br>
@@ -92,7 +92,7 @@ added.
 
 EGroupware EPL Version:
 ```
-wget -O - http://USER:PASSWORD@download.egroupware.org/build%40egroupware.org | apt-key add -
+wget -O - https://USER:PASSWORD@download.egroupware.org/build%40egroupware.org | apt-key add -
 ```
 OR
 
