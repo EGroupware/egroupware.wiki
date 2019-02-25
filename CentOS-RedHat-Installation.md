@@ -118,27 +118,6 @@ yum systemctl start nginx
 yum install egroupware-epl
 ```
 
-follow the installation instruction as shown in following figures:
-
-> *In the following instructions whenever you leave a password field empty,
-a randomized password gets generated which you can get access to it via egroupware-epl.log
-file after installation is completed.*
-
-<table>
-	<tr>
-			<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure1.png"/></td>
-			<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure2.png"/></td>
-	</tr>
-	<tr>
-		<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure3.png"/></td>
-		<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure4.png"/></td>
-	</tr>
-	<tr>
-		<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure5.png"/></td>
-		<td><img src="https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/installation/figure6.png"/></td>
-	</tr>
-</table>
-
 #### Step 4:
 You may check egroupware-epl.log file in order to check if everything went well during the installation plus you can get access to your egroupware credentials.
 
