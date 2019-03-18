@@ -30,4 +30,3 @@
 * [Get Started]()
 * [How to port an app to et2](https://github.com/EGroupware/egroupware/wiki/How-to-port-an-app-to-et2)
 * [Code testing](https://github.com/EGroupware/egroupware/wiki/Code-testing)
-* [The following companies supporting EGroupware project development with free tools](https://github.com/EGroupware/egroupware/wiki/thank-you)
