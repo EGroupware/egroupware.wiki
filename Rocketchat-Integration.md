@@ -14,9 +14,9 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 | [(3) Server Info](#Server-Info)- Setting site name, language and server type
 | [(4) Register Server](#Register-Server)- Selecting type of Server
 
-> *Following steps are necessary only for on-promise installations*
+> *Following steps are necessary only for on-premise installations*
 
-|Only for on-promise installations
+|Only for on-premise installations
 |--------------------------------
 | [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
 | [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
