@@ -10,7 +10,7 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 |Installation steps
 |---------------------------------
 | [(1) Admin Info](#Admin-Info)- Configuring Admin username
-| [(2) Organization Info](#Admin-Info)- Configuring Organizational data
+| [(2) Organization Info](#Organization-Info)- Configuring Organizational data
 | [(3) Server Info](#Server-Info)- Setting site name, language and server type
 | [(4) Register Server](#Register-Server)- Selecting type of Server
 
@@ -19,7 +19,7 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 |Only for on-promise installations
 |--------------------------------
 | [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
-| [(6) Custom OAuth](#Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
+| [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
 
 
 #### Admin Info
@@ -28,7 +28,7 @@ Additionally you should insert a valid email address, which is used for the regi
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Admin-Info.png"/>
 
-#### Organization info
+#### Organization Info
 Organization information is just some data which gets reported to Rocket.Chat via registration but its not used in EGroupware Rocket.Chat itself.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Organisation-Info.png"/>
@@ -62,19 +62,19 @@ Please insert a name for your Client-Identifier e.g. EGroupware Rocket.Chat and 
 
 This Client-Identifier needs to be inserted in the next step where you add the [custum OAuth](#Custom-OAth) server in EGroupware.
 
-The secret should be a random string (recommended minimum 12 chars), which is used and inserted in the [custom Oauth](#Custom-OAuth) server configuration together with the Client-Identifier in the next step!
+The secret should be a random string (recommended minimum 12 chars), which is used and inserted in the [custom Oauth](#Add-Custom-OAuth) server configuration together with the Client-Identifier in the next step!
 
 The Redirect URI needs to match your servername e.g. testbox.egroupware.org in my case. Using https is recommended, but only if secure connection is correctly configured!
 For Allowed grants you need to choose: Authorization Code, Refresh Token and Implicit.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/07/OpenID.png"/>
 
-#### Custom OAuth
+#### Add Custom OAuth
 Please go back to Rocket.Chat into `Administration -> OAuth` and click on *Add Custom OAuth*. Give it a name eg. EGroupware.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/07/OAuth.png"/>
 
-At the top of the page the [custom OAuth](#Custom-OAuth) server EGroupware is added and you need to insert several values. Please check all red marked rows where you need to insert your data. These listed values in the screenshot are just a few important values, but all need to be inserted correctly!
+At the top of the page the *custom OAuth* server EGroupware is added and you need to insert several values. Please check all red marked rows where you need to insert your data. These listed values in the screenshot are just a few important values, but all need to be inserted correctly!
 
 URL: http(s)://servername/egroupware/openid/endpoint.php Servername needs to be matched with your servername or IP-address.
 
