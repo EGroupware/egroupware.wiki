@@ -112,8 +112,7 @@ Finally, an email will be sent containing the login details for Rocket.Chat to t
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Create-account.png"/>
 
 ### File Upload
-<img src="https://www.egroupware.org/wp-content/uploads/2019/07/File-Upload.png
-"/>
+<img src="https://www.egroupware.org/wp-content/uploads/2019/07/File-Upload.png"/>
 
 _back to [Top](#Rocketchat-installation)_
 
