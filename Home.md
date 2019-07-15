@@ -30,6 +30,7 @@
 * [[Add Custom OAuth]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-Custom-OAuth)
 * [[Video Chat]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Video-Chat)
 * [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
+* [[File Upload]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#File-Upload)
 
 ### [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/troubleshooting)
 * [Git clone Installation]()
