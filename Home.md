@@ -22,7 +22,7 @@
 
 ### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
 * [Installation]
-  - [[Admin Info]]
+  - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
   - [[Organization Info]]
   - [[Server Info]]
   - [[Register Server]]
