@@ -20,6 +20,17 @@
 * [Update Existing Installation](https://github.com/EGroupware/egroupware/wiki/Update-Existing-Installation)
 * [Backup Existing Installation](https://github.com/EGroupware/egroupware/wiki/backup-Existing-Installation)
 
+### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
+* [Installation]
+  - [[Admin Info]]
+  - [[Organisation Info]]
+  - [[Server Info]]
+  - [[Register Server]]
+* [[Create OpenID Client]]
+* [[Add Custom Auth]]
+* [[Video Chat]]
+* [[Add None-EGroupware User]]
+
 ### [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/troubleshooting)
 * [Git clone Installation]()
 * [Package Installation]()
