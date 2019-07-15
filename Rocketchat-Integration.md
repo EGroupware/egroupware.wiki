@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Installation](installation) ▸ **Rocketchat Integration**
+> [Wiki](Home) ▸ **Rocketchat Integration**
 
 Rocketchat Integration
 =======
