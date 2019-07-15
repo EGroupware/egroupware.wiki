@@ -23,13 +23,13 @@
 ### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
 * [Installation]
   - [[Admin Info]]
-  - [[Organisation Info]]
+  - [[Organization Info]]
   - [[Server Info]]
   - [[Register Server]]
 * [[Create OpenID Client]]
-* [[Add Custom Auth]]
+* [[Add Custom OAuth]]
 * [[Video Chat]]
-* [[Add None-EGroupware User]]
+* [[Add non-EGroupware User]]
 
 ### [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/troubleshooting)
 * [Git clone Installation]()
