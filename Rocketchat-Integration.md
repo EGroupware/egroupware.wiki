@@ -10,15 +10,16 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 |Installation steps
 |---------------------------------
 | [(1) Admin Info](#Admin-Info)- Configuring Admin username
-| [(2) Server Info](#Server-Info)- Providing Organizational Email, site name and language
-| [(3) Register Server](#Register-Server)- Selecting type of Server
+| [(2) Organization Info](#Admin-Info)- Configuring Organizational data
+| [(3) Server Info](#Server-Info)- Setting site name, language and server type
+| [(4) Register Server](#Register-Server)- Selecting type of Server
 
 > *Following steps are necessary only for on-promise installations*
 
 |Only for on-promise installations
 |--------------------------------
-| [(4) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
-| [(5) Custom OAuth](#Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
+| [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
+| [(6) Custom OAuth](#Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
 
 
 #### Admin Info
@@ -27,13 +28,12 @@ Additionally you should insert a valid email address, which is used for the regi
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Admin-Info.png"/>
 
-#### Server Info
+#### Organization info
 Organization information is just some data which gets reported to Rocket.Chat via registration but its not used in EGroupware Rocket.Chat itself.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Organisation-Info.png"/>
 
-
-#### Register Server
+#### Server Info
 Here you can configure the site name is displayed in external Rocket.Chat clients. It's quite useful when using more than one Rocket.Chat.
 > *It makes sense to choose a meaningful name to identify the chat server!*
 
@@ -42,6 +42,7 @@ Please choose a language which is common for the majority of your users. The lan
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Server-Info.png"/>
 
 
+#### Register Server
 You need to decide, if you like to register your Rocket.Chat to get push notifications for smartphones. In that case all inserted information of the configuration gets sent to Rocket.Chat!
 
 > *EGroupware does not provide a push-service for notifications on smartphones, but you can use Rocket.Chat cloud services. Please take GDPR into account for your decision.*
