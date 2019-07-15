@@ -26,15 +26,15 @@
 * [[Backup Existing Installation]]
 
 **[[Rocketchat Integration]]**
-* [[Installation]]
-  * [[Admin Info]]
-  * [[Organisation Info]]
-  * [[Server Info]]
-  * [[Register Server]]
-* [[Create OpenID Client]]
-* [[Add Custom Auth]]
-* [[Video Chat]]
-* [[Add None-EGroupware User]]
+* [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
+  - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
+  - [[Organization Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Organization-Info)
+  - [[Server Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Server-Info)
+  - [[Register Server]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Register-Server)
+* [[Create OpenID Client]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Create-OpenID-Client)
+* [[Add Custom OAuth]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-Custom-OAuth)
+* [[Video Chat]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Video-Chat)
+* [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
 
 **[[Troubleshooting]]**
 * [[Git clone Installation]]
