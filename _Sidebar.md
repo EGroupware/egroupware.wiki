@@ -25,6 +25,17 @@
 * [[Update Existing Installation]]
 * [[Backup Existing Installation]]
 
+**[[Rocketchat Integration]]**
+* [[Installation]]
+  * [[Admin Info]]
+  * [[Organisation Info]]
+  * [[Server Info]]
+  * [[Register Server]]
+* [[Create OpenID Client]]
+* [[Add Custom Auth]]
+* [[Video Chat]]
+* [[Add None-EGroupware User]]
+
 **[[Troubleshooting]]**
 * [[Git clone Installation]]
 * [[Package Installation]]
