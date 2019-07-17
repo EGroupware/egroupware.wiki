@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [Installation](installation) ▸ **EGroupware Installation**
 
-Installation
+Installation EGroupware 17.1
 =======
 This installation instruction is based on Ubuntu 16.04 (`highly recommended`), if you wish to install
 EGroupware on other environments please select relevant instruction from the
