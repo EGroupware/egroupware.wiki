@@ -10,7 +10,7 @@
 * [License](https://github.com/EGroupware/egroupware/wiki/License)
 * [Security](https://github.com/EGroupware/egroupware/wiki/Security)
 
-### [19.1+ Installation](https://github.com/EGroupware/egroupware/wiki/Installation19)
+### [19.1+ Installation](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 
 ### [Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
