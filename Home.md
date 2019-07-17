@@ -12,7 +12,7 @@
 
 ### [19.1+ Installation](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 
-### [Installation EGroupware 17.1](https://github.com/EGroupware/egroupware/wiki/Installation)
+### [17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [Debian Installation](https://github.com/EGroupware/egroupware/wiki/Debian-Installation)
 * [CentOS/RedHat Installation](https://github.com/EGroupware/egroupware/wiki/CentOS-RedHat-Installation)
