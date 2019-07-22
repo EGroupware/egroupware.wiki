@@ -50,4 +50,4 @@ The only requirement for the host system is Docker and for DEB/RPM packages a re
 * [Get Started]()
 * [How to port an app to et2](https://github.com/EGroupware/egroupware/wiki/How-to-port-an-app-to-et2)
 * [Code testing](https://github.com/EGroupware/egroupware/wiki/Code-testing)
-* [Translation]()
+* [Translation](https://github.com/EGroupware/egroupware/wiki/Translation)
