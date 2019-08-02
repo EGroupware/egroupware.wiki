@@ -14,3 +14,5 @@ https://help.egroupware.org/
 
 There is a category for translators. This is used for discussion and to communicate information about relevant changes.
 
+The translators are mentored and guided by the Community Manager.
+
