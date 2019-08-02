@@ -12,7 +12,7 @@ We will then set up access to a personal test system, ticket system and translat
 You should also register in the forum:
 https://help.egroupware.org/
 
-There is a category for translators. This is used for discussion and to communicate information about relevant changes.
+There is a closed category for translators. This is used for discussion and to communicate information about relevant changes.
 
 The translators are mentored and guided by the Community Manager.
 
