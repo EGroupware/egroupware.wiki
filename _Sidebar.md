@@ -50,3 +50,4 @@
 * [[Useful Git Commands]]
 * [[How to port an app to et2]]
 * [[Code testing]]
+* [Translation](https://github.com/EGroupware/egroupware/wiki/Translation)
