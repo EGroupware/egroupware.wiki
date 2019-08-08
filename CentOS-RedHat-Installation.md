@@ -25,8 +25,11 @@ please follow [step-by-step](#step-by-step-installation) installation.
 
 | Express Instruction
 |---------------------------------
-| [1](#step-1)- ``` vi /etc/yum.repos.d/egroupware-epl.repo``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```[egroupware-epl]```<br>```name=EGroupware EPL (RHEL_7 VERSION)```<br>```type=rpm-md```<br>```baseurl= https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/RHEL_7/ ./```<br>```gpgkey= https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/RHEL_7/repodata/repomd.xml.key```<br>```gpgcheck=1```<br>```enabled=1```<br>```autorefresh=1```
+| [1](#step-1)- ``` vi /etc/yum.repos.d/egroupware-epl.repo``` <br></br>Add the following lines:<br></br>```#EGroupware EPL repository```<br></br>```[egroupware-epl]```<br>```name=EGroupware EPL (RHEL_7 VERSION)```<br>```type=rpm-md```<br>```baseurl= https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/RHEL_7/```<br>```gpgkey= https://USERNAME:PASSWORD@download.egroupware.org/repos/stylite-epl/RHEL_7/repodata/repomd.xml.key```<br>```gpgcheck=1```<br>```enabled=1```<br>```autorefresh=1```
 | [2](#step-2)- Install PHP 7
+```
+yum install -y https://centos7.iuscommunity.org/ius-release.rpm
+```
 | [3](#step-3)-<br> ```yum install mariadb-server```<br>```systemctl start mariadb```<br>```yum install egroupware-epl```<br></br>follow the installation instruction
 | [4](#step-4)- ```less /root/egroupware-epl.log```
 | [5](#step-5)- ***Congratulations!!!*** You may login to your EGroupware instance
