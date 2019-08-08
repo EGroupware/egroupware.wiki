@@ -29,6 +29,7 @@ please follow [step-by-step](#step-by-step-installation) installation.
 | [2](#step-2)- Install PHP 7
 ```
 yum install -y https://centos7.iuscommunity.org/ius-release.rpm
+yum install -y mod_php72u php72u-{common,gd,mysqlnd,pdo,tidy,opcache,pecl-apcu}
 ```
 | [3](#step-3)-<br> ```yum install mariadb-server```<br>```systemctl start mariadb```<br>```yum install egroupware-epl```<br></br>follow the installation instruction
 | [4](#step-4)- ```less /root/egroupware-epl.log```
@@ -95,7 +96,11 @@ cat /etc/os-release
 ```
 
 #### Step 2:
-
+Unfortunately RHEL/CentOS 7 come with the ancient PHP version 5.4, so we need to install a recent PHP version.
+```
+yum install -y https://centos7.iuscommunity.org/ius-release.rpm
+yum install -y mod_php72u php72u-{common,gd,mysqlnd,pdo,tidy,opcache,pecl-apcu}
+```
 
 #### Step 3:
 
