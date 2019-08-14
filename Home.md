@@ -10,11 +10,16 @@
 * [License](https://github.com/EGroupware/egroupware/wiki/License)
 * [Security](https://github.com/EGroupware/egroupware/wiki/Security)
 
-### [19.1+ Installation](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
+### [19.1+ Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 The 19.1+ installation is based on **Docker**, even for the DEB or RPM packages.
 The only requirement for the host system is Docker and for DEB/RPM packages a recent MariaDB or MySQL.
 
 > There is no difference in most parts of the installation between **community edition** (CE) and EGroupware GmbH **EPL** version. Same is true for an in-place upgrade from 17.1 and a new installation.
+
+* [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
+* [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
+* [[Update recommendations and troubleshooting]]
+
 
 ### [17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
 * [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
