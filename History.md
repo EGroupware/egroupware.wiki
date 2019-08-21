@@ -8,4 +8,13 @@ Since July 2009 the first professional Version of EGroupware is available. It´s
 
 Version 14.2 ist is available since December 2014. E-Share-Option: Since version 14.2 EGroupware Filemanager offers a filesharing option for an easy data exchange. It includes, for example, the option to send links to read or edit files to persons that don´t use EGroupware. Beside that, files can be moved via drag and drop. Filemanager is used as an  alternative to the filehosting service Dropbox. Home Screen: The Home Screen is a virtual pinboard, that makes important contacts, projects or tasks always available for the user. Mobile Template: The third update in 14.2 is the mobile template, that has been optimized for small screens and touch handling. It enables the usage of EGroupware on tablets and supports swipe gestures and an adaptation of the format while turning the device.
 
-For 2016 the Release of version 16.1 is scheduled. It will for example include a new calendar and further improvements of the mobile template.
+The 2016 released version 16.1 included a new calendar and further improvements of the mobile template.
+
+Highlight of the 2017 released version 17.1 was the integration of Collabora Online Office.
+
+The just released 19.1 contains beside lots of other improvements:
+* a new and again colored template including a new login page
+* using Docker as primary distribution form
+* added Rocket.Chat and a status app always displaying who is online in EGroupware or Rocket.Chat
+* two factor authentication and an OpenID Connect / OAuth2 server
+* EPL: several functions to run EGroupware in compliance with GDPR incl. documentation of all admin actions
