@@ -1,3 +1,5 @@
+> A more up to date and comprehensive version of this page is maintained on our website: https://www.egroupware.org/en/business-solutions/
+
 # EGroupware Applications
 Interlinking data across applications and setting up business processes through configurable custom fields are making EGroupware desirable for companies, who require the highest flexibility from a collaborative software solution.
 
