@@ -20,16 +20,6 @@
 * [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
 
-**[17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)**
-* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
-* [[Debian Installation]]
-* [[CentOS/RedHat Installation]]
-* [[openSUSE/SLEs Installation]]
-* [[Basic PHP and MySQL Adjustments]]
-* [[Advanced Configurations]]
-* [[Update Existing Installation]]
-* [[Backup Existing Installation]]
-
 **[[Rocketchat Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
   - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
@@ -42,12 +32,16 @@
 * [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
 * [[File Upload]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#File-Upload)
 
-**[[Troubleshooting]]**
-* [[Git clone Installation]]
-* [[Package Installation]]
+**[17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)**
+* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
+* [[Debian Installation]]
+* [[CentOS/RedHat Installation]]
+* [[openSUSE/SLEs Installation]]
+* [[Basic PHP and MySQL Adjustments]]
+* [[Update Existing Installation]]
+* [[Backup Existing Installation]]
 
-
-**[[Development]]**
+**Development**
 * [Prerequisites]()
 * [Get Started](https://github.com/EGroupware/egroupware/wiki/development-getstarted)
 * [[Useful Git Commands]]
