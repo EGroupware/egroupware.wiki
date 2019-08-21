@@ -21,16 +21,6 @@ The only requirement for the host system is Docker and for DEB/RPM packages a re
 * [[Update recommendations and troubleshooting]]
 
 
-### [17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
-* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
-* [Debian Installation](https://github.com/EGroupware/egroupware/wiki/Debian-Installation)
-* [CentOS/RedHat Installation](https://github.com/EGroupware/egroupware/wiki/CentOS-RedHat-Installation)
-* [openSUSE/SLEs Installation](https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation)
-* [Basic PHP and MySQL Adjustments](https://github.com/EGroupware/egroupware/wiki/Basic-PHP-and-MySQL-Adjustments)
-* [Advanced Configurations]()
-* [Update Existing Installation](https://github.com/EGroupware/egroupware/wiki/Update-Existing-Installation)
-* [Backup Existing Installation](https://github.com/EGroupware/egroupware/wiki/backup-Existing-Installation)
-
 ### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
   - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
@@ -43,9 +33,16 @@ The only requirement for the host system is Docker and for DEB/RPM packages a re
 * [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
 * [[File Upload]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#File-Upload)
 
-### [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/troubleshooting)
-* [Git clone Installation]()
-* [Package Installation]()
+
+### [17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
+* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
+* [Debian Installation](https://github.com/EGroupware/egroupware/wiki/Debian-Installation)
+* [CentOS/RedHat Installation](https://github.com/EGroupware/egroupware/wiki/CentOS-RedHat-Installation)
+* [openSUSE/SLEs Installation](https://github.com/EGroupware/egroupware/wiki/openSUSE-SLEs-Installation)
+* [Basic PHP and MySQL Adjustments](https://github.com/EGroupware/egroupware/wiki/Basic-PHP-and-MySQL-Adjustments)
+* [Advanced Configurations]()
+* [Update Existing Installation](https://github.com/EGroupware/egroupware/wiki/Update-Existing-Installation)
+* [Backup Existing Installation](https://github.com/EGroupware/egroupware/wiki/backup-Existing-Installation)
 
 
 ### [Development]()
