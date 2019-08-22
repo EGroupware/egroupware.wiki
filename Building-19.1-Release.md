@@ -42,4 +42,4 @@ docker/build.sh 19.1.<YYYYmmdd>
 * tag it as quay.io/egroupware/epl:19.1.<YYYYmmdd>, 19.1 and latest and push it to quay.io
 
 ## Build RPM/DEB packages on build.opensuse.org
-> This step is not neccessary, if there are not changes on the package itself!
+> This step is not necessary, if there are no changes on the package itself!
