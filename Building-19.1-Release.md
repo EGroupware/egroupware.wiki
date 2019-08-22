@@ -37,9 +37,27 @@ docker pull egroupware/egroupware:19.1.<YYYYmmdd>
 cd stylite
 docker/build.sh 19.1.<YYYYmmdd>
 ```
-* it will pull the above build DE image
+* it will pull the above build CE image
 * add epl-functions to it
 * tag it as ```quay.io/egroupware/epl:19.1.<YYYYmmdd>```, 19.1 and latest and push it to quay.io
 
 ## Build RPM/DEB packages on build.opensuse.org
 > This step is not necessary, if there are no changes on the package itself!
+
+You need a checkout of the EGroupware/build.opensuse.org repo
+```
+git clone git@github.com:EGroupware/build.opensuse.org.git
+```
+To build a new package you need to
+```
+cd build.opensuse.org/server\:eGroupWare/egroupware-docker
+cp /your/19.1/checkout/doc/rpm-build/debian.changes .
+# fix the packaging accordingly
+for file in egroupware-docker.{spec,dsc}; do sed -i 's/19.1.[0-9]\{8\}/19.1.<YYYYmmdd>/g' $file; done
+git rm egroupware-docker-19.1*.tar.gz
+tar -czvf egroupware-docker-19.1.<YYYYmmdd>.tar.gz egroupware-docker
+osc addremove
+osc commit -m 'building 19.1.<YYYYmmdd>'
+git add egroupware-docker-19.1.<YYYYmmdd>.tar.gz egroupware-docker.{spec,dsc} debian.changes
+git commit -m 'changes for 19.1.<YYYYmmdd>'
+```
