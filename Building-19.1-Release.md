@@ -29,6 +29,7 @@ docker push egroupware/egroupware:19.1
 docker tag egroupware/egroupware:19.1.<YYYYmmdd> egroupware/egroupware:latest
 docker push egroupware/egroupware:latest
 ```
+Last but not least remove the pre-release tag from ```19.1.<YYYYmmdd>``` release on Github and update first line of https://www.egroupware.org/currentversion
 
 ## Building the EPL image
 ```
