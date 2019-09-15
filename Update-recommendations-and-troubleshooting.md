@@ -109,10 +109,10 @@ Transfer-Encoding: chunked
 ```
 If you can see the correct output of 3., but not the above one, something is wrong with your proxy configuration on the host.
 
-# If you can not figure it out by yourself
-We offer the following support options:
+# How to get help
+EGroupware GmbH - the developers of EGroupware - offer the following support options, if you can not figure it out by yourself:
 
-a) [payed professional support through EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/), the developer of EGroupware 
+a) [payed professional support through EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
 
 b) [our special update packages](https://www.egroupware.org/en/migration-update-packages/) created to get you hassle-free to the latest version
 
