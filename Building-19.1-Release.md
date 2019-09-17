@@ -4,9 +4,12 @@ You need a clean 19.1 checkout without any uncommited or unpushed changes!
 ```
 git clone git@github.com:EGroupware/egroupware.git epl-19.1-checkout
 cd epl-19.1-checkout
+# install EPL apps
+git clone git@github.com:EGroupwareGmbH/epl.git stylite
+for app in esyncpro policy webauthn; do git clone git@github.com:EGroupwareGmbH/$app.git; done
 ./install-cli.php
 ```
-For an existing checkout you need to run install-cli twice, as first one fails in composer!
+For an existing checkout **you need to run install-cli twice**, as first one fails in composer!
 ```
 ./install-cli.php
 ```
