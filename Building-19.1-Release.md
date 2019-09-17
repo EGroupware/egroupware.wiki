@@ -36,7 +36,7 @@ Push the changelog to 19.1 branch and merge the commit to master to satisfy the 
 ```
 cd epl-19.1-checkout
 git push
-git log # to identify commit hast to merge to master
+git log # to identify the change-log commit to merge to master
 git checkout master
 git pull
 git cherry-pick <hash-from-changelog-commit>
@@ -44,6 +44,9 @@ git push
 git checkout 19.1
 ```
 Last but not least remove the pre-release tag from ```19.1.<YYYYmmdd>``` release on Github and update first line of https://www.egroupware.org/currentversion
+```
+ssh wordpress sed "'1 s/^.*$/19.1.<YYYYmmdd>/'" -i /var/www/egroupware.org/currentversion
+```
 
 ## Building the EPL image
 ```
@@ -76,3 +79,11 @@ osc commit -m 'building 19.1.<YYYYmmdd>'
 git add egroupware-docker-19.1.<YYYYmmdd>.tar.gz egroupware-docker.{spec,dsc} debian.changes
 git commit -m 'changes for 19.1.<YYYYmmdd>'
 ```
+
+After testing EPL-Archives need to be rsync-ed to download.egroupware.org
+```
+cd ~/download/archives
+rsync -rv egroupware-19.1 download.egroupware.org:/var/www/html/stylite-epl/
+```
+
+# ToDo: Univention packages for 19.1
