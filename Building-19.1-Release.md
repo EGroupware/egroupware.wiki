@@ -91,3 +91,4 @@ rsync -rv egroupware-19.1 download.egroupware.org:/var/www/html/stylite-epl/
 cd epl-19.1-checkout
 doc/rpm-build/release-appcenter.sh
 ```
+Und Mail an appcenter@univention.de schreiben, dass es ein neues Maintenance Release gibt.
