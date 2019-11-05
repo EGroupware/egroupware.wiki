@@ -91,8 +91,8 @@ See also previous tab [Create OpenID client](#Create-OpenID-Client)
 
 Please check also our technical documentation page on Github: https://github.com/EGroupware/openid
 
-###General-Settings
-Please go back to Rocket.Chat into `Administration -> General` and click on *Iframe integration*. Some of the settings are necessary to get all integrated features properly working within EGroupware. Both send and receive need to be enabled in order to get iframe integrated features within EGroupware working.
+### General-Settings
+Please go back to Rocket.Chat into `Administration -> General` and click on *Iframe integration*. Both *send* and *receive* need to be *enabled* in order to get iframe integrated features within EGroupware working: e.g. login / logout to Rocket.Chat automatically as soon as the user logs in or out in EGroupware.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/general-iframe.png"/>
 
