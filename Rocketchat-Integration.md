@@ -20,6 +20,7 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 |--------------------------------
 | [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
 | [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
+| [(7) General settings] (#General-Settings)- Enable send and receive for iframe integration 
 
 
 #### Admin Info
@@ -89,6 +90,12 @@ See also previous tab [Create OpenID client](#Create-OpenID-Client)
 <img src="https://www.egroupware.org/wp-content/uploads/2019/07/OAuth3.png"/>
 
 Please check also our technical documentation page on Github: https://github.com/EGroupware/openid
+
+###General-Settings
+Please go back to Rocket.Chat into `Administration -> General` and click on *Iframe integration*. Some of the settings are necessary to get all integrated features properly working within EGroupware. Both send and receive need to be enabled in order to get iframe integrated features within EGroupware working.
+
+<img src="https://www.egroupware.org/wp-content/uploads/2019/06/general-iframe.png"/>
+
 
 ### Video Chat
 You need to decide whether to allow video-chats and screen-sharing or not for GDPR reasons.
