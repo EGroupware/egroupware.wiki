@@ -20,7 +20,7 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 |--------------------------------
 | [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
 | [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
-| [(7) General settings] (#General-Settings)- Enable send and receive for iframe integration 
+| [(7) General settings](#General-Settings)- Enable send and receive for iframe integration 
 
 
 #### Admin Info
@@ -91,7 +91,7 @@ See also previous tab [Create OpenID client](#Create-OpenID-Client)
 
 Please check also our technical documentation page on Github: https://github.com/EGroupware/openid
 
-### General settings
+#### General settings
 Please go back to Rocket.Chat into `Administration -> General` and click on *Iframe integration*. Both *send* and *receive* need to be *enabled* in order to get iframe integrated features within EGroupware working: e.g. login / logout to Rocket.Chat automatically as soon as the user logs in or out in EGroupware.
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/general-iframe.png"/>
