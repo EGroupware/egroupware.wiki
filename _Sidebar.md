@@ -20,6 +20,9 @@
 * [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
 
+**[[Collabora Integration]]**
+* [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#Troubleshooting)
+
 **[[Rocketchat Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
   - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
