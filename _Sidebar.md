@@ -21,7 +21,8 @@
 * [[Update recommendations and troubleshooting]]
 
 **[[Collabora Integration]]**
-* [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#Troubleshooting)
+* [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
+* [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
 
 **[[Rocketchat Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
