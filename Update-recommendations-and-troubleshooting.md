@@ -178,6 +178,7 @@ If someone has a solution, we ask for feedback in the forum.
 
 ```
 # How to get help
+
 EGroupware GmbH - the developers of EGroupware - offer the following support options, if you can not figure it out by yourself:
 
 a) [payed professional support through EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
