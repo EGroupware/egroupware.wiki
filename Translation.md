@@ -1,9 +1,9 @@
 
 There are several ways to translate EGroupware:
 
-* Enter the translations on the translslation-server
+* Enter the translations on the translation-server
 * Pull request on GitHub
-* Send translations via email and we'll enter them
+* Send translations via email and we will enter them
 
 If you are interested in maintaining translations, please send an e-mail to the EGroupware Community Manager Stefan:
 su@egroupware.org
