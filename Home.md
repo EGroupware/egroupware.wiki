@@ -19,6 +19,7 @@ The only requirement for the host system is Docker and for DEB/RPM packages a re
 * [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 * [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
+* [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 
 
 ### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
