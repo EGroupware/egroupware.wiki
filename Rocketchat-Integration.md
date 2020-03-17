@@ -22,6 +22,9 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 | [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
 | [(7) General settings](#General-Settings)- Enable send and receive for iframe integration 
 
+The **setup wizard** can be reached via the address of your Rocket.Chat. So for example:
+https://domain.tld/rocketchat/
+Or more simply click on the link icon in Admin/Applications/Rocket.Chat/Site Configuration.
 
 #### Admin Info
 You need to provide a valid EGroupware username (recommended your user) to configure the first administrator of Rocket.Chat. That administrator can add additional EGroupware users as Rocket.Chat admins.
