@@ -23,7 +23,8 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 | [(7) General settings](#General-Settings)- Enable send and receive for iframe integration 
 
 The **setup wizard** can be reached via the address of your Rocket.Chat. So for example:
-https://domain.tld/rocketchat/
+`https://domain.tld/rocketchat/`
+
 Or more simply click on the link icon in Admin/Applications/Rocket.Chat/Site Configuration.
 
 #### Admin Info
