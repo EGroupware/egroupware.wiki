@@ -21,6 +21,11 @@ The only requirement for the host system is Docker and for DEB/RPM packages a re
 * [[Update recommendations and troubleshooting]]
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 
+### [[Collabora Integration]]
+* [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
+* [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
+
+### [Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)
 
 ### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
