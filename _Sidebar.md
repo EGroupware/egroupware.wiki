@@ -25,6 +25,8 @@
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
 * [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
 
+**[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)**
+
 **[[Rocketchat Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
   - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
@@ -36,8 +38,6 @@
 * [[Video Chat]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Video-Chat)
 * [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
 * [[File Upload]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#File-Upload)
-
-**[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Guacamole)**
 
 **[17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)**
 * [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
