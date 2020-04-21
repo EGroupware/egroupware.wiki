@@ -34,7 +34,6 @@ HTTP_HOST=example.org apt install egroupware-guacamole
 * [Using Guacamole section of Guacamole manual](https://guacamole.apache.org/doc/gug/using-guacamole.html)
 * [Administration section of Guacamole manual](https://guacamole.apache.org/doc/gug/administration.html) (keep in mind to use EGroupware UI to assign connection permissions!)
 * [Frequently Asked Questions from Guacamole](https://guacamole.apache.org/faq/)
-* [Guacamole installation instructions for EGroupware](https://github.com/EGroupware/egroupware/wiki/Guacamole)
 * [Guacamole category in our forum](https://help.egroupware.org/c/deutsch/guacamole) (German)
 * [Guacamole EGroupware application repo on GitHub](https://github.com/EGroupware/guacamole/)
 
