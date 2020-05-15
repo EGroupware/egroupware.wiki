@@ -21,6 +21,7 @@ Rocket.Chat needs to be configured and installed. The following steps show the c
 | [(5) Create OpenID Client](#Create-OpenID-Client)- Create OpenID-Identifier and secret via Admin->OpenID
 | [(6) Custom OAuth](#Add-Custom-OAuth)- Configuring Custom OAuth on Rocketchat server
 | [(7) General settings](#General-Settings)- Enable send and receive for iframe integration 
+| [(8) File Upload](#File-Upload)- Change Storage type to FileSystem and configure the system Path 
 
 The **setup wizard** can be reached via the address of your Rocket.Chat. So for example:
 `https://domain.tld/rocketchat/`
@@ -122,9 +123,9 @@ Finally, an email will be sent containing the login details for Rocket.Chat to t
 
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Create-account.png"/>
 
-### File Upload
+#### File Upload
 Here we can enable file uploads and configuring max file size, valid media types and more. Storage type should be set to FileSystem.
-<img src="https://www.egroupware.org/wp-content/uploads/2019/07/File-Upload.png"/>
+<img src="https://www.egroupware.org/wp-content/uploads/2020/05/Rocketchat-Filesystem.png"/>
 
 _back to [Top](#Rocketchat-installation)_
 
