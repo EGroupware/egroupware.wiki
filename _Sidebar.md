@@ -21,6 +21,8 @@
 * [[Update recommendations and troubleshooting]]
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 
+**[[OpenID Connect / OAuth2]]
+
 **[[Collabora Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
 * [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
