@@ -74,4 +74,4 @@ docker-compose rm -f guacamole
 docker-compose up -d guacamole
 ```
 * Guacamole requires a websocket connection! If you use your firewall or something else to terminate https (eg. a Synology), you have to configure it to proxy websockets too! Use developer tools of your browser an check for failed websocket messages on the console or pending websockets in the network tab.
-* ask for help under [Guacamole category in our forum](https://github.com/EGroupware/guacamole/) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
+* ask for help under [Guacamole category in our forum](https://help.egroupware.org/c/apps/guacamole) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
