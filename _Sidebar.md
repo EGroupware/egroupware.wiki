@@ -15,7 +15,9 @@
 * [[License]]
 * [[Security]]
 
-**[19.1+ Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)**
+**[20.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)**
+
+**[19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)**
 * [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 * [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
