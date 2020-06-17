@@ -10,7 +10,9 @@
 * [License](https://github.com/EGroupware/egroupware/wiki/License)
 * [Security](https://github.com/EGroupware/egroupware/wiki/Security)
 
-### [19.1+ Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
+### [20.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)
+
+### [19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 The 19.1+ installation is based on **Docker**, even for the DEB or RPM packages.
 The only requirement for the host system is Docker and for DEB/RPM packages a recent MariaDB or MySQL.
 
