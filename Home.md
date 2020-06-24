@@ -11,6 +11,7 @@
 * [Security](https://github.com/EGroupware/egroupware/wiki/Security)
 
 ### [20.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)
+20.1 contains an additional push-server container and runs - for new installations only - MariaDB 10.3 in a container too.
 
 ### [19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
 The 19.1+ installation is based on **Docker**, even for the DEB or RPM packages.
