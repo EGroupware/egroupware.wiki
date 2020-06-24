@@ -7,8 +7,13 @@ Rocket.Chat needs to be installed and configured.
 
 > For it's configuration it is necessary to know under which domain name EGroupware and Rocket.Chat are running. 
 
-Therefore you should install EGroupware first, add your certificate or use eg. Certbot to get one, BEFORE you attempt to install Rocket.Chat with the following command:
+Therefore you should install EGroupware first, add your certificate or use eg. Certbot to get one, BEFORE you attempt to install Rocket.Chat.
+
+> If you use a MariaDB/MySQL on the host (default for 19.1) you need to make sure that user root can connect without a password, eg. by creating a /root/.my.cnf file.
+
+Install with the following command:
 ```
+apt update
 HTTP_HOST=example.org apt install egroupware-rocketchat
 ```
 Replace example.org with your full qualified domain name, and apt with yum or zypper, depending on your distribution.
