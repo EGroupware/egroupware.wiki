@@ -79,6 +79,9 @@ Rocket.Chat is successfully installed, you can now configure additional paramete
 <img src="https://www.egroupware.org/wp-content/uploads/2019/06/Setup-Done.png"/>
 
 #### Create OpenID Client
+
+> The following steps are only necessary, if you installed Rocket.Chat without specifying the domain via HTTP_HOST environment variable!
+
 You need to create a Client-Identifier and secret via ```Admin -> OpenID / OAuth2 server -> Clients```.
 
 Please insert a name for your Client-Identifier e.g. EGroupware Rocket.Chat and an Identifier - recommended Rocket.Chat
