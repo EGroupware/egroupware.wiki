@@ -39,7 +39,7 @@ protocol lmtp {
 
 # URL to call for new arriving mails in the INBOX
 plugin {
-  push_notification_driver = ox:url=https://Bearer:<push-token>@<egroupware-domain>/egroupware/push user_from_metadata
+  push_notification_driver = ox:url=http://Bearer:<push-token>@<egroupware-domain>/egroupware/push user_from_metadata
 }
 ```
 Then restart Dovecot: ```systemctl restart dovecot```
