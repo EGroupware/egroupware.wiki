@@ -53,7 +53,7 @@ services:
       - /etc/letsencrypt/live/egw.example.org/privkey.pem:/etc/dovecot/certificate.key
       - /etc/letsencrypt/live/egw.example.org/fullchain.pem:/etc/dovecot/certificate.pem
 ```
-* activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > IMAP tab 
+* activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > Aliases+Forwards tab 
   * add email address with a domain matching the one from IMAP tab
   * check ```email account active``` behind email address
   * optionally add further aliases or a forward
