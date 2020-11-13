@@ -32,6 +32,7 @@ password = your-secret-password
   * IMAP(S) 143 and 993 for IMAP clients (eg. Thunderbird)
   * SUBMISSION 587 for clients (eg. Thunderbird) to send mails
   * Sieve 4059 (optional, you can always use EGroupware to set vacation notices or filter rules) 
+  * POP(S) 110 and 995 (optional, better use IMAP anyway)
 * change the automatic created dummy mail-domain "egroupware.local" to your real domain:
   * change MX record of that domain to point to your servers external IP address or the one of your router
   * edit domain under ```EGroupware Mail``` account: Admin > Accounts > right click a user > Mail account > IMAP tab
@@ -59,6 +60,7 @@ services:
   * optionally add further aliases or a forward
   * save the account
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/edit-mail-account.png)
+* for anti-spam and anti-virus we recommend to use an external service eg. SpamTitan services hosted by EGroupware GmbH
 
 ### Further information:
 * mailboxes are stored under /var/lib/egroupware-mail (you need to backup that!)
