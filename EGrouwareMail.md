@@ -60,35 +60,40 @@ services:
   * save the account
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/edit-mail-account.png)
 
+### Further information:
+* mailboxes are stored under /var/lib/egroupware-mail (you need to backup that!)
+* all configuration is stored in /etc/egroupware-mail
+* usual Dovecot configuration is in /etc/egroupware-mail/dovecot
+* Postfix configuration is under /etc/egroupare-mail/postfix
+
 ### Known problems / trouble shooting
 * Postfix container (egroupware-smtp) does not "find" it's mysql support
 ```
 cd /etc/egroupware-mail
 docker-compose logs -f
-Attaching to egroupware-smtp, egroupware-mail
-egroupware-smtp | Nov 13 07:40:56 egroupware-smtp postfix/postfix-script[69]: starting the Postfix mail system
-egroupware-smtp | Nov 13 07:40:56 egroupware-smtp postfix/postlogd[72]: error: unsupported dictionary type: mysql
-egroupware-smtp | Nov 13 07:40:56 egroupware-smtp postfix/master[1]: daemon started -- version 3.5.8, configuration /etc/postfix
-egroupware-smtp | Nov 13 07:40:56 egroupware-smtp postfix/qmgr[71]: error: unsupported dictionary type: mysql
-egroupware-smtp | Nov 13 07:40:56 egroupware-smtp postfix/pickup[70]: error: unsupported dictionary type: mysql
-egroupware-mail | Nov 13 07:40:56 master: Info: Dovecot v2.3.10 (0da0eff44) starting up for imap, lmtp, sieve, pop3, submission
+Attaching to egroupware-mail, egroupware-smtp
+egroupware-mail | Nov 13 10:33:26 master: Info: Dovecot v2.3.10 (0da0eff44) starting up for imap, lmtp, sieve, pop3, submission
+egroupware-smtp | Nov 13 10:33:25 egroupware-smtp postfix/postfix-script[69]: starting the Postfix mail system
+egroupware-smtp | Nov 13 10:33:25 egroupware-smtp postfix/postlogd[72]: error: unsupported dictionary type: mysql
+egroupware-smtp | Nov 13 10:33:25 egroupware-smtp postfix/master[1]: daemon started -- version 3.5.8, configuration /etc/postfix
+egroupware-smtp | Nov 13 10:33:25 egroupware-smtp postfix/qmgr[71]: error: unsupported dictionary type: mysql
+egroupware-smtp | Nov 13 10:33:25 egroupware-smtp postfix/pickup[70]: error: unsupported dictionary type: mysql
 ^C
-root@ubuntu:/etc/egroupware-mail# docker-compose stop
-Stopping egroupware-smtp ... done
-Stopping egroupware-mail ... done
-root@ubuntu:/etc/egroupware-mail# docker-compose rm -f
-Going to remove egroupware-smtp, egroupware-mail
-Removing egroupware-smtp ... done
-Removing egroupware-mail ... done
-root@ubuntu:/etc/egroupware-mail# docker-compose up -d
-Creating egroupware-mail ...
-Creating egroupware-smtp ...
-Creating egroupware-mail
-Creating egroupware-mail ... done
-root@ubuntu:/etc/egroupware-mail# docker-compose logs -f
-Attaching to egroupware-smtp, egroupware-mail
-egroupware-smtp | Nov 13 07:47:21 egroupware-smtp postfix/postfix-script[69]: starting the Postfix mail system
-egroupware-smtp | Nov 13 07:47:21 egroupware-smtp postfix/master[1]: daemon started -- version 3.5.8, configuration /etc/postfix
-egroupware-mail | Nov 13 07:47:22 master: Info: Dovecot v2.3.10 (0da0eff44) starting up for imap, lmtp, sieve, pop3, submission
+docker exec -it egroupware-smtp sh -c "apk del postfix-mysql; apk --update add postfix-mysql; postfix reload"
+WARNING: Ignoring APKINDEX.2c4ac24e.tar.gz: No such file or directory
+WARNING: Ignoring APKINDEX.40a3604f.tar.gz: No such file or directory
+(1/2) Purging postfix-mysql (3.5.8-r0)
+(2/2) Purging mariadb-connector-c (3.1.8-r1)
+OK: 44 MiB in 23 packages
+fetch http://dl-cdn.alpinelinux.org/alpine/v3.12/main/x86_64/APKINDEX.tar.gz
+fetch http://dl-cdn.alpinelinux.org/alpine/v3.12/community/x86_64/APKINDEX.tar.gz
+(1/2) Installing mariadb-connector-c (3.1.8-r1)
+(2/2) Installing postfix-mysql (3.5.8-r0)
+OK: 44 MiB in 25 packages
+postfix/postfix-script: refreshing the Postfix mail system
+docker-compose logs -f
+Attaching to egroupware-mail, egroupware-smtp
+egroupware-smtp | Nov 13 10:35:02 egroupware-smtp postfix/postfix-script[85]: refreshing the Postfix mail system
+egroupware-smtp | Nov 13 10:35:02 egroupware-smtp postfix/master[1]: reload -- version 3.5.8, configuration /etc/postfix
 ```
 * ask for help under [EGroupware Mail category in our forum](https://help.egroupware.org/c/apps/egroupware-mail) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
