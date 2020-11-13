@@ -26,17 +26,28 @@ password = your-secret-password
 * run: ```apt update && apt install egroupware-mail```
 
 ### Further configuration steps:
-> if you only want to test mail with EGroupware by sending internal mails you don't need to do all this yet
-* if the server not already has an external IP address, create the following port-forwards on your router
+
+##### 1. activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > Aliases+Forwards tab 
+  * add email address with a domain matching the one from IMAP tab
+  * check ```email account active``` behind email address
+  * optionally add further aliases or a forward
+  * save the account
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/edit-mail-account.png)
+
+> if you only want to test mail with EGroupware by sending internal mails you don't need to do the following ones just now
+
+##### 2. if the server not already has an external IP address, create the following port-forwards on your router
   * SMTP(S) 25 and 465 for incoming mails / MX
   * IMAP(S) 143 and 993 for IMAP clients (eg. Thunderbird)
   * SUBMISSION 587 for clients (eg. Thunderbird) to send mails
   * Sieve 4059 (optional, you can always use EGroupware to set vacation notices or filter rules) 
   * POP(S) 110 and 995 (optional, better use IMAP anyway)
-* change the automatic created dummy mail-domain "egroupware.local" to your real domain:
+
+##### 3. change the automatic created dummy mail-domain "egroupware.local" to your real domain:
   * change MX record of that domain to point to your servers external IP address or the one of your router
   * edit domain under ```EGroupware Mail``` account: Admin > Accounts > right click a user > Mail account > IMAP tab
-* add an officially recognized certificate eg. the Lets Encrypt one used by your web-server
+
+##### 4. add an officially recognized certificate eg. the Lets Encrypt one used by your web-server
   * uncomment and modify the following lines in /etc/egroupware-mail/docker-compose.override.yml
   * restart the containers: ```cd /etc/egroupware-mail; docker-compose up -d```
 ```
@@ -54,13 +65,27 @@ services:
       - /etc/letsencrypt/live/egw.example.org/privkey.pem:/etc/dovecot/certificate.key
       - /etc/letsencrypt/live/egw.example.org/fullchain.pem:/etc/dovecot/certificate.pem
 ```
-* activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > Aliases+Forwards tab 
-  * add email address with a domain matching the one from IMAP tab
-  * check ```email account active``` behind email address
-  * optionally add further aliases or a forward
-  * save the account
-![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/edit-mail-account.png)
-* for anti-spam and anti-virus we recommend to use an external service eg. SpamTitan services hosted by EGroupware GmbH
+##### 5. use a smarthost / mail relay to send outgoing mail through (eg. for better reputation then your dynamic IP)
+  * uncomment the following section in /etc/egroupware-mail/postfix/main.cf
+```
+relayhost = [mail.example.org]
+smtp_tls_security_level = may
+smtp_sasl_auth_enable = yes
+smtp_sasl_security_options = noanonymous
+smtp_sasl_password_maps = hash:/etc/postfix/sasl_password
+```
+  * set mail-server, user and password in /etc/egroupware-mail/postfix/sasl_password
+```
+mail.example.org user@domain:secret
+```
+  * run the following commands to compile sasl_password.db and reload postfix
+```
+docker exec -it ergoupware-mail postmap hash:/etc/postfix/sasl_password
+docker exec -it egroupware-mail postfix reload
+```
+##### 6. for anti-spam and anti-virus we recommend to use an external service:
+* SpamTitan services hosted by EGroupware GmbH
+* some firewall products also offer spam- and virus-protection for mail
 
 ### Further information:
 * mailboxes are stored under /var/lib/egroupware-mail (you need to backup that!)
@@ -69,6 +94,8 @@ services:
 * Postfix configuration is under /etc/egroupare-mail/postfix
 
 ### Known problems / trouble shooting
+* Postfix mail log: ```docker logs -f egroupware-smtp```
+* Dovecot logs: ```docker logs -f egroupware-mail```
 * Postfix container (egroupware-smtp) does not "find" it's mysql support
 ```
 cd /etc/egroupware-mail
