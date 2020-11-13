@@ -53,12 +53,12 @@ services:
       - /etc/letsencrypt/live/egw.example.org/privkey.pem:/etc/dovecot/certificate.key
       - /etc/letsencrypt/live/egw.example.org/fullchain.pem:/etc/dovecot/certificate.pem
 ```
-* activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > IMAP tab
-  * todo screenshot
+* activate mailbox of existing users: Admin > Accounts > right click on user > Mail account > IMAP tab 
   * add email address with a domain matching the one from IMAP tab
   * check ```email account active``` behind email address
   * optionally add further aliases or a forward
   * save the account
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/edit-mail-account.png)
 
 ### Known problems / trouble shooting
 * Postfix container (egroupware-smtp) does not "find" it's mysql support
@@ -91,3 +91,4 @@ egroupware-smtp | Nov 13 07:47:21 egroupware-smtp postfix/postfix-script[69]: st
 egroupware-smtp | Nov 13 07:47:21 egroupware-smtp postfix/master[1]: daemon started -- version 3.5.8, configuration /etc/postfix
 egroupware-mail | Nov 13 07:47:22 master: Info: Dovecot v2.3.10 (0da0eff44) starting up for imap, lmtp, sieve, pop3, submission
 ```
+* ask for help under [EGroupware Mail category in our forum](https://help.egroupware.org/c/apps/egroupware-mail) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
