@@ -98,4 +98,4 @@ Attaching to egroupware-mail, egroupware-smtp
 egroupware-smtp | Nov 13 10:35:02 egroupware-smtp postfix/postfix-script[85]: refreshing the Postfix mail system
 egroupware-smtp | Nov 13 10:35:02 egroupware-smtp postfix/master[1]: reload -- version 3.5.8, configuration /etc/postfix
 ```
-* ask for help under [EGroupware Mail category in our forum](https://help.egroupware.org/c/apps/egroupware-mail) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
+* ask for help under [EGroupware Mail category in our forum](https://help.egroupware.org/c/apps/egroupwaremail) or [buy a support budget from EGroupware GmbH](https://www.egroupware.org/en/egroupware-support/)
