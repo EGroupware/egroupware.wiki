@@ -22,12 +22,7 @@ The 20.1 installation is based on **Docker**, even for the DEB or RPM packages. 
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
-### [19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
-The 19.1 installation is based on **Docker**, even for the DEB or RPM packages.
-The only requirement for the host system is Docker and for DEB/RPM packages a recent MariaDB or MySQL.
-
-* [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
-* [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
+### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGrouwareMail)
 
 ### [[Collabora Integration]]
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
