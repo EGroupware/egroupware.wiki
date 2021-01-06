@@ -88,6 +88,7 @@ docker exec -it egroupware-mail postfix reload
 ##### 6. for anti-spam and anti-virus we recommend to use an external service:
 * SpamTitan services hosted by EGroupware GmbH
 * some firewall products also offer spam- and virus-protection for mail
+* or a local [Proxmox Mail Gateway](https://proxmox.com/en/proxmox-mail-gateway)
 
 ### Further information:
 * mailboxes are stored under /var/lib/egroupware-mail (you need to backup that!)
