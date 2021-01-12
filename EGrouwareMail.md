@@ -67,6 +67,10 @@ services:
       - /etc/letsencrypt/live/egw.example.org/privkey.pem:/etc/dovecot/certificate.key
       - /etc/letsencrypt/live/egw.example.org/fullchain.pem:/etc/dovecot/certificate.pem
 ```
+  * run the following command once to make sure mail-services get restarted on certificate renewal:
+```
+certbot renew --force-renew --post-hook "docker-compose -f /etc/egroupware-mail/docker-compose.yml restart"
+```
 ##### 5. use a smarthost / mail relay to send outgoing mail through (eg. for better reputation then your dynamic IP)
   * uncomment the following section in /etc/egroupware-mail/postfix/main.cf
 ```
