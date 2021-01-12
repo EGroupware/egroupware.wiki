@@ -37,9 +37,10 @@ password = your-secret-password
 > if you only want to test mail with EGroupware by sending internal mails you don't need to do the following ones just now
 
 ##### 2. if the server not already has an external IP address, create the following port-forwards on your router
-  * SMTP(S) 25 and 465 for incoming mails / MX
+  * SMTP 25 (incl. StartTLS) for incoming mails / MX
   * IMAP(S) 143 and 993 for IMAP clients (eg. Thunderbird)
   * SUBMISSION 587 for clients (eg. Thunderbird) to send mails
+  * SMTPS 465 for submission with implicit TLS for clients to send mails
   * Sieve 4059 (optional, you can always use EGroupware to set vacation notices or filter rules) 
   * POP(S) 110 and 995 (optional, better use IMAP anyway)
 
