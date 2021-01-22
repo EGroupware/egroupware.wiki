@@ -16,3 +16,5 @@
 4. Login Wordpress with EGroupware
 
 ![](https://github.com/EGroupware/egroupware/wiki/pics/wp-openid-login.png)
+
+> To open your Wordpress site inside EGroupware, you need to remove the ```X-Frame-Options``` header from WP and set in the ```Content-Security-Policy``` header additional ```frame-ancestors https://your.wordpress.url```.
