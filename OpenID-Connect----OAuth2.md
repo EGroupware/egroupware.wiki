@@ -23,6 +23,7 @@ This page describes how to authenticate and (optionally) integrate other applica
 ### Configuration of tested clients
 * [[Rocket.Chat]]
 * [[Moodle]]
+* [[Wordpress]]
 
 ### Troubleshooting
 * Enable request log under: Admin > Applications > OpenID / OAuth2 server > Request log
