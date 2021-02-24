@@ -1,4 +1,4 @@
-![](http://www.egroupware.org/wp-content/themes/egroupware/images/logo.svg)
+![](https://raw.githubusercontent.com/EGroupware/egroupware/master/api/templates/default/images/logo.svg)
 
 > **If something goes wrong with the update, it is in almost all cases related to the Apache or Nginx configuration on the host, and NOT Docker and the running containers!**
 
