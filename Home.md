@@ -1,5 +1,5 @@
 
-![](http://www.egroupware.org/wp-content/themes/egroupware/images/logo.svg)
+![](https://raw.githubusercontent.com/EGroupware/egroupware/master/api/templates/default/images/logo.svg)
 
 
 
