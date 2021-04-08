@@ -22,7 +22,7 @@
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP push](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
-**[EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGrouwareMail)**
+**[EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGrourwareMail)**
 
 **[OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)**
 
