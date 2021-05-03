@@ -19,6 +19,7 @@
 * [General information](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)
 * [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
+* [[Tuning EGroupware for higher number of users]]
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP push](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
