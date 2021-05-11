@@ -9,7 +9,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 * [Moodle external tool documentation](https://docs.moodle.org/310/en/External_tool)
 * recommended is to use LTI 1.3 which allows to create SmallPART as external tool for the whole Moodle installation
 
-* SmallPART does not yet support the automatic configuration, so have to configure it manually
+* SmallPART does not yet support the automatic configuration, so you have to configure it manually
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleManageTools.png)
 
 * you need to replace ```boulder.egroupware.org``` with your own EGroupware Domain
