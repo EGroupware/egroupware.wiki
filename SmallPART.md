@@ -20,6 +20,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 
 * and add them in EGroupware under Administration > Application > SmallPART > LTI Configuration
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/EGroupwareLTIconfig.png)
+> Please note: LTI creates accounts in EGroupware, unless your your [Moodle authenticates via OpenID Connect against EGroupware](https://github.com/EGroupware/egroupware/wiki/Moodle). Use ```Global Unique Identifier (lis_person_sourceid)``` in that case. If your Moodle has it's own users, use ```Moodle Username``` for the same username in EGroupware as in Moodle. All new users are added to EGroupware's ```Default``` Group and LTI staff and admins to the ```Teachers``` group.
 
 * now you're ready to add a SmallPART course and/or video to a Moodle course
 
