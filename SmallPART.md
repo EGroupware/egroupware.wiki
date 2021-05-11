@@ -25,6 +25,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleAddActivity.png)
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleAddExtTool.png)
+> full icon URL: https://boulder.egroupware.org/egroupware/smallpart/templates/default/images/navbar.svg
 
 * SmallPART video in Moodle (screenshot is from a teacher with rights to edit courses!)
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/SmallPARTinMoodle.png)
