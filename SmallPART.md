@@ -12,7 +12,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 * SmallPART does not yet support the automatic configuration, so you have to configure it manually
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleManageTools.png)
 
-* you need to replace ```boulder.egroupware.org``` with your own EGroupware Domain
+* you need to replace ```boulder.egroupware.org``` with your own EGroupware Domain and for EGroupware Cloud hosting use ```egw``` instead of ```egroupware``` for the path
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTItool.png)
 
 * then display the configuration details in Moodle
