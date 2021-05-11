@@ -34,16 +34,8 @@
 **[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)**
 
 **[[Rocketchat Integration]]**
-* [Installation](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Installation)
-  - [[Admin Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Admin-Info)
-  - [[Organization Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Organization-Info)
-  - [[Server Info]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Server-Info)
-  - [[Register Server]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Register-Server)
-* [[Create OpenID Client]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Create-OpenID-Client)
-* [[Add Custom OAuth]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-Custom-OAuth)
-* [[Video Chat]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Video-Chat)
-* [[Add non-EGroupware User]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#Add-non-EGroupware-User)
-* [[File Upload]](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration#File-Upload)
+
+**[Using SmallPART with an LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)**
 
 **[19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)**
 * [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
