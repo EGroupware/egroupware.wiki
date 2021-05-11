@@ -1,0 +1,33 @@
+## Using SmallPART with a LMS (Moodle, OpenOLAT, ...)
+
+SmallPART courses can be embedded into a LMS (Learning Management System) like Moodle or OpenOLAT using the LTI standard 1.1 or 1.3.
+
+### Moodle
+
+> Most of the following steps require a Moodle administrator!
+
+* [Moodle external tool documentation](https://docs.moodle.org/310/en/External_tool)
+* recommended is to use LTI 1.3 which allows to create SmallPART as external tool for the whole Moodle installation
+
+* SmallPART does not yet support the automatic configuration, so have to configure it manually
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleManageTools.png)
+
+* you need to replace ```boulder.egroupware.org``` with your own EGroupware Domain
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTItool.png)
+
+* then display the configuration details in Moodle
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIdetails.png)
+
+* and add them in EGroupware under Administration > Application > SmallPART > LTI Configuration
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/EGroupwareLTIconfig.png)
+
+* now you're ready to add a SmallPART course and/or video to a Moodle course
+
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleAddActivity.png)
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleAddExtTool.png)
+
+* SmallPART video in Moodle (screenshot is from a teacher with rights to edit courses!)
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/SmallPARTinMoodle.png)
+
+
+
