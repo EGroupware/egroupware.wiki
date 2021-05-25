@@ -10,14 +10,14 @@
 * [License](https://github.com/EGroupware/egroupware/wiki/License)
 * [Security](https://github.com/EGroupware/egroupware/wiki/Security)
 
-### [20.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)
-The 20.1 installation is based on **Docker**, even for the DEB or RPM packages. The only requirement for the host system is Docker.
-20.1 contains an additional push-server container and runs - for new installations - MariaDB 10.4 in a container too.
+### [Installation & Update](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package)
+The installation is based on **Docker**, even for the DEB or RPM packages. The only requirement for the host system is Docker.
+Since 20.1 EGroupware uses an additional push-server container and runs - for new installations - MariaDB 10.4 in a container too.
 
 > There is no difference in most parts of the installation between **community edition** (CE) and EGroupware GmbH **EPL** subscription version. Same is true for an in-place upgrade from 17.1 and a new installation.
 
-* [General information](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package)
-* [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions)
+* [General information](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package)
+* [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/Distribution-specific-instructions)
 * [[Update recommendations and troubleshooting]]
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
