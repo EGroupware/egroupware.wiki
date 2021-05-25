@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/EGroupware/egroupware/master/api/templates/default/images/logo.svg)
 
-> Please read the [general 20.1 Installation](https://github.com/EGroupware/egroupware/wiki/20.1--Installation-using-egroupware-docker-RPM-DEB-package) instructions first, they are not repeated here again!
+> Please read the [general Installation](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package) instructions first, they are not repeated here again!
 
 ## How to install EGroupware GmbH's EPL version
 > If you update or install EPL, you have to install the Community Edition first!
