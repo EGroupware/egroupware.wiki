@@ -21,6 +21,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [Release Notes 21.1](https://help.egroupware.org/t/egroupware-21-1-release-notes/75921)
 * [New features, preferences or other important things (since release) of EGroupware 21.1](https://help.egroupware.org/t/new-features-preferences-or-other-important-things-since-release-of-egroupware-21-1/75915)
 * [[Update recommendations and troubleshooting]]
+* [[Tuning EGroupware for higher number of users]] (more then 100-200 concurrent!)
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
