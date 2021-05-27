@@ -99,13 +99,8 @@ wget https://download.opensuse.org/repositories/server:eGroupWare/RHEL_7/server:
 ```
 Then you need to run for a new installations:
 ```
-yum install mariadb-server
-systemctl enable mariadb
-systemctl start mariadb
-yum install egroupware-docker egroupware-collabora-key egroupware-rocketchat
+yum install egroupware-docker egroupware-collabora-key
 ```
-> It is important that MariaDB runs, before you attempt to install EGroupware!
-
 or updating EPL:
 ```
 yum install egroupware-docker
