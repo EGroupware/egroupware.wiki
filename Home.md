@@ -26,6 +26,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
+* [[IMAP Push Notifications]] for Dovecot 2.2+
 
 ### [OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)
 
