@@ -25,6 +25,8 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
+### [OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)
+
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 
 ### [[Collabora Integration]]
