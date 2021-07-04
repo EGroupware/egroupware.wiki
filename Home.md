@@ -41,6 +41,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 ### [Using SmallPART with a LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)
 
 ### [Development]()
+* [[JavaScript in EGroupware apps]]
 * [EGroupware development environment as Docker container](https://github.com/EGroupware/egroupware/tree/master/doc/docker/development)
 * [Example app repo](https://github.com/EGroupware/example)
 * [How to port an app to et2](https://github.com/EGroupware/egroupware/wiki/How-to-port-an-app-to-et2)
