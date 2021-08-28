@@ -4,7 +4,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 
 ### Moodle
 
-> Most of the following steps require a Moodle administrator!
+> The registration of smallPART requires a Moodle administrator!
 
 * [Moodle external tool documentation](https://docs.moodle.org/310/en/External_tool)
 * recommended is to use LTI 1.3 which allows to create SmallPART as external tool for the whole Moodle installation
@@ -25,17 +25,21 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTItool.png)
 </details>
 
-* and in EGroupware (Admin > Applications > smallPART > LTI configuration) by unchecking **Disabled** and [Save]:
+* Activation in EGroupware (Admin > Applications > smallPART > LTI configuration) by unchecking **Disabled** and [Save]:
 
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/EGroupwareLTIactivateRegistration.png)
 
-* now you're ready to add a smallPART course and/or video to a Moodle course
+* Now you're ready to add a smallPART course and/or video as an activity to a Moodle course
+
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIaddActivity.png)
+
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIaddExtTool.png)
+
 * [Select content] allows to interactive select a course and video
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIcontentSelection.png)
 
 * SmallPART video in Moodle (screenshot is from a teacher with rights to edit courses!)
+
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/SmallPARTinMoodle.png)
 
 
