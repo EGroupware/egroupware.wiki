@@ -23,8 +23,11 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/EGroupwareLTIactivateRegistration.png)
 
-* then you can check the configuration details in Moodle
+<details>
+  <summary>you can check the full configuration details in Moodle</summary>
+
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTItool.png)
+</details>
 
 * now you're ready to add a smallPART course and/or video to a Moodle course
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIaddActivity.png)
