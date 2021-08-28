@@ -20,6 +20,7 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIactivateRegistration.png)
 
 * and in EGroupware (Admin > Applications > smallPART > LTI configuration) by unchecking **Disabled** and [Save]:
+
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/EGroupwareLTIactivateRegistration.png)
 
 * then you can check the configuration details in Moodle
