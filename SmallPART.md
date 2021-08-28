@@ -16,14 +16,14 @@ SmallPART courses can be embedded into a LMS (Learning Management System) like M
 * you need to replace ```example.org``` with your own EGroupware Domain and for EGroupware Cloud hosting use ```egw``` instead of ```egroupware``` for the path, then click on [Add LTI Advantage]
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIautoRegistration-done.png)
 
+* then you need to activate the automatic registration in Moodle by clicking on [Activate]:
+![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIactivateRegistration.png)
+
 <details>
   <summary>you can check the full configuration details in Moodle using the gear icon</summary>
 
 ![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTItool.png)
 </details>
-
-* then you need to activate the automatic registration in Moodle by clicking on [Activate]:
-![](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/MoodleLTIactivateRegistration.png)
 
 * and in EGroupware (Admin > Applications > smallPART > LTI configuration) by unchecking **Disabled** and [Save]:
 
