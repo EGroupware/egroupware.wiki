@@ -50,12 +50,12 @@ apt install egroupware-docker
 ```
 > If you prefer to use Apache2 on the host as proxy, add ```apache2``` to the above install command.
 
-> Package installation under Debian/Ubuntu/SUSE recommends Collabora Online Office, which mean it will be installed by default, unless you opt out by using ```--no-install-recommends``` on the command line. Of cause you can always deinstall it after testing, if you prefer to use something else.
+> Package installation under Debian/Ubuntu/SUSE recommends Collabora Online Office, which mean it will be installed by default, unless you opt out by using ```--no-install-recommends``` on the command line. Of course you can always deinstall it after testing, if you prefer to use something else.
 
 > If this is a **new installation** and you missed the **credentials** of your first EGroupware admin user "sysop" or the EGroupware setup user "admin", you can always find them under /var/lib/egroupware/egroupware-docker-install.log.
 
 ## How to install EGroupware GmbH's EPL version
-The update described above will remove the EPL packages, of cause leaving your data intact.
+The update described above will remove the EPL packages, of course leaving your data intact.
 To install the EPL source / run the EPL container you need your download.egroupware.org credentials and run the following command:
 ```
 /etc/egroupware-docker/use-epl.sh
