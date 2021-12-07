@@ -79,3 +79,9 @@ configure
 extra_hosts:
 - "sub.domain.tld:172.17.0.1"
 ```
+
+Collabora Docker container needs to be restarted.
+```
+:warning: Such configurations never without backup(strategy)!
+```
+In case you need support, get in touch with us info(at)egroupware.org
