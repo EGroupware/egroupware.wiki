@@ -82,6 +82,6 @@ extra_hosts:
 
 Collabora Docker container needs to be restarted.
 ```
-:warning: Such configurations never without backup(strategy)!
+**Warning: Such configurations never without backup(strategy)!**
 ```
 In case you need support, get in touch with us info(at)egroupware.org
