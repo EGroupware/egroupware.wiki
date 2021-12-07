@@ -48,7 +48,8 @@ Out of scope of this article.
 
 **3.) Actions to convert editable files to PDF or PNG need some extra Settings - same is valid for the checkbox to merge file as PDF** 
 
-This function from Collabora SDK API uses a different data access than usual when opening and saving documents from filemanager. Therefore, further configuration settings are usually necessary. However, it always depends on the environment and can be different.
+This function from Collabora SDK API uses a different data access than usual when opening and saving documents from filemanager. Therefore, further configuration settings are usually necessary. However, it always depends on the environment and can be different. 
+Please take care for a backup, before you change configurations! In case you need support, get in touch with us info@egroupware.org
 
 Find out the EGroupware Docker Network:
 ```
@@ -81,7 +82,3 @@ extra_hosts:
 ```
 
 Collabora Docker container needs to be restarted.
-```
-**Warning: Such configurations never without backup(strategy)!**
-```
-In case you need support, get in touch with us info(at)egroupware.org
