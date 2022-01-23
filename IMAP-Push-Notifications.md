@@ -48,14 +48,14 @@ Then restart Dovecot: ```systemctl restart dovecot```
 
 ## Dovecot 2.3.7+
 
-> Dovecot 2.3.7+ allows to get more events (flag changes, delete or Sieve moved mails) via a custom LUA script and allows https URLs.
+> Dovecot 2.3 allows to get more events (flag changes, delete or Sieve moved mails) via a custom LUA script and allows https URLs. 2.3.7+ is required to read metadata information / the push server tokens EGroupware places on the mailbox (metadata_get() method).
 
 Install ```dovecot-lua``` plus required Lua modules:
 ```
 apt install dovecot-lua lua-socket lua-json
 curl https://raw.githubusercontent.com/EGroupware/swoolepush/master/doc/dovecot-push.lua > /etc/dovecot/dovecot-push.lua
 ```
-(For CentOS/RHEL use ```yum``` instead of ```apt``` and you need to install ```epel-release``` package/repo first.)
+(For CentOS/RHEL use ```yum``` instead of ```apt``` and you need to install ```epel-release``` package/repo first. Debian/Ubuntu has no dovecot-lua, it is include in dovecot-core already.)
 
 Create the following file /etc/dovecot/conf.d/14-egroupware-push.conf (must be before 15-lda.conf and 20-lmtp.conf!)
 ```
