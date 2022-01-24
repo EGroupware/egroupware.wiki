@@ -4,7 +4,8 @@
 
 ## Outgoing: Click2dail
 
-Supported via an URL (Administration >> Applications >> Address Book > Site configuration: Telephone Integration) since a long time.
+> Supported via an URL (Administration >> Applications >> Address Book > Site configuration: Telephone Integration) since a long time.
+
 You can either set an URL (and optional popup size) provided by your phone system or one supported by your browser eg. a ```tel://%1``` URL, which are used for each phone number it shown in EGroupware.
 
 EPL: adds support via the REST APIs of various telephone systems, see Incoming CTI.
@@ -24,6 +25,8 @@ Placetel integration is the most complete one available for EGroupware including
 Please [call EGroupware GmbH](https://www.egroupware.org/en/contact) for a demonstration and a Placetel test account.
 
 > Placetel integration happens between the EGroupware server or cloud and the Placetel cloud, no need for any configuration on the users workstation. Plus a single support point for EGroupware and your Placetel phone system :)
+
+To configure the integration you need the credentials of your Placetel (test-)account, then log into EGroupware with an administrative account and go to Administration >> Applications >> EPL-Feature: CTI / Computer Telephone Integration. We're happy to provide you with a Placetel test-account and guide you through the process.
 
 ### EPL & Asterisk: automatic CRM view, call history and calendar integration via Asterisk REST API
 
