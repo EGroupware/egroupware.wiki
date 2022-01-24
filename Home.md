@@ -28,6 +28,8 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 * [[IMAP Push Notifications]] for Dovecot 2.2+
 
+### [CTI / Computer Telephone Integration](https://github.com/EGroupware/egroupware/wiki/CTI---Computer-Telephone-Integration)
+
 ### [OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)
 
 ### [[Collabora Integration]]
