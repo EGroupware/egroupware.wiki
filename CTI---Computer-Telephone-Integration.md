@@ -1,6 +1,6 @@
 # CTI - Computer Telephony Integration
 
-> For a more detailed and less technical description see our website: https://www.egroupware.org/en/cti-telefon-integration
+> [For a more detailed and less technical description see our website](https://www.egroupware.org/en/cti-telefon-integration)
 
 ## Outgoing: Click2dail
 
