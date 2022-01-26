@@ -40,19 +40,6 @@
 
 **[Using SmallPART with a LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)**
 
-**[19.1 Installation & Update](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)**
-* [General information](https://github.com/EGroupware/egroupware/wiki/19.1--Installation-using-egroupware-docker-RPM-DEB-package)
-* [Release notes and distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/19.1-Release-notes-and-distribution-specific-instructions)
-
-**[17.1 Installation](https://github.com/EGroupware/egroupware/wiki/Installation)**
-* [Ubuntu Installation](https://github.com/EGroupware/egroupware/wiki/Installation)
-* [[Debian Installation]]
-* [[CentOS/RedHat Installation]]
-* [[openSUSE/SLEs Installation]]
-* [[Basic PHP and MySQL Adjustments]]
-* [[Update Existing Installation]]
-* [[Backup Existing Installation]]
-
 **Development**
 * [[JavaScript in EGroupware apps]]
 * [Docker EGroupware development environment](https://github.com/EGroupware/egroupware/tree/master/doc/docker/development)
