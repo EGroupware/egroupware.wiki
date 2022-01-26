@@ -1,8 +1,8 @@
-# CTI - Computer Telephony Integration
+# CTI - Computer Telephone Integration
 
 > [For a more detailed and less technical description see our website](https://www.egroupware.org/en/cti-telefon-integration)
 
-## Outgoing: Click2dail
+## Outgoing CTI: Click2dail
 
 > Supported via an URL (Administration >> Applications >> Address Book > Site configuration: Telephone Integration) since a long time.
 
