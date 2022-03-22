@@ -1,7 +1,5 @@
 ## Instructions how to build a new maintenance release
 
-> Our [packaging script](https://github.com/EGroupware/egroupware/blob/master/doc/rpm-build/checkout-build-archives.php) currently requires **composer in version 1.x, because Horde still uses a PEAR repo! (```composer self-update --1``` get's you back, in case you updated to version 2.x)
-
 > Commit and merge the changes from our translation server!
  
 You need a clean 21.1 checkout without any uncommited or unpushed changes!
