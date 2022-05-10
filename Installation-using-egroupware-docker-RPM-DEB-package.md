@@ -27,14 +27,14 @@ Since 20.1 EGroupware contains an additional push-server container and runs - fo
 ## Installation or update
 
 You first need to create a repository file for your Linux distribution and version and import the key for it.
-I'll show it here in details for Ubuntu 20.04, for other distributions use [the above link](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions). This is NOT necessary if you update, unless you use EPL before 19.1, which used a different repo.
+I'll show it here in details for Ubuntu 22.04, for other distributions use [the above link](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions). This is NOT necessary if you update, unless you use EPL before 19.1, which used a different repo.
 ```
-echo 'deb http://download.opensuse.org/repositories/server:/eGroupWare/xUbuntu_20.04/ /' | sudo tee /etc/apt/sources.list.d/server:eGroupWare.list
+echo 'deb http://download.opensuse.org/repositories/server:/eGroupWare/xUbuntu_22.04/ /' | sudo tee /etc/apt/sources.list.d/server:eGroupWare.list
 sudo apt install gnupg # required, but not installed by apt-key add in Debian 10/11
-wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_20.04/Release.key -O - | sudo apt-key add -
+wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_22.04/Release.key -O - | sudo apt-key add - | sudo tee /etc/apt/trusted.gpg.d/server:eGroupWare.asc
 sudo apt update
 ```
-(replace ```20.04``` with ```18.04``` or ```16.04```, or ```xUbuntu_20.04``` with ```Debian_10``` or ```Debian_11```)
+(replace ```22.04``` with ```20.04```, ```18.04``` or ```16.04```, or ```xUbuntu_20.04``` with ```Debian_10``` or ```Debian_11```)
 
 > We have now also a 20.1 Univention App available in their TestAppCenter, which [need to be enabled](https://docs.software-univention.de/app-provider.html#testing:test-app-center) before you get the 20.1 versions offered for updating as usual.
 
@@ -75,7 +75,7 @@ It will ask your EPL repo credentials, add them and the EPL image to your docker
 * **egroupware-logs.sh** tail EGroupware's error-log
 * EGroupware files will be store (as usual) in /var/lib/egroupware on the host
 * it will start the following container:
-1. **egroupware** Ubuntu 20.04 based container with PHP 7.3 FPM and the EGroupware sources
+1. **egroupware** Ubuntu 20.04 based container with PHP 7.4 FPM and the EGroupware sources
 1. **egroupware-push** PHP Swoole 7.4 endpoint of all websocket connections
 1. **egroupware-nginx** Alpine based container with internal Nginx server
 1. **egroupware-watchtower** automatic updating all containers to new version, if available, at 4am daily
