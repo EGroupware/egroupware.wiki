@@ -18,7 +18,7 @@ and rebuild the egroupware container with:
 docker-compose up -d
 ```
 
-## Number of processes PHP FPM starts/keeps to server incoming requests
+## Number of processes PHP FPM starts/keeps to serve incoming requests
 
 > If you regularly see the following message in the log of your egroupware container (```docker logs -f egroupware```):
 ```
