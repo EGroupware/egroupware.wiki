@@ -40,7 +40,7 @@
 
 **[Using SmallPART with a LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)**
 
-**[Synchronisation between Untis / Webuntis and EGroupware](https://github.com/EGroupware/untissync/edit/master/README.md)**
+**[Synchronisation between Untis / Webuntis and EGroupware](https://github.com/EGroupware/untissync)**
 
 **Development**
 * [[JavaScript in EGroupware apps]]
