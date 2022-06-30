@@ -27,6 +27,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 * [[IMAP Push Notifications]] for Dovecot 2.2+
+* [[Using EGroupware Mail server with ActiveDirectory]]
 
 ### [CTI / Computer Telephone Integration](https://github.com/EGroupware/egroupware/wiki/CTI---Computer-Telephone-Integration)
 
