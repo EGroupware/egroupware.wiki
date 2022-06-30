@@ -25,6 +25,7 @@
 
 **[EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)**
 * [[IMAP Push Notifications]] for Dovecot 2.2+
+* [[Using EGroupware Mail server with ActiveDirectory]]
 
 **[CTI / Computer Telephone Integration](https://github.com/EGroupware/egroupware/wiki/CTI---Computer-Telephone-Integration)**
 
