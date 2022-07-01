@@ -12,7 +12,7 @@ do
 done
 docker restart egroupware
 ```
-* Create in ADS a user with name `dovecot` with a passwort, to be used as Doveadm master-user
+* Create in ADS a user with name `dovecot` with a password, to be used as Dovecot master-user
 
 #### Following steps are only necessary if you use users, groups and memberships from ADS, not if you just authenticate with it
 * Login into Setup (https://example.org/egroupware/setup/) using admin and PW from /var/lib/egroupware/egroupware-docker-install.log
