@@ -24,6 +24,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [[Tuning EGroupware for higher number of users]] (more then 100-200 concurrent!)
 * [[Docker-compose installation]]: Linux, Windows, Mac, Synology, QNAP
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
+* [[Running own apps in standard Docker installation]] or the old deprecated ones (Wiki, KnowledgeBase, ...)
 
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 * [[IMAP Push Notifications]] for Dovecot 2.2+
