@@ -30,6 +30,7 @@
 **[CTI / Computer Telephone Integration](https://github.com/EGroupware/egroupware/wiki/CTI---Computer-Telephone-Integration)**
 
 **[OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)**
+
 **[SAML-SSO](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
 **[[Collabora Integration]]**
