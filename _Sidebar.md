@@ -31,7 +31,7 @@
 
 **[OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)**
 
-**[SAML via SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
+**[SAML SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
 **[[Collabora Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
