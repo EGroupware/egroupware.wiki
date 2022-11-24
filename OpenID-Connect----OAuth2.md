@@ -24,6 +24,7 @@ This page describes how to authenticate and (optionally) integrate other applica
 * [[Rocket.Chat]]
 * [[Moodle]]
 * [[Wordpress]]
+* [[Piwigo-Gallery]]
 
 ### Troubleshooting
 * Enable request log under: Admin > Applications > OpenID / OAuth2 server > Request log
