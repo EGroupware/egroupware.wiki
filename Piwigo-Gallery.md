@@ -4,6 +4,7 @@
 * OpenID Connect is a Piwigo plugin which allows single sign-on logins using the OpenID Connect protocol. The protocol utilizes both the OpenID Connect Core and the OpenID Connect Discovery specifications.
 
 1. Piwigo Gallery displayed and administrated in EGroupware
+
 ![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo.jpg)
 
 ![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo_admin1.jpg)
@@ -18,7 +19,7 @@
 
 3. Configure OpenID plugin in Piwigo Gallery
 
-![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo_openid_config1.jpg^)
+![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo_openid_config1.jpg)
 
-![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo_openid_config2.jpg^)
+![](https://github.com/EGroupware/egroupware/wiki/pics/egw_piwigo_openid_config2.jpg)
 
