@@ -6,6 +6,12 @@
 
 2. Configure FluentFormsPro Plugin
 
+![](https://github.com/EGroupware/egroupware/wiki/FluentFormsPro.jpg)
+
 3. Configure Webhook
 
+![](https://github.com/EGroupware/egroupware/wiki/FluentConfigureWebhook.jpg)
+
 4. Display the Contactform in the Website
+
+![](https://github.com/EGroupware/egroupware/wiki/FluentContactForm.jpg)
