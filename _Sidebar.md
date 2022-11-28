@@ -33,6 +33,9 @@
 
 **[SAML SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
+**[EGroupware REST-API](https://github.com/EGroupware/egroupware/tree/master/doc/REST-CalDAV-CardDAV#rest-api-using-egroupware-caldavcarddav-server-with-json)
+* [Wordpress Contact form via REST-API](https://github.com/EGroupware/egroupware/wiki/EGroupware-REST-API-for-Contactform-in-Wordpress)
+
 **[[Collabora Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
 * [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
