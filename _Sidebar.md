@@ -30,10 +30,10 @@
 **[CTI / Computer Telephone Integration](https://github.com/EGroupware/egroupware/wiki/CTI---Computer-Telephone-Integration)**
 
 **[OpenID Connect / OAuth2](https://github.com/EGroupware/egroupware/wiki/OpenID-Connect----OAuth2)**
-*[Rocket.Chat](https://github.com/EGroupware/egroupware/wiki/Rocket.Chat)
-*[Moodle](https://github.com/EGroupware/egroupware/wiki/Moodle)
-*[Wordpress](https://github.com/EGroupware/egroupware/wiki/Wordpress)
-*[Piwigo-Gallery](https://github.com/EGroupware/egroupware/wiki/Piwigo-Gallery)
+* [Rocket.Chat](https://github.com/EGroupware/egroupware/wiki/Rocket.Chat)
+* [Moodle](https://github.com/EGroupware/egroupware/wiki/Moodle)
+* [Wordpress](https://github.com/EGroupware/egroupware/wiki/Wordpress)
+* [Piwigo-Gallery](https://github.com/EGroupware/egroupware/wiki/Piwigo-Gallery)
 
 **[SAML SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
