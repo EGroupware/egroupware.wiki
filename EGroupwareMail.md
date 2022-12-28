@@ -96,7 +96,7 @@ mail.example.org user@domain:secret
 docker exec -it egroupware-smtp postfix reload
 ```
 ##### 6. for anti-spam and anti-virus we recommend to use an external service:
-* SpamTitan services hosted by EGroupware GmbH
+* [SpamTitan services hosted by EGroupware GmbH](https://www.egroupware.org/de/preise#spamtitan)
 * some firewall products also offer spam- and virus-protection for mail
 * or a local [Proxmox Mail Gateway](https://proxmox.com/en/proxmox-mail-gateway)
 
