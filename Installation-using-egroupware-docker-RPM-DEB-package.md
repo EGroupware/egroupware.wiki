@@ -2,7 +2,7 @@
 
 #### Please note:
 * [Distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/Distribution-specific-instructions)
-* Article in our forum / [help.egroupware.org EGroupware 23.1 Release Notes](https://help.egroupware.org/t/egroupware-23-1-release-notes/77411)
+* Article in our forum / [help.egroupware.org EGroupware 23.1 Extended Release Notes](https://help.egroupware.org/t/egroupware-23-1-release-notes/77411)
 
 ## General
 The installation is based on **Docker**, even for the DEB or RPM packages.
