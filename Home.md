@@ -18,7 +18,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 
 * [General information](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package)
 * [Distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/Distribution-specific-instructions)
-* [Release Notes 21.1](https://help.egroupware.org/t/egroupware-21-1-release-notes/75921)
+* [Release Notes 23.1](https://help.egroupware.org/t/egroupware-23-1-release-notes/77411), [21.1](https://help.egroupware.org/t/egroupware-21-1-release-notes/75921)
 * [New features, preferences or other important things (since release) of EGroupware 21.1](https://help.egroupware.org/t/new-features-preferences-or-other-important-things-since-release-of-egroupware-21-1/75915)
 * [[Update recommendations and troubleshooting]]
 * [[Tuning EGroupware for higher number of users]] (more then 100-200 concurrent!)
