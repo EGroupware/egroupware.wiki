@@ -39,7 +39,7 @@ sudo apt update
 ```
 (replace ```22.04``` with ```20.04```, ```18.04``` or ```16.04```, or ```xUbuntu_20.04``` with ```Debian_10``` or ```Debian_11```)
 
-> We will have EGroupware 23.1 available in the Univention AppCenter soon.
+> EGroupware 23.1 is also available in the Univention [App Center](https://www.univention.de/produkte/app-katalog/egroupware/).
 
 ### To upgrade in place from 21.1 or earlier
 ```
