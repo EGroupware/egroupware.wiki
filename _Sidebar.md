@@ -46,7 +46,7 @@
 
 **[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)**
 
-**[[Rocketchat Integration]]**
+**[[Rocket.Chat Integration]]**
 
 **[Using SmallPART with a LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)**
 
