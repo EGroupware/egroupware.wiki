@@ -1,6 +1,6 @@
-> [Wiki](Home) ▸ **Rocketchat Integration**
+> [Wiki](Home) ▸ **Rocket.Chat Integration**
 
-Rocketchat Integration
+Rocket.Chat Integration
 =======
 ## Installation
 Rocket.Chat needs to be installed and configured. 
