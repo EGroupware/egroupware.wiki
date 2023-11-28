@@ -48,7 +48,7 @@ The following steps show the configuration process in detail.
 | [(8) File Upload](#File-Upload)- Change Storage type to FileSystem and configure the system Path 
 
 The **setup wizard** can be reached via the address of your Rocket.Chat. So for example:
-`https://domain.tld/rocketchat/`
+`https://domain.tld/home/`
 
 Or more simply click on the link icon in Admin/Applications/Rocket.Chat/Site Configuration.
 
