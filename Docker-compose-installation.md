@@ -1,5 +1,7 @@
 ## Docker-compose installation: Linux, Windows, Mac, Synology, QNAP
 
+> This is NOT the [recommended installation method for supported Linux systems](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package) like Debian, Ubuntu, SuSE or RHEL!
+
 EGroupware can be installed directly using Docker-compose, without the use of Linux DEB/RPM packages
 https://github.com/EGroupware/egroupware/tree/master/doc/docker#running-egroupware-in-docker
 
