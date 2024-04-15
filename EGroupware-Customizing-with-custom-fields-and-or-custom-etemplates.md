@@ -22,6 +22,7 @@ Please be aware that a custom font used in email is not included in the sent mai
 * Admin can configure which fields should be displayed for registration of new users, messages and several other options, see screenshot above
 * Admin can configure what is displayed in the login box e.g. only lost password link or also registration
 * If Admin want to customize more detailed the registration form, this can be done with a custom etemplate "registration_form.xet"
+![Registration with a custom etemplate including headerimage and font](https://www.egroupware.org/wp-content/uploads/registrierung.png)
 
 **4. Change login screen message** e.g. to add infos or imprint to the login page
 * Go to Admin-> Change login screen message
@@ -29,6 +30,45 @@ Please be aware that a custom font used in email is not included in the sent mai
 * The text editor allows to add text, set color in html or change the font (including EGroupware fonts). Additionally Admin can specify css to e.g. position imprint or address top left/right. Or hide EGroupware icons of login box or on the bottom of the page.
 ![Admin - Change login screen message](https://www.egroupware.org/wp-content/uploads/login-screen-message.png)
 
+## Custom translations
+* Admin -> custom translation
+* Admin needs to add the english phrase and a translation for it. The custom translation is used in all languages and has the highest priority 
+* It can be used to translate an app e.g. Infolog into "Task management" (or "meine Bewerbungen") or a specific phrase e.g. "private" to "confidential" or "startdate" to "Eingangsdatum"
+![Admin - Custom translation](https://www.egroupware.org/wp-content/uploads/custom-translation.png)
+
 ## Custom fields
+**1. General**
+* EGroupware has lots of different custom field types like "text", "select box", "link to adressbook, Infolog, project" ...
+![Admin - Application - Address book -custom fields](https://www.egroupware.org/wp-content/uploads/custom-fields.png)
+* If app supports types (e.g. infolog, tracker, adressbook), admin can select for which type the custom field should show up, by selecting the types or empty for all.
+* If "Required" is set, entry of that type can't be saved, when the field is not set!
+* If Admin specify attribute "Private", the custom field is only displayed to this users or groups!
+After changing permissions you need to clear cache (Admin -> clear cache" as permissions are cached! 
+* Order can be changed by inserting a number between 2 customfields
+* **NEW**: Admin can specify a tab name for each custom field, the tabs are generated automatically in the order of the first appearance. By default all custom field tabs are showing up before history tab, but it can be changed in eTemplate by attribute cfPrepend.
+* Custom field name can't be changed as the name is used in the database! But Admin can change the label which is displayed to the users. We recommend to avoid space and umlaute in the custom field name. While it can be used easily in the custom field label!
+**2. Details of custom fields and options**
+* Custom fields of type label or header are spanning all columns, while "regular custom fields" are displaying in 2 columns with label and value. If custom fields are having long labels and you want to change the width of the label column, this can be done by css in the etemplate using "styles" e.g. 
+`<styles>`
+   `table.et2_customfield_list tr td:first-child {`
+   `width: 30%;`
+   `overflow-x:hidden;`
+   `text-overflow:ellipsis;`
+   `}`
+`</styles>`
+* Custom fields of type "selectbox" (or Radio button) can specify the values in options e.g.
+`=select one
+english=english | Englisch
+french=french | Französich
+german=german | Deutsch`
+The part before "=" specifies the value stored in the database, while the label behind "=" is what gets displayed to the user.
+We recommend to avoid space and umlaute for the value and don't change it. Label can be adapted at any time as well as adding new values to the select box options.
+* Admin can specify multiple rows (for text fields or select boxes),to get a textbox with X rows or a multi-selection. 
+With option "maxlength=2000" the allowed text length can be specified, so user can't add more characters.
+* "Select entry - Filemanager" allows to select files from local or filemanager. If you specify a directory in the name e.g. "invoice/" user can upload multiple files, while if just a name is given e.g. "Teamfoto" the single image get uploaded and renamed accordingly. There can be several options specified like mime-type, accepted formats. max_file_size or options to hide Filemanager selection - see example below left side.
+* "Serial number" can be used to generate automatically a number starting from option "last" and optional using a filter criteria like "info_status=archived" or "invoiced", which sets the number only, when that status is set. See example below right side.
+![Admin - custom fields - left: upload - right: serial number](https://www.egroupware.org/wp-content/uploads/custom-upload-serial-number.png)
+
+
 
 ## Custom eTemplates
