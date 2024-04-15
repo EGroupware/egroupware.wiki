@@ -26,11 +26,11 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 * [[Running own apps in standard Docker installation]] or the old deprecated ones (Wiki, KnowledgeBase, ...)
 
-### [Customizing EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing%3A-General-options%2C-custom-fields-and-custom-etemplates)
-* Customize login page, logos, fonts, login box (e.g. remove "remember me" or add language selector), configure registration or change login screen message
-* Custom translations
-* Custom fields (1. General, 2. Details of custom fields and options)
-* Custom etemplates
+### [[Customizing EGroupware]]
+* [Customize login page, logo, fonts, login box ...](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing%3A-General-options%2C-custom-fields-and-custom-etemplates#Customize-general)
+* [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing%3A-General-options%2C-custom-fields-and-custom-etemplates#Custom-translations)
+* [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing%3A-General-options%2C-custom-fields-and-custom-etemplates#Custom-fields)
+* [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing%3A-General-options%2C-custom-fields-and-custom-etemplates#Custom-etemplate)
 
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 * [[IMAP Push Notifications]] for Dovecot 2.2+
