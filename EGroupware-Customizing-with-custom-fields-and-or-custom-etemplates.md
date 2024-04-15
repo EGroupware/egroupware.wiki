@@ -49,12 +49,12 @@ After changing permissions you need to clear cache (Admin -> clear cache" as per
 * Custom field name can't be changed as the name is used in the database! But Admin can change the label which is displayed to the users. We recommend to avoid space and umlaute in the custom field name. While it can be used easily in the custom field label!
 **2. Details of custom fields and options**
 * Custom fields of type label or header are spanning all columns, while "regular custom fields" are displaying in 2 columns with label and value. If custom fields are having long labels and you want to change the width of the label column, this can be done by css in the etemplate using "styles" e.g. 
-`<styles>`
-   `table.et2_customfield_list tr td:first-child {`
-   `width: 30%;`
-   `overflow-x:hidden;`
-   `text-overflow:ellipsis;`
-   `}`
+`<styles>
+   table.et2_customfield_list tr td:first-child {
+   width: 30%;
+   overflow-x:hidden;
+   text-overflow:ellipsis;
+   }`
 `</styles>`
 * Custom fields of type "selectbox" (or Radio button) can specify the values in options e.g.
 `=select one
