@@ -2,11 +2,11 @@
 ## Customize login page, logos, fonts
 **1. Upload Logs, favicon, Background image and fonts for EGroupware**
 * Go to Admin -> App configuration -> tab Appearance
-* you can upload a logo, which is used for login page and in EGroupware Header or two different ones e.g. different background color or format, in general its possible to use SVG, JPG or PNG - recommendation is SVG!
-* you can upload one or several back ground images for the login page, they are used by chance on any reload of the page.
-* you can also Add some titles and links e.g. to your website
+* Admin can upload a logo, which is used for login page and in EGroupware Header or two different ones e.g. different background color or format, in general its possible to use SVG, JPG or PNG - recommendation is SVG!
+* Admin can upload one or several back ground images for the login page, they are used by chance on any reload of the page.
+* Admin can also add some titles and links e.g. to your website
 ![Admin - App configuration - Appearance](https://www.egroupware.org/wp-content/uploads/App-configuration.png)
-* **NEW**: you can upload 2 different fonts, called "EGroupware" and "EGroupware Bold", EGroupware is used instead of the default font in whole EGroupware. EGroupware and EGroupware Bold are also available in the Text editor (at the bottom of all fonts). 
+* **NEW**: Admin can upload 2 different fonts, called "EGroupware" and "EGroupware Bold", EGroupware is used instead of the default font in whole EGroupware. EGroupware and EGroupware Bold are also available in the Text editor (at the bottom of all fonts). 
 Please be aware that a custom font used in email is not included in the sent mail and therefore the display can be different for the recipient!
 ![Upload max two fonts for EGroupware](https://www.egroupware.org/wp-content/uploads/App-configuration-upload-fonts.png)
 
@@ -21,12 +21,12 @@ Please be aware that a custom font used in email is not included in the sent mai
 ![Admin - Applications - Registration - App configuration](https://www.egroupware.org/wp-content/uploads/registration.png)
 * Admin can configure which fields should be displayed for registration of new users, messages and several other options, see screenshot above
 * Admin can configure what is displayed in the login box e.g. only lost password link or also registration
-* if you want to customize more detailed the registration form, this can be done with a custom etemplate "registration_form.xet"
+* If Admin want to customize more detailed the registration form, this can be done with a custom etemplate "registration_form.xet"
 
 **4. Change login screen message** e.g. to add infos or imprint to the login page
 * Go to Admin-> Change login screen message
-* There are 2 options for "login screen" and "home screen" and you can choose or set language (english is the default and will be used, if there is no specific language set)
-* The text editor allows to add text, set color in html or change the font (including EGroupware fonts) additionally Admin can specify css to e.g. position imprint or address top left/right. Or hide EGroupware icons in the login box or on the bottom of the page.
+* There are 2 options for "login screen" and "home screen" and Admin can choose or set it per language (english is the default and will be used, if there is no specific language set)
+* The text editor allows to add text, set color in html or change the font (including EGroupware fonts). Additionally Admin can specify css to e.g. position imprint or address top left/right. Or hide EGroupware icons of login box or on the bottom of the page.
 ![Admin - Change login screen message](https://www.egroupware.org/wp-content/uploads/login-screen-message.png)
 
 ## Custom fields
