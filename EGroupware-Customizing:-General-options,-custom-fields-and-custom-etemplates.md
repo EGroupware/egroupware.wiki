@@ -45,8 +45,10 @@ Please be aware that a custom font used in email is not included in the sent mai
 * If Admin specify attribute "Private", the custom field is only displayed to this users or groups!
 After changing permissions you need to clear cache (Admin -> clear cache" as permissions are cached! 
 * Order can be changed by inserting a number between 2 customfields
-* **NEW**: Admin can specify a tab name for each custom field, the tabs are generated automatically in the order of the first appearance. By default all custom field tabs are showing up before history tab, but it can be changed in eTemplate by attribute cfPrepend.
 * Custom field name can't be changed as the name is used in the database! But Admin can change the label which is displayed to the users. We recommend to avoid space and umlaute in the custom field name. While it can be used easily in the custom field label!
+* **NEW**: Admin can specify a tab name for each custom field, the tabs are generated automatically in the order of the first appearance. By default all custom field tabs are showing up before history tab, but it can be changed in eTemplate by attribute cfPrepend. See also examples below using a lot of custom fields in different tabs.
+![Custom Adressbook etemplate with automatic custom tabs](https://www.egroupware.org/wp-content/uploads/Bewerberdaten.png)
+![Custom Infolog etemplate with automatic customs tabs and buttons](https://www.egroupware.org/wp-content/uploads/Bewerbung.png)
 **2. Details of custom fields and options**
 * Custom fields of type label or header are spanning all columns, while "regular custom fields" are displaying in 2 columns with label and value. If custom fields are having long labels and you want to change the width of the label column, this can be done by css in the etemplate using "styles" e.g. 
 `<styles>`
@@ -56,11 +58,11 @@ After changing permissions you need to clear cache (Admin -> clear cache" as per
    `text-overflow:ellipsis;`
    `}`
 `</styles>`
-* Custom fields of type "selectbox" (or Radio button) can specify the values in options e.g.
-`=select one
-english=english | Englisch
-french=french | Französich
-german=german | Deutsch`
+* Custom fields of type "selectbox" (or Radio button) can specify the values in options (splitted by new line) e.g.
+`=select one'
+'english=english | Englisch'
+'french=french | Französich'
+'german=german | Deutsch`
 The part before "=" specifies the value stored in the database, while the label behind "=" is what gets displayed to the user.
 We recommend to avoid space and umlaute for the value and don't change it. Label can be adapted at any time as well as adding new values to the select box options.
 * Admin can specify multiple rows (for text fields or select boxes),to get a textbox with X rows or a multi-selection. 
