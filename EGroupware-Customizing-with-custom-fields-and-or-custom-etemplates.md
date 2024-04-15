@@ -1,7 +1,7 @@
 # EGroupware Customizing with custom fields and/or custom etemplates
 ## Customize login page, logos, fonts
 **1. Upload Logs, favicon, Background image and fonts for EGroupware**
-Go to Admin -> App configuration -> tab Appearance
+* Go to Admin -> App configuration -> tab Appearance
 * you can upload a logo, which is used for login page and in EGroupware Header or two different ones e.g. different background color or format, in general its possible to use SVG, JPG or PNG - recommendation is SVG!
 * you can upload one or several back ground images for the login page, they are used by chance on any reload of the page.
 * you can also Add some titles and links e.g. to your website
