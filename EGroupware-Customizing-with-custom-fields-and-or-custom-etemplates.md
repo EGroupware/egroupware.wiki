@@ -10,7 +10,7 @@
 Please be aware that a custom font used in email is not included in the sent mail and therefore the display can be different for the recipient!
 ![Upload max two fonts for EGroupware](https://www.egroupware.org/wp-content/uploads/App-configuration-upload-fonts.png)
 
-**2. Adapt login box e.g. remove "remember me" or Add/remove language selector**
+**2. Adapt login box e.g. remove "remember me" or add/remove language selector**
 * Go to Admin -> App configuration -> tab Security: 2-Factor Authentication and remember me token
 ![configure 2FA & Remember me token ](https://www.egroupware.org/wp-content/uploads/disable-remember-me.png)
 * Go to Admin -> App configuration -> tab General: Show language select box on login page?
