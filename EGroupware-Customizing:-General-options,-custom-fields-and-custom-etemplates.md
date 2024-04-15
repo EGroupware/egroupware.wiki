@@ -46,7 +46,7 @@ Please be aware that a custom font used in email is not included in the sent mai
 After changing permissions you need to clear cache (Admin -> clear cache" as permissions are cached! 
 * Order can be changed by inserting a number between 2 customfields
 * Custom field name can't be changed as the name is used in the database! But Admin can change the label which is displayed to the users. We recommend to avoid space and umlaute in the custom field name. While it can be used easily in the custom field label!
-* **NEW**: Admin can specify a tab name for each custom field, the tabs are generated automatically in the order of the first appearance. By default all custom field tabs are showing up before history tab, but it can be changed in eTemplate by attribute cfPrepend. See also examples below using a lot of custom fields in different tabs.
+* **NEW**: Admin can specify a tab name for each custom field, the tabs are generated automatically in the order of the first appearance. By default all custom field tabs are showing up before history tab, but it can be changed in eTemplate by attribute cfPrepend. **See also examples below from Adress book using custom fields in different tabs**
 ![Custom Adressbook etemplate with automatic custom tabs](https://www.egroupware.org/wp-content/uploads/Bewerberdaten.png)
 **2. Example from infolog with lots of custom fields in several tabs and a custom etemplate with some custom buttons and logic**
 ![Custom Infolog etemplate with automatic customs tabs and buttons](https://www.egroupware.org/wp-content/uploads/Bewerbung.png)
