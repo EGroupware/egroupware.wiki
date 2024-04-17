@@ -73,6 +73,11 @@ With option "maxlength=2000" the allowed text length can be specified, so user c
 * "Serial number" can be used to generate automatically a number starting from option "last" and optional using a filter criteria like "info_status=archived" or "invoiced", which sets the number only, when that status is set. See example below right side.
 ![Admin - custom fields - left: upload - right: serial number](https://www.egroupware.org/wp-content/uploads/custom-upload-serial-number.png)
 
-
-
 ## Custom-eTemplates
+* This is NOT meant as a full introduction or manual for eTemplate usage, its just a rough overview especially about modification with customfields
+* IN EGroupware EPL version Admin can mount eTemplates-Directory into filemanager in Admin -> Applications -> Filemanager -> VFS mounts and versioning by simply clicking on the button:
+![Admin - Applications - Filemanager - VFS mounts and versioning](https://www.egroupware.org/wp-content/uploads/Mount-etemplates.png)
+* In filemanager there is now directly the directory "/etemplates" with subdirectories of the applications e.g. "addressbook" or "infolog". In the app-directory is another subdirectory called "templates"  with two other subs "default" and "mobile". 
+* If you check for example /etemplates/addressbook/templates/default you see files like "edit.xet", "display.xet" and "index.xet". "display.xet" is used in CRM-view, so if you want to show there additional information of an organisation e.g. a custmer-number this can be added there. "index.xet" is used for the addressbook contact list and can be adapted, if you e.g. want to display custom fields in separat columns. If you modify "edit-xet" this will be used for the editing (or read only) of contacts.
+* If you have different contact or infolog types, its also possible to change "edit.xet" only for a specific type by using the same name like the type. Simple example you have an additional contact type "Organisation" and like to use there an other etemplate. You name it "edit.Organisation.xet" and upload it to filemanager. As soon as you reload EGroupware the new etemplate is used instead of the original "edit.xet" for the contact of type "Organisation". If you change "edit.xet", upload it and reload the browser its used instead for all contact types. As soon as you delete the added file and reload an other time, you get again the original files we provide. So you can easily start and customizing ...
+* **Reference for widgets** (a full documentation is planned, but not yet done!): https://etemplate.egroupware.org/
