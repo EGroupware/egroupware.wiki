@@ -1,4 +1,4 @@
-# EGroupware Customizing with custom fields and/or custom etemplates
+# EGroupware Customizing in general, custom translations, custom fields and/or custom etemplates
 ## Customize-general
 **1. Upload Logs, favicon, Background image and fonts for EGroupware**
 * Go to Admin -> App configuration -> tab Appearance
