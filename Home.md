@@ -26,11 +26,11 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [Configure IMAP server to notify EGroupware about newly arriving mails](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 * [[Running own apps in standard Docker installation]] or the old deprecated ones (Wiki, KnowledgeBase, ...)
 
-### [Customizing EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing:-General-options,-custom-fields-and-custom-etemplates)
-* [Customize login page, logo, fonts, login box ...](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing:-General-options,-custom-fields-and-custom-etemplates#Customize-general)
-* [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing:-General-options,-custom-fields-and-custom-etemplates#Custom-translations)
-* [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing:-General-options,-custom-fields-and-custom-etemplates#Custom-fields)
-* [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing:-General-options,-custom-fields-and-custom-etemplates#Custom-etemplate)
+### [Customizing EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing)
+* [Customize login page, logo, fonts, login box ...](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-general)
+* [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-translations)
+* [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-fields)
+* [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-etemplate)
 
 ### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
 * [[IMAP Push Notifications]] for Dovecot 2.2+
