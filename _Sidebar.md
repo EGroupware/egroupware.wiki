@@ -24,7 +24,7 @@
 * [Configure IMAP push](https://github.com/EGroupware/egroupware/wiki/IMAP-Push-Notifications)
 
 **[Customizing EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing)**
-* [Customize login page, logo, fonts, login box ...](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-general)
+* [Customize login page, logo, fonts, login box](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-general)
 * [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-translations)
 * [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-fields)
 * [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-etemplate)
