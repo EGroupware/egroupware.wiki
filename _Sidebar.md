@@ -27,7 +27,7 @@
 * [Customize login page, logo, fonts, login box](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-general)
 * [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-translations)
 * [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-fields)
-* [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-eTemplate)
+* [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-etemplate)
 
 
 **[EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)**
