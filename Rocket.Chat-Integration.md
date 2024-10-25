@@ -3,6 +3,13 @@
 Rocket.Chat Integration
 =======
 ## Installation
+
+> :warning:  Rocket.Chat uses MongoDB as its database. This database requires AVX/AVX2 CPU support.
+This should be ensured *before* installation. If necessary, a suitable CPU type must be set in the virtualization.
+You can test for AVX/AVX2 CPU support, for example, with:
+`grep avx /proc/cpuinfo`
+:warning: 
+
 Rocket.Chat needs to be installed and configured. 
 
 > For it's configuration it is necessary to know under which domain name EGroupware and Rocket.Chat are running. 
