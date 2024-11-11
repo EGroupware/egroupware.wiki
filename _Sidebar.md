@@ -50,7 +50,7 @@
 **[[Collabora Integration]]**
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
 * [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
-* [Adding further fonts](https://sdk.collaboraonline.com/docs/installation/Configuration.html#enable-download-and-availability-of-more-fonts-by-pointing-to-a-font-configuration-file)
+* [Adding further fonts](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#adding-further-fonts)
 
 **[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)**
 
