@@ -102,7 +102,7 @@ Collabora Docker container needs to be restarted.
     ]
 }
 ```
-4. check the JSON syntax, e.g. with `jq`: `jq /var/www/html/fonts/fonts.json`
+4. check the JSON syntax, e.g. with `jq`: `jq < /var/www/html/fonts/fonts.json`
 5. edit your `/var/lib/egroupware/default/loolwsd/coolwsd.xml` and add the following e.g. before the closing `</config>`:
 ```
     <remote_font_config>
