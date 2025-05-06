@@ -93,7 +93,7 @@ git commit -m 'changes for 23.1.<YYYYmmdd>'
 After testing EPL-Archives need to be rsync-ed to download.egroupware.org
 ```
 cd ~/download/archives
-rsync -rv egroupware-23.1 download.egroupware.org:/var/www/html/stylite-epl/
+rsync -rv egroupware-23.1 backup-mu.egroupware.org:/poolB/download/html/stylite-epl/
 ```
 
 # Univention packages for 23.1
