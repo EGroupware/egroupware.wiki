@@ -30,7 +30,7 @@ Since 20.1 EGroupware contains an additional push-server container and runs - fo
 ## Installation or update
 
 You first need to create a repository file for your Linux distribution and version and import the key for it.
-I'll show it here in details for Ubuntu 22.04, for other distributions use [the above link](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions). This is NOT necessary if you update, unless you use EPL before 19.1, which used a different repo.
+I'll show it here in details for Ubuntu 24.04, for other distributions use [the above link](https://github.com/EGroupware/egroupware/wiki/20.1-Release-notes-and-distribution-specific-instructions). This is NOT necessary if you update, unless you use EPL before 19.1, which used a different repo.
 ```
 echo 'deb http://download.opensuse.org/repositories/server:/eGroupWare/xUbuntu_24.04/ /' | sudo tee /etc/apt/sources.list.d/server:eGroupWare.list
 sudo apt install gnupg # required, but not installed by apt-key add in Debian 11/12
