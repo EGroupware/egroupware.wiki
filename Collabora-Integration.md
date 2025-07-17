@@ -118,41 +118,32 @@ Collabora Docker container needs to be restarted.
 ## Installation for NON-EGroupware (e.g. Nextcloud)
 
 The Collabora Online installation works via a Linux package, which then starts a Docker container via 
-...
-/etc/egroupware-collabora-key/docker-compose.yml.
 
-...
+`/etc/egroupware-collabora-key/docker-compose.yml.`
 
 In addition, a reverse proxy is set up via Nginx (default) or Apache2.
 
 First, you must set up our repository according to the following article in the wiki: 
-
-
 https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package#installation-or-update
 
 Only the repository is relevant for you, **do not install the egroupware-docker package!**
 
-Then install the package: egroupware-collabora-key
+Then install the package: `egroupware-collabora-key`
 
 Enter your support key (license key) as an additional "support_key tag" under 
-...
-/var/lib/egroupware/default/loolwsd/coolwsd.xml.
-<support_key>license_key </support_key>
-...
+
+`/var/lib/egroupware/default/loolwsd/coolwsd.xml.`
+`<support_key>license_key </support_key>`
 
 In order for Collabora to be accessible via https, ports 80 and 443 must be accessible, and the following must be executed:
-...
-apt install python3-certbot-nginx
-certbot --nginx <domain-name>
-...
+
+`apt install python3-certbot-nginx`
+`certbot --nginx <domain-name>`
 
 You must replace <domain-name> with the desired domain name, which must of course point to your server's IP via an A record.
 
 You can then use the curl command to check that everything is working correctly:
-...
-curl -i https://<domain-name>/hosting/discovery
-...
+
+`curl -i https://<domain-name>/hosting/discovery`
 
 The final step is to enter the URL https://<domain-name> in Nextcloud for Collabora and give the allowed users access to the Collabora app.
-
-
