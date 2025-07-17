@@ -131,10 +131,10 @@ Only the repository is relevant for you, **do not install the egroupware-docker 
 Then install the package: `egroupware-collabora-key`
 
 Enter your support key (license key) as an additional "support_key tag" under 
-
-`/var/lib/egroupware/default/loolwsd/coolwsd.xml`
-`<support_key>license_key </support_key>`
-
+```
+/var/lib/egroupware/default/loolwsd/coolwsd.xml
+<support_key>license_key </support_key>
+```
 In order for Collabora to be accessible via https, ports 80 and 443 must be accessible, and the following must be executed:
 ```
 apt install python3-certbot-nginx
