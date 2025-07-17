@@ -136,10 +136,10 @@ Enter your support key (license key) as an additional "support_key tag" under
 `<support_key>license_key </support_key>`
 
 In order for Collabora to be accessible via https, ports 80 and 443 must be accessible, and the following must be executed:
-
-`apt install python3-certbot-nginx`
-`certbot --nginx <domain-name>`
-
+```
+apt install python3-certbot-nginx
+certbot --nginx <domain-name>
+```
 You must replace <domain-name> with the desired domain name, which must of course point to your server's IP via an A record.
 
 You can then use the curl command to check that everything is working correctly:
