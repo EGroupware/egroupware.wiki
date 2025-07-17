@@ -51,6 +51,7 @@
 * [Installation](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation)
 * [Troubleshooting](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#troubleshooting)
 * [Adding further fonts](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#adding-further-fonts)
+* [Installation for NOn-EGroupware](https://github.com/EGroupware/egroupware/wiki/Collabora-Integration#installation-for-non-egroupware-eg-nextcloud)
 
 **[Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)**
 
