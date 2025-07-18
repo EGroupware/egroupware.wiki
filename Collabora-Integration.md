@@ -128,13 +128,30 @@ https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-dock
 
 Only the repository is relevant for you, **do not install the egroupware-docker package!**
 
-Then install the package: `egroupware-collabora-key`
+Then install the package: `apt install nginx egroupware-collabora-key`
 
-Enter your support key (license key) as an additional "support_key tag" under 
+Modify /etc/nginx/sites-enabled/default by adding the following e.g. behind `location / { ... }`
 ```
-/var/lib/egroupware/default/loolwsd/coolwsd.xml
-<support_key>license_key </support_key>
+    include /etc/nginx/app.d/egroupware*.conf
 ```
+
+Enter your support key (license key) as an additional "support_key tag" at the end of `/var/lib/egroupware/default/loolwsd/coolwsd.xml`:
+```
+    <support_key>license_key</support_key>
+```
+
+For https support you need to change the SSL settings in `/var/lib/egroupware/default/loolwsd/coolwsd.xml`:
+- enabled: false
+- termination: true
+```
+    <ssl desc="SSL settings">
+        <!-- switches from https:// + wss:// to http:// + ws:// -->
+        <enable type="bool" desc="Controls whether SSL encryption between coolwsd and the network is enabled (do not disable for production deployment). If default is false, must first be compiled with SSL support to enable." default="true">false</enable>
+        <!-- SSL off-load can be done in a proxy, if so disable SSL, and enable termination below in production -->
+        <termination desc="Connection via proxy where coolwsd acts as working via https, but actually uses http." type="bool" default="false">true</termination>
+```
+If Collabora container does not restart automatic, just use: `docker restart collabora-key`
+
 In order for Collabora to be accessible via https, ports 80 and 443 must be accessible, and the following must be executed:
 ```
 apt install python3-certbot-nginx
