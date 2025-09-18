@@ -9,6 +9,8 @@ The jsapi provides many JavaScript utilities for interacting with EGroupware.  S
 
 A common base class for application JavaScript, each app should extend as needed.  By inheriting from the base `EgwApp`, an application can easily participate in EGroupware features.  Push updates, favourites, document merge and entry sharing all have default client-side implementations and overwriting as needed can customise the behaviour.
 
+[JavaScript in EGroupware apps](https://github.com/EGroupware/egroupware/wiki/JavaScript-in-EGroupware-apps)
+
 ## Etemplate
 
 Our client-side rendering system, it is not part of the "framework".  It uses `.xet` XML files to build the UI out of widgets.
@@ -53,4 +55,9 @@ The framework also provides optional banner and footer slots where an administra
 
 # Application Framework
 
-`egw-app` wraps the application and provides the app-header, sidebox etc.
+`egw-app` wraps the application and provides the app-header, sidebox, filter drawer etc.
+
+## Layout
+## Styling
+## Features
+## Slots
