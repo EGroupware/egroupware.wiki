@@ -37,7 +37,7 @@ sudo apt install gnupg # required, but not installed by apt-key add in Debian 11
 wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_24.04/Release.key -O - | sudo tee /etc/apt/trusted.gpg.d/server:eGroupWare.asc
 sudo apt update
 ```
-(replace `24.04` with `22.04`, `20.04` or `18.04`, or `xUbuntu_22.04` with `Debian_11` or `Debian_12`)
+(replace `24.04` with `22.04`, `20.04` or `18.04`, or `xUbuntu_24.04` with `Debian_11`, `Debian_12` or `Debian_13`)
 
 > If you run an older Debian or Ubuntu release and get errors from `apt update`, you need to use `wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_20.04/Release.key -O - | sudo apt-key add -`
 
