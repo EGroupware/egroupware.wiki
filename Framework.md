@@ -160,3 +160,85 @@ The main application content goes in the default slot by omitting the slot attri
 1. right - Optional content to the right.  Use for application context details.
 1. right-header - Top of right side
 1. right-footer - bottom of right side
+
+## Filter drawer
+### Active filters
+<img width="253" height="90" alt="Screenshot from 2025-11-21 15-00-04" src="https://github.com/user-attachments/assets/68ab86a0-5e84-45b0-a521-f3e4b87e450a" />
+
+If there are any filters with non-empty values, we show that there are filters set.  If you need to customise what counts as "clear", define `getFilterInfo()` in your app.ts:
+```ts
+	/**
+	 * Since infolog always has filter2 set ("details" or "no-details"), ignore that for determining if there are filters set
+	 *
+	 */
+	getFilterInfo(filterValues, fwApp : EgwFrameworkApp)
+	{
+		delete filterValues.filter2;
+
+		// Use the EgwFrameworkApp's filterInfo() method to get the filter info
+		return fwApp.filterInfo(filterValues);
+	}
+```
+It is best to design your filters so they can be empty or have a value of "" and still be valid.
+
+
+The contents of the filter drawer can come from 3 places:
+#### Slotted content
+Using the "filter" slot allows custom content, and overrides any automatically generated filter content.  Calendar does this as calendar state spans multiple different views, not just a list of entries.  This overrides any event handling, so doing something with the filters must also be added.  `EgwApp.changeNmFilter()` is a good place to start, but by using custom slotted content you can do anything you need.
+
+Any nextmatch you load should have its `filter_template` set to an empty string to avoid conflicts.
+```xml
+<template id="myapp.filter">
+	<et2-searchbox id="search" label="Search" class="et2-label-fixed" onchange="app.myapp.changeNmFilter"></et2-searchbox>
+	<!-- Other filters -->
+</template>
+<template id="myapp.index">
+	<template template="myapp.filter" slot="filter"/>
+	<nextmatch id="nm" template="myapp.index.rows" filter_template=""/>
+</template>
+```
+
+#### Filter template
+The nextmatch widget supports a `filter_template` attribute to load a customised template.  
+
+The given template will be loaded and slotted, along with event listeners to update the nextmatch's `appliedFilters` when values change.  This allows custom contents while letting the framework deal with the events and updating the nextmatch.
+
+```xml
+<et2-template id="myapp.index.filter">
+	<et2-searchbox id="search" label="Search" class="et2-label-fixed"/>
+	<!-- Add sorting for accessibility, but hide normally -->
+	<et2-visually-hidden>
+            <et2-select id="sort[id]" label="Sorting" ariaLabel="Ordering" class="et2-label-fixed">
+                <option value="id">Id</option>
+                <option value="start">Start</option>
+                <option value="title">Title</option>
+            </et2-select>
+            <et2-button-toggle ariaLabel="Sorting" id="sort[asc]" onIcon="carret-down-fill" offIcon="carret-up-fill"/>
+        </et2-visually-hidden>
+        <et2-select id="filter" label="Filter" class="et2-label-fixed"/>
+        <et2-select id="filter2" label="Category" class="et2-label-fixed"/>
+        <et2-details summary="Column Filters" id="col_filters" open="true">
+		<!-- ... -->
+        </et2-details>
+</et2-template>
+<template id="myapp.index">
+	<nextmatch id="nm" template="myapp.index.rows" filter_template="myapp.index.filter"/>
+</template>
+```
+
+#### Automatic
+Leaving nextmatch's `filter_template` unset is the easiest.  EGroupware will automatically generate and slot filters from the row template's column headers.
+```xml
+<et2-template id="myapp.index.rows">
+	<!-- ... -->
+	<!-- Plain or sort headers are ignored for filtering -->
+	<et2-nextmatch-header id="id" label="ID"/>
+	<et2-nextmatch-sort-header id="start" label="Start date"/>
+	<!-- Most other headers can filter -->
+	<et2-nextmatch-header-filter ariaLabel="Type" id="tid" emptyLabel="All types"/>
+	<!-- ... -->
+</et2-template>
+<template id="myapp.index">
+	<nextmatch id="nm" template="myapp.index.rows"/>
+</template>
+```
