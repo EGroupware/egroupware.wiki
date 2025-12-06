@@ -1,6 +1,6 @@
 # EGroupware REST-API for Contactform in Wordpress
 * Full documentation of the REST-API see https://github.com/EGroupware/egroupware/tree/master/doc/REST-CalDAV-CardDAV#supported-request-methods-and-examples
-* EGroupware Rest-API is based on CardDAV & CalDAV (planned, not yet implemented)
+* EGroupware Rest-API is based on CardDAV & CalDAV
 
 **1. Install FluentFormsPro Plugin for Wordpress** to insert Contact data from the Website via REST-API into an EGroupware adressbook: https://wpmanageninja.com/downloads/fluentform-pro-add-on/
 
