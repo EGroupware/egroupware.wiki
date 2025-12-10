@@ -68,6 +68,7 @@
 * [[Useful Git Commands]]
 * [[How to port an app to et2]]
 * [[Code testing]]
+* [[Framework]]
 * [[Hunting memory leaks]]
 * [Translation](https://github.com/EGroupware/egroupware/wiki/Translation)
 * [[Building Release]]
