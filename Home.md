@@ -46,7 +46,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 
 ### [Guacamole integration](https://github.com/EGroupware/egroupware/wiki/Apache-Guacamole-managed-by-EGroupware)
 
-### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocketchat-Integration)
+### [Rocketchat Integration](https://github.com/EGroupware/egroupware/wiki/Rocket.Chat-Integration)
 
 ### [Using SmallPART with a LMS](https://github.com/EGroupware/egroupware/wiki/SmallPART) (Moodle, OpenOLAT, ...)
 
