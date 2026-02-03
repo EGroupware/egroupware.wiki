@@ -27,7 +27,7 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [[Running own apps in standard Docker installation]] or the old deprecated ones (Wiki, KnowledgeBase, ...)
 
 ### [Customizing EGroupware](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing)
-* [Customize EGroupware 26](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-EGroupware26
+* [Customize EGroupware26](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-EGroupware26
 * [Customize login page, logo, fonts, login box ...](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Customize-general)
 * [Custom translations](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-translations)
 * [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-fields)
