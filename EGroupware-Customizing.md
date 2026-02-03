@@ -2,10 +2,14 @@
 ## Customize-EGroupware26
 **1. Customize New Template set (framework called KDOTS)**
 * Go to Preferences -> Common preferences -> Tab Preferences for the kdots template set
-* The admin can change default or force Application-Chooser from the default of compact app-chooser with just icons to a list of applications showing icons and application names
+* The admin can change default or force **Application-Chooser** from the default of compact app-chooser with just icons to a list of applications showing icons and application names
+* The default order and color of individual apps can be changed in Admin -> Changelog and versions in Tab Apps & license
 * The admin or user can change, if pop-ups should open modal in the main window (good for accessibility) or remain as popup (default)
 * The admin can set a custom color for all app-headers and the login box or just the login box to match the cooperate identity 
 * The admin can change if the App Icons of the open tabs should use the app color or show more neutral in a lighter version of the custom color
+* The user can change between light and dark mode by icon or in the preference to use the system default of the desktop. Mobile view always use the system default of the mobile device.
+* The user can change the app order by drag & drop within the app-chooser, this also effects reordering the open tabs. If user close a app tab and re-open it from app-chooser it always appears in the same position.
+![compact App-Chooser](https://www.egroupware.org/wp-content/uploads/Chat_App-Chooser.png)
 
 **2. Customize App-toolbar of App-header**
 * The new list have a reduced complexity by moving the filters and search into a toolbar in the app-header and moving the selectboxes from the header of the lists into a so called filter drawer, which can be reached via the filter-icon.
@@ -13,6 +17,18 @@
 * The filter drawer contains the column selection icon for the lists, a button to remove all filters, all filters (including the ones from the app toolbar and the list headers). It contains the search including options to switch between "fulltext search", "RAG search", "Hybrid search" or "Legacy search" and at the end the favorites.
 * What is displayed in the app-toolbar can be modified or specified in the index.xet file (etemplates) of the according app. So if there is any filter your users need very often (which is NOT jet in the toolbar), this can be customized.
 * Admin can change the default for searching in the applications in Preferences -> RAG app -> "What type of search to use for search in the apps", the default is the much quicker "fulltext search", but it can also be switched back to "Legacy search" in case your user can't adapt to how fulltext or RAG search is working.
+![new look & feel](https://www.egroupware.org/wp-content/uploads/customize.png)
+
+**3. Configure RAG and AI Tools**
+* AI tools assist in translating, rephrasing and stylistically adapting texts, as well as in creating responses. 
+* Alternatively to translations with AI, the DeepL service can also be used for translations.
+* AI tools and RAG needs to be configured by specifying e.g. AI model, AI Provider or URL, API keys ...
+* IF RAG is configured (Admin -> Applications -> RAG -> App-config) the global search over all application (available on the avatar menu) now use the RAG application.
+* Additional to the AI configuration itself admin can configure which apps should be included for fulltext search and additional for the RAG. The default is all supported apps, but Admin can configure to use e.g. RAG only for specific apps!
+* Within the RAG application you can also search specifically only in a single app or app A and B with a specified search methode. 
+The results in the RAG app are always displayed including "RAG distance" and "fulltext relevance" and user can change the sort order in the result list.
+* AI tools can be used in all html areas or multiline textfields e.g. show a translation in mail pre-view, compose an email or reply with the new AI tools or add a summary to a long task (infolog), a ticket or calendar entry.
+![AI tools in EGroupware](https://www.egroupware.org/wp-content/uploads/AI_2-1.png)
 
 ## Customize-general
 **1. Upload Logos, favicon, background image and fonts for EGroupware**
