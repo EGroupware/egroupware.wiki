@@ -1,4 +1,19 @@
 # EGroupware Customizing in general, custom translations, custom fields and/or custom eTemplates
+## Customize-EGroupware26
+**1. Customize New Template set (framework called KDOTS)**
+* Go to Preferences -> Common preferences -> Tab Preferences for the kdots template set
+* The admin can change default or force Application-Chooser from the default of compact app-chooser with just icons to a list of applications showing icons and application names
+* The admin or user can change, if pop-ups should open modal in the main window (good for accessibility) or remain as popup (default)
+* The admin can set a custom color for all app-headers and the login box or just the login box to match the cooperate identity 
+* The admin can change if the App Icons of the open tabs should use the app color or show more neutral in a lighter version of the custom color
+
+**2. Customize App-toolbar of App-header**
+* The new list have a reduced complexity by moving the filters and search into a toolbar in the app-header and moving the selectboxes from the header of the lists into a so called filter drawer, which can be reached via the filter-icon.
+* The amount of entrys (matches) is displayed in the filter drawer and when filters are changed directly as a tooltip. 
+* The filter drawer contains the column selection icon for the lists, a button to remove all filters, all filters (including the ones from the app toolbar and the list headers). It contains the search including options to switch between "fulltext search", "RAG search", "Hybrid search" or "Legacy search" and at the end the favorites.
+* What is displayed in the app-toolbar can be modified or specified in the index.xet file (etemplates) of the according app. So if there is any filter your users need very often (which is NOT jet in the toolbar), this can be customized.
+* Admin can change the default for searching in the applications in Preferences -> RAG app -> "What type of search to use for search in the apps", the default is the much quicker "fulltext search", but it can also be switched back to "Legacy search" in case your user can't adapt to how fulltext or RAG search is working.
+
 ## Customize-general
 **1. Upload Logos, favicon, background image and fonts for EGroupware**
 * Go to Admin -> App configuration -> Tab appearance
