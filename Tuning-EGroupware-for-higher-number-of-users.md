@@ -105,4 +105,15 @@ docker-compose up -d
 ## Tuning of MariaDB container
 You can add your modifications to /etc/egroupware-docker/mariadb.cnf and restart the container.
 
+## Tuning of the EGroupware Univention App
+Univention's docker-compose.yml of the EGroupware app is in `/var/lib/univention-appcenter/apps/egroupware/compose` (and not in `/etc/egroupware-docker` as described above).
+There is also no `docker-compose.override.yml` file existing, but you can create one with your changes. To activate it, you have to run:
+```
+cd /var/lib/univention-appcenter/apps/egroupware/compose
+docker-compose up -d -p egroupware
+```
+> Please note the `-p egroupware` required for the Univention app!
+
+> Obviously you can NOT tune MariaDB, which is not running in a container, nor Nginx, as UCS uses an Apache2, the way it's described above for the standard EGroupware Linux installation!
+
 
