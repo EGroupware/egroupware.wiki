@@ -110,7 +110,7 @@ Univention's docker-compose.yml of the EGroupware app is in `/var/lib/univention
 There is also no `docker-compose.override.yml` file existing, but you can create one with your changes. To activate it, you have to run:
 ```
 cd /var/lib/univention-appcenter/apps/egroupware/compose
-docker-compose up -d -p egroupware
+docker-compose -p egroupware up -d
 ```
 > Please note the `-p egroupware` required for the Univention app!
 
