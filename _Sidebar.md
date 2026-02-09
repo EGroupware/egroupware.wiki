@@ -72,4 +72,4 @@
 * [[Framework]]
 * [[Hunting memory leaks]]
 * [Translation](https://github.com/EGroupware/egroupware/wiki/Translation)
-* [[Building Release]]
+* [[Release Building]]
