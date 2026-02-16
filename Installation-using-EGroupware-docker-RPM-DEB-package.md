@@ -14,7 +14,7 @@ Since 20.1 EGroupware contains an additional push-server container and runs - fo
 
 > There is no difference in most parts of the installation between **community edition** (CE) and EGroupware GmbH **EPL** version. Same is true for an in-place upgrade from 17.1 and a new installation.
 
-## Major differences from a 21.1 installation
+## Major differences of 26.x/23.1 from a 21.1 installation
 
 * TypeScript&JavaScript build process and loading is completely new and significant different compared to 21.1:
   * 26.x (and also 23.1) currently require a browser capable of ES2020, which is no problem for recent desktop browsers, but it is **not available on older Apple device which are not supported to update beyond iOS/Safari 14**. We plan to support them in one of the next maintenance releases.
@@ -43,7 +43,7 @@ sudo apt update
 
 > EGroupware 23.1 (and soon 26.x) are also available in the Univention [App Center](https://www.univention.de/produkte/app-katalog/egroupware/).
 
-### To upgrade in place from 21.1 or earlier
+### To upgrade in place from 23.1 or earlier
 ```
 apt upgrade
 ```
