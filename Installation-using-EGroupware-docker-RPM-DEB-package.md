@@ -2,7 +2,7 @@
 
 #### Please note:
 * [Distribution specific instructions](https://github.com/EGroupware/egroupware/wiki/Distribution-specific-instructions)
-* Article in our forum / [help.egroupware.org EGroupware 23.1 Extended Release Notes](https://help.egroupware.org/t/egroupware-23-1-release-notes/77411)
+* Article in our forum / [help.egroupware.org EGroupware 26.x Extended Release Notes](https://help.egroupware.org/t/egroupware-26-2-release-notes/79586)
 
 ## General
 The installation is based on **Docker**, even for the DEB or RPM packages.
@@ -17,10 +17,10 @@ Since 20.1 EGroupware contains an additional push-server container and runs - fo
 ## Major differences from a 21.1 installation
 
 * TypeScript&JavaScript build process and loading is completely new and significant different compared to 21.1:
-  * 23.1 currently requires a browser capable of ES2020, which is no problem for recent desktop browsers, but it is **not available on older Apple device which are not supported to update beyond iOS/Safari 14**. We plan to support them in one of the next maintenance releases.
+  * 26.x (and also 23.1) currently require a browser capable of ES2020, which is no problem for recent desktop browsers, but it is **not available on older Apple device which are not supported to update beyond iOS/Safari 14**. We plan to support them in one of the next maintenance releases.
   * 3rd party apps may require some adaption to the new JS loading. The container entrypoint includes their js/app.{ts,js} in the build.
-* 23.1 is only available with PHP 8.4 and 3rd party apps or our [deprecated apps (Wiki & KnowlegeBase)]() require some adaption to work with PHP 8.2+
-* MariaDB container is updated to version 10.6 (unless you have an updated installation still using the database on the host)
+* 26.x is only available with PHP 8.5 and 3rd party apps or our [deprecated apps (Wiki & KnowlegeBase)]() require some adaption to work with PHP 8.2+
+* MariaDB container is updated to version 11.8 (unless you have an updated installation still using the database on the host)
 * Group administration is again be part of the community version (no longer need EPL or the separate groups app!)
 
 ### Other significant changes from before 21.1
@@ -41,7 +41,7 @@ sudo apt update
 
 > If you run an older Debian or Ubuntu release and get errors from `apt update`, you need to use `wget -nv https://download.opensuse.org/repositories/server:eGroupWare/xUbuntu_20.04/Release.key -O - | sudo apt-key add -`
 
-> EGroupware 23.1 is also available in the Univention [App Center](https://www.univention.de/produkte/app-katalog/egroupware/).
+> EGroupware 23.1 (and soon 26.x) are also available in the Univention [App Center](https://www.univention.de/produkte/app-katalog/egroupware/).
 
 ### To upgrade in place from 21.1 or earlier
 ```
@@ -49,11 +49,11 @@ apt upgrade
 ```
 > Use the default to NOT replace config-files, if you are asked. The update script takes care of all necessary changes!
 
-### For a new 23.1 installation
+### For a new 26.x installation
 ``` 
 apt install egroupware-docker
 ```
-> If you prefer to use Apache2 on the host as proxy, add ```apache2``` to the above install command.
+> If you prefer to use Apache2 on the host as proxy, add ```apache2``` to the above install command (Nginx is recommended!).
 
 > Package installation under Debian/Ubuntu/SUSE recommends Collabora Online Office, which mean it will be installed by default, unless you opt out by using ```--no-install-recommends``` on the command line. Of course you can always deinstall it after testing, if you prefer to use something else.
 
@@ -80,9 +80,9 @@ It will ask your EPL repo credentials, add them and the EPL image to your docker
 * **egroupware-logs.sh** tail EGroupware's error-log
 * EGroupware files will be store (as usual) in /var/lib/egroupware on the host
 * it will start the following container:
-1. **egroupware** Ubuntu 20.04 based container with PHP 8.2 FPM and the EGroupware sources
-1. **egroupware-db** MariaDB 10.6 container (unless you update and used the DB from the host before)
-1. **egroupware-push** PHP Swoole 8.1 endpoint of all websocket connections
+1. **egroupware** Ubuntu 24.04 based container with PHP 8.5 FPM and the EGroupware sources
+1. **egroupware-db** MariaDB 11.8 container (unless you update and used the DB from the host before)
+1. **egroupware-push** PHP Swoole 8.5 endpoint of all websocket connections
 1. **egroupware-nginx** Alpine based container with internal Nginx server
 1. **egroupware-watchtower** automatic updating all containers to new version, if available, at 4am daily
 
@@ -92,5 +92,5 @@ As EGroupware is running in a container, it's localhost is not the same as the h
 > Then click on [Edit current configuration] and change the LDAP host to 172.17.0.1 
 
 ## How to install third party or deprecated apps or update from before 14.3
-EGroupware 23.1 comes with PHP 8.1 and these apps require some adaption or might NOT work anymore (eg. SiteMgr).
+EGroupware 26.x comes with PHP 8.5 and these apps require some adaption or might NOT work anymore (eg. SiteMgr).
 For more information please check [this page](https://github.com/EGroupware/egroupware/wiki/Running-own-apps-in-standard-Docker-installation#old-deprecated-apps-wiki-knowledgebase-).
