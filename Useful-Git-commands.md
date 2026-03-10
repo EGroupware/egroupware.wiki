@@ -39,7 +39,7 @@ Merge `master` into current branch, making it like copying all files from master
 ```
 git merge --no-squash -s recursive -Xtheirs master
 ```
-
+> You need to checkout master and pull it on that repo, before checking out the desired branch!
 ***
 
 ### Revert
