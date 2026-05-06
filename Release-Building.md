@@ -9,7 +9,7 @@ git clone git@github.com:EGroupware/egroupware.git epl-26-checkout
 cd epl-26-checkout
 # install EPL apps
 git clone git@github.com:EGroupwareGmbH/epl.git stylite
-for app in esyncpro policy webauthn; do git clone git@github.com:EGroupwareGmbH/$app.git; done
+for app in esyncpro policy webauthn kanban invoices vidopro; do git clone git@github.com:EGroupwareGmbH/$app.git; done
 ./install-cli.php
 ```
 For an existing checkout **you need to run install-cli twice**, as first one fails in composer!
