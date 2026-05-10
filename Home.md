@@ -12,7 +12,7 @@
 
 ### [Installation & Update](https://github.com/EGroupware/egroupware/wiki/Installation-using-egroupware-docker-RPM-DEB-package)
 The installation is based on **Docker**, even for the DEB or RPM packages. The only requirement for the host system is Docker.
-Since 20.1 EGroupware uses an additional push-server container and runs - for new installations - MariaDB 10.6 in a container too.
+Since 20.1 EGroupware uses an additional push-server container and runs - for new installations - MariaDB 11.8 in a container too.
 
 > There is no difference in most parts of the installation between **community edition** (CE) and EGroupware GmbH **EPL** subscription version. Same is true for an in-place upgrade from 17.1 and a new installation.
 
