@@ -1,13 +1,28 @@
 ## Introduction
-Egroupware uses PhPUnit in order to test server side codes. There is usually a test folder in each module or section which holds test codes. Test codes are mostly written in php (some may need json or xml data to pull) and named based on naming convention of UperCamelCase ```[TestName]Test.php```.<br/>
+Egroupware uses [PHPUnit](https://phpunit.de/index.html) in order to test server side codes and [Web Test Runner](https://modern-web.dev/docs/test-runner/overview/) for webComponent testing. There is usually a test folder in each module or section which holds test codes. Test codes are written in the matching language as the code under test (PHP or TypeScript).
+See the test framework docs for more information about testing with that framework.
 
-For instance, security test file in api loader section is like ``` api/src/loader/test/SecurityTest.php ```
+
+To run the full PHPUnit test suite:
+
+ ```php vendor/bin/phpunit --configuration doc/phpunit.xml```
+
+To run the full WTR test suite:
+
+ ```npm run jstest```
+
 
 ## How to run a test
-### Install PHPUnit
-In order to run a test, first of all you need to install PHPUnit on your dev machine. You can find the installation instruction [Here](https://phpunit.de/getting-started.html)
+### Install Dependencies
+In order to run PHPUnit tests, first of all you need to install PHPUnit on your dev machine. You can find the installation instruction [Here](https://phpunit.de/getting-started.html)
 
-### Run a test in Cli
+For WTR, you need the Web Test Runner framework and Playwright
+
+```npx playwright install --with-deps chromium firefox```
+
+### Run a test in CLI
+
+To run the full PHPUnit test suite, run ```php vendor/bin/phpunit --configuration doc/phpunit.xml```
 
 You can run tests with phpunit command in cli, which usually is running a test against a file to be tested:<br/>
 ```phpunit --bootstrap [FileNeedsToBeTested] [RelativeTestFile]```<br/>
