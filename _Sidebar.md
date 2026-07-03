@@ -42,6 +42,7 @@
 * [Moodle](https://github.com/EGroupware/egroupware/wiki/Moodle)
 * [Wordpress](https://github.com/EGroupware/egroupware/wiki/Wordpress)
 * [Piwigo-Gallery](https://github.com/EGroupware/egroupware/wiki/Piwigo-Gallery)
+* [Open WebUI](https://github.com/EGroupware/openwebui)
 
 **[SAML SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
