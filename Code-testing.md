@@ -13,69 +13,90 @@ To run the full WTR test suite:
 
 
 ## How to run a test
-### Install Dependencies
-In order to run PHPUnit tests, first of all you need to install PHPUnit on your dev machine. You can find the installation instruction [Here](https://phpunit.de/getting-started.html)
 
-For WTR, you need the Web Test Runner framework and Playwright
+### Dependencies
 
-```npx playwright install --with-deps chromium firefox```
+PHPUnit is a composer dev-dependency, so `composer install` already put it at `vendor/bin/phpunit` -
+there is nothing separate to install. For the web component tests you need Playwright's browsers:
+
+```bash
+npx playwright install --with-deps chromium firefox
+```
+
+### Where to run it
+
+The tests run against a real, installed EGroupware rather than a throwaway fixture, so whatever you
+run PHPUnit from has to reach that installation: its database, and - for the tests that speak HTTP,
+such as the REST and CalDAV suites - a web server serving it. `doc/phpunit.xml` points the latter at
+`EGW_URL`.
+
+On a native installation just run it. On a Docker based one it depends on how `db_host` is set in
+`header.inc.php`: if it is a container-internal name such as `db`, run the tests in the app
+container, which already has everything configured -
+
+```bash
+docker exec -w /var/www/egroupware egroupware vendor/bin/phpunit -c doc/phpunit.xml
+```
+
+(the container name differs per installation - check `docker ps`). If it is an address the host can
+reach, either works.
 
 ### Run a test in CLI
 
-To run the full PHPUnit test suite, run ```php vendor/bin/phpunit --configuration doc/phpunit.xml```
+Always pass the configuration, which supplies the bootstrap and the test user settings:
 
-You can run tests with phpunit command in cli, which usually is running a test against a file to be tested:<br/>
-```phpunit --bootstrap [FileNeedsToBeTested] [RelativeTestFile]```<br/>
-For instance:<br/>
 ```bash
-> phpunit --bootstrap api/src/loader/security.php api/src/loader/test/SecurityTest.php
-```
-```bash 
-PHPUnit 5.1.3 by Sebastian Bergmann and contributors.
-
-...............................                                   31 / 31 (100%)
-
-Time: 1.06 seconds, Memory: 8.00Mb
-
-OK (31 tests, 812 assertions)
+vendor/bin/phpunit -c doc/phpunit.xml
 ```
 
-The above example shows that our security.php has been gone through 31 tests and 100% passed all of them.
+Add a path to run just one file or directory:
 
-You can run all tests for Egroupware using the phpunit command:<br/>
-```phpunit -c doc```<br/>
 ```bash
-PHPUnit 5.7.4 by Sebastian Bergmann and contributors.
-
-SSSS............................................................. 65 / 76 ( 85%)
-...........                                                       76 / 76 (100%)
-
-Time: 25.61 seconds, Memory: 30.00MB
-
-OK, but incomplete, skipped, or risky tests!
-Tests: 76, Assertions: 1240, Skipped: 4.
+vendor/bin/phpunit -c doc/phpunit.xml api/tests/DateTimeTest.php
 ```
-4 tests were skipped in this case because of missing extensions.
 
-### Run tests in Netbeans (V8+)
-It would be more convenient to be able to run all tests just by pressing one click. For that purpose we can configure PHPUnit test on egroupware's project inside Netbeans and tell the Netbeans to run all or a single test for us, pretty good right?.
+```
+PHPUnit 12.5.23 by Sebastian Bergmann and contributors.
 
-PHPUnit in Netbeans needs another module called Skeleton Generator Script which you need to install before the configuration. [Learn more about Skeleton Generator installation](https://github.com/sebastianbergmann/phpunit-skeleton-generator).
+Runtime:       PHP 8.5.8
+Configuration: /var/www/egroupware/doc/phpunit.xml
 
+...                                                                 3 / 3 (100%)
 
-* **Step 1:**
-Go to **Tools -> Options -> PHP -> Frameworks & Tools** and configure PHPUnit Script and Skeleton Generator Script.<br/><br/><br/>
-![Netbeans options](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/code_testing_nb_options.png)
-<br/><br/><br/>
-* **Step 2:**
-Go to project **properties -> Testing**. There you can add all test folders into "Test Directories", then check mark the PHPUnit as Testing Provider, and click OK.<br/><br/><br/>
-![Netbeans properties](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/code_testing_nb_properties.png)
+Time: 00:00.009, Memory: 18.00 MB
 
-  >**Note:** In case you're wondering where did your test folders just vanish!? **Do Not Panic!** Netbeans removes them just from Source Files in Projects tree and will add them as Test Files Sections under the project root, and the original test folders are untouched.
+OK (3 tests, 13 assertions)
+```
 
-* **Step3:**
-Now we have everything ready to run the tests. We just need to press "Alt + F6" or right click on project and run Test.<br/><br/><br/>
-![Running tests](https://raw.githubusercontent.com/wiki/EGroupware/egroupware/pics/code_testing_running_tests.png)
+For the web component tests:
 
+```bash
+npm run jstest                    # everything
+npm run jstest -- --group api     # one app's group
+```
 
-  >For running individual test we can go to each particular test file and run that test.
+### Per-installation settings
+
+`doc/phpunit.xml` is committed, so anything specific to your installation belongs in a git-ignored
+`doc/phpunit.local.php` returning an array. Above all the `sysop` password, which is generated
+fresh at install time and therefore cannot be committed:
+
+```php
+<?php
+return [
+	'EGW_ADMIN_PASSWORD' => 'the sysop password from your install',
+];
+```
+
+The real environment always wins over this file, so CI, which passes such values in explicitly, is
+unaffected. Tests that need admin rights switch to that account rather than granting them to the
+ordinary test user.
+
+## Continuous integration
+
+Every push and pull request to EGroupware runs the whole suite on GitHub Actions, and apps kept in
+their own repository can run the same workflow themselves - it builds a full EGroupware instance,
+installs the app into it and runs that app's tests. This works for third-party apps too.
+
+See [doc/app-ci.md](https://github.com/EGroupware/egroupware/blob/master/doc/app-ci.md) for how to
+call it from your own repository.
