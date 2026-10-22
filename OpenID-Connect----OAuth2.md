@@ -31,3 +31,7 @@ This page describes how to authenticate and (optionally) integrate other applica
 > While the log does not record passwords, it contains the issued token and should not left running!
 * Free support via [EGroupware Forum](https://help.egroupware.org/) where users help other users and EGroupware GmbH supporters also help to a certain extend
 * [EGroupware GmbH offers payed support](https://www.egroupware.org/egroupware-support/) including our OpenID Connect and OAuth2 server
+
+### EGroupware as OAuth client (mail)
+EGroupware Mail can itself authenticate via OAuth2 against external mail providers:
+* [[Microsoft 365 / Exchange Online|Microsoft-365-OAuth-for-EGroupware-Mail]]
