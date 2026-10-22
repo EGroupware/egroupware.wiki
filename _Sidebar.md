@@ -43,6 +43,7 @@
 * [Wordpress](https://github.com/EGroupware/egroupware/wiki/Wordpress)
 * [Piwigo-Gallery](https://github.com/EGroupware/egroupware/wiki/Piwigo-Gallery)
 * [Open WebUI](https://github.com/EGroupware/openwebui)
+* [Microsoft 365 mail via OAuth (EGroupware as client)](https://github.com/EGroupware/egroupware/wiki/Microsoft-365-OAuth-for-EGroupware-Mail)
 
 **[SAML SSO with Univention](https://github.com/EGroupware/egroupware/blob/master/doc/UCS-SAML-SSO.md)**
 
