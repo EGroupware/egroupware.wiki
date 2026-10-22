@@ -127,6 +127,7 @@ If OAuth worked before and has stopped, the cause is usually a change in the Mic
 | Access blocked after sign-in | Conditional Access policy | Adjust the policy or exclude the EGroupware app |
 | User is asked to sign in to Microsoft again | Refresh token expired or revoked (e.g. after a password reset or token revocation) | Sign in again in the popup |
 | Popup does not return to EGroupware | Outgoing HTTPS blocked, or SameSite cookie set to `Strict` | Check server requirements above |
+| No redirect to the Microsoft sign-in, only for mailboxes of another tenant (incl. personal Outlook.com accounts) | The setup option **Microsoft Tenant ID** is set to a different tenant. It restricts Microsoft OAuth for mail to that tenant as well | Enter the correct tenant ID, or leave the option empty if users need mailboxes from other tenants |
 
 ## Further information
 
