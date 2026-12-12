@@ -31,7 +31,8 @@
 * [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-eTemplates)
 
 
-**[EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)**
+**[EGroupware Mail v2 Stalwart](https://github.com/EGroupware/egroupware/wiki/EGroupware-Mail-v2)**
+* [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail) Dovecot/Postfix 
 * [[IMAP Push Notifications]] for Dovecot 2.2+
 * [[Using EGroupware Mail server with ActiveDirectory]]
 
