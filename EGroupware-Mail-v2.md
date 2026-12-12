@@ -11,7 +11,7 @@
 * the web interface of Stalwart is available under ```https://<your-egroupware-domain>/stalwart/```
 * automatic configuration as **EGroupware Mail** account for all users (existing users need to be manually activated!)
 
-> ```egroupware-mail2``` conflicts with ```egroupware-mail``` (Dovecot and Postfix): only one of them can be installed. There is currently no migration of existing mailboxes, so use it for new installations.
+> ```egroupware-mail2``` conflicts with ```egroupware-mail``` (Dovecot and Postfix): only one of them can be installed. There is currently no automatic migration of existing mailboxes, so use it for new installations or use [Vandelay](https://github.com/stalwartlabs/vandelay) to migrate them.
 
 ### Installation requirements:
 * ```egroupware-docker``` (>= 26.1) Linux package installed on the same machine, it provides Docker, the web-server (Nginx) and EGroupware
@@ -84,12 +84,10 @@ The installation looks for a certificate valid for ```HTTP_HOST``` in ```/etc/le
 ##### 5. use a smarthost / mail relay to send outgoing mail through (eg. for better reputation then your dynamic IP)
 Outgoing mail is sent by Stalwart directly. To route it through a relay configure an outbound route / relay in the Stalwart web interface, see the [Stalwart documentation](https://stalw.art/docs/).
 
-##### 6. for anti-spam and anti-virus we recommend to use an external service:
-* [SpamTitan services hosted by EGroupware GmbH](https://www.egroupware.org/de/preise#spamtitan)
+##### 6. anti-spam and anti-virus:
+* Stalwart has its own spam filter, see its web interface and documentation, it supports anti-virus via web-hooks or milter.
 * some firewall products also offer spam- and virus-protection for mail
 * or a local [Proxmox Mail Gateway](https://proxmox.com/en/proxmox-mail-gateway)
-
-Stalwart also has its own spam filter, see its web interface and documentation.
 
 ### Administration
 * web interface: ```https://<HTTP_HOST>/stalwart/```
