@@ -33,7 +33,9 @@ Since 20.1 EGroupware uses an additional push-server container and runs - for ne
 * [Custom fields](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-fields)
 * [Custom etemplate](https://github.com/EGroupware/egroupware/wiki/EGroupware-Customizing#Custom-eTemplates)
 
-### [EGroupware Mail server](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)
+### EGroupware Mail servers: new Stalwart or Dovecot/Postfix
+* [EGroupware Mail v2](https://github.com/EGroupware/egroupware/wiki/EGroupware-Mail-v2) new Stalwart based (highly recommended!)
+* [EGroupware Mail](https://github.com/EGroupware/egroupware/wiki/EGroupwareMail)  Dovecot/Postfix based
 * [[IMAP Push Notifications]] for Dovecot 2.2+
 * [[Using EGroupware Mail server with ActiveDirectory]]
 
